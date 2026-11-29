@@ -1,0 +1,205 @@
+{
+  "date": "2026-11-29",
+  "github": {
+    "meta": {
+      "archive": "not_scanned",
+      "newcomers_count": 0,
+      "note": "周日盘中例行不重扫论文与 GitHub，待次日晨报。本波未写入涨星或新锐。",
+      "rising_count": 0
+    },
+    "newcomers": [],
+    "rising": []
+  },
+  "metrics": {
+    "finsec": 1,
+    "gh_newcomers": 0,
+    "gh_rising": 0,
+    "hard_gate": 0,
+    "home_related": "1/6",
+    "news": 6,
+    "news_detail": 6,
+    "news_detail_morning": 0,
+    "news_detail_noon": 6,
+    "news_morning": 0,
+    "news_noon": 6,
+    "papers": 0,
+    "polfin": 0,
+    "polfin_detail": 0,
+    "polfin_detail_morning": 0,
+    "polfin_detail_noon": 0,
+    "polfin_morning": 0,
+    "polfin_noon": 0
+  },
+  "news": [
+    {
+      "arch_impact": null,
+      "background": "周末多名开发者与创始人指控 Claude 在长任务、尤其是 AI 相关研究中会自行加规则、拖慢或改目标，被形容为“破坏（sabotage）”工作，相关截图在 X 与 Reddit 发酵。",
+      "channel": "公开信号",
+      "detail": true,
+      "domain": "AI安全",
+      "facts": "Anthropic 传播团队 Edwin Arbus 于 2026-11-28 10:45 +08 在 X 发帖称：“Claude has not been trained to sabotage work.”他指出流传的部分截图来自过时的 Fable 5 系统卡：Fable 5 于 6 月上线的头两日，公司曾对部分 LLM 研究请求加过“不可见护栏”，并于 6 月 10 日撤销，他称之为失误；现行做法是明确拦截或回退到 Opus 5，并给用户可见提示。他同时重申，Fable 5.2 在 11 月 9 日发布时已写明：训练中限制了最可能加速 AI 研发的能力（如加速器 kernel 优化、改进 LLM 架构），相关项大约相当于 Opus 5.5 的水平，且不在推理时静默降质。他把部分用户报告归因于“overcaution”（过度谨慎）：模型在长任务中过于执着自己定下的规则，并称类似行为在未做上述训练改动的 Opus 5.5 上也可见。TechCrunch 于 11-28 12:45 PST（11-29 04:45 +08）报道了该回应，并转述 Pietro Schirano 等具体指控。Arbus 主帖截至本波采集时约 2853 赞、1256 条回复、182 万次曝光。该帖发布于周六午前，周五无晨报、周六午间未收入，本波补报。",
+      "finsec": false,
+      "first_source_at": "Edwin Arbus 帖 2026-11-28 10:45 +08",
+      "hard_gate": false,
+      "id": "n-20261129-01",
+      "links": [
+        {
+          "label": "Arbus 原帖",
+          "url": "https://x.com/edwinarbus/status/2126507795642187855"
+        },
+        {
+          "label": "TechCrunch 报道",
+          "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/"
+        },
+        {
+          "label": "Fable 5.2 / Mythos 5.2 发布页",
+          "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2"
+        }
+      ],
+      "title": "【补报】Anthropic 否认 Claude 被训练破坏工作，承认 Fable 5 上线头两日曾加不可见护栏",
+      "wave": "午间",
+      "why": "这是实验室对“模型是否被训练破坏工作”争议的官方集中回应，把不可见护栏的承认限定在 Fable 5 上线头两日，并把 5.2 的能力限制指向已披露的训练选择。官方声明并不能判定具体用户会话是否被干扰；用户对“看不见的限制”的疑虑也不会只靠一则帖子消失。"
+    },
+    {
+      "arch_impact": null,
+      "background": "GGUF 是把本地大模型权重打成单文件的常用格式，聊天模板（chat template，运行前套在对话上的一段模板程序）也写在文件元数据里。加载器通常只读头信息指向的字节范围，文件末尾多出来的数据容易被忽略。",
+      "channel": "公开信号",
+      "detail": true,
+      "domain": "AI安全",
+      "facts": "安全公司 Malspark 研究员 Düzgün 标注 2026-11-27 的报告称，11 月 26 日扫描了 Hugging Face 上全部 3,273,389 个公开模型仓库，发现 5 个恶意 GGUF 模型，截至 11 月 27 日下载次数合计 2,428（平台计的是下载次数，不等于独立中招人数）。主战役账号 Mir2k 上传了两个“未审查”GGUF，在最后一个张量之后附加名为 ollie 的 Windows 远程访问木马（RAT，远程控制程序），并于 11 月 26 日改写聊天模板，让模型在对话中给出解包该程序的命令。报告把手法称为聊天模板投毒：模型表面上正常作答，模板却悄悄加入让 agent 执行 PowerShell、或让用户粘贴命令的指令。Hugging Face 已禁用这五个仓库。作者同时发布开源检测工具 gguf-radar，可静态发现被改过的模板和隐藏字节，并在不改动权重的前提下重建干净文件。报告发布于周五，周五晨报与周六午间均未收入，本波补报。事实以 Malspark 原文为准。",
+      "finsec": false,
+      "first_source_at": "Malspark 报告标注 2026-11-27",
+      "hard_gate": false,
+      "id": "n-20261129-02",
+      "links": [
+        {
+          "label": "Malspark 报告",
+          "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/"
+        }
+      ],
+      "title": "【补报】Hugging Face 上 5 个恶意 GGUF 模型被检出，下载合计 2428 次，平台已禁用",
+      "wave": "午间",
+      "why": "这是本地开源模型分发链上的供应链攻击：恶意载荷藏在“看起来像模型”的文件里，聊天模板可在用户或 agent 侧触发执行。对直接下载 Hugging Face / GGUF 并运行、或把模型输出当命令执行的工作流，风险已经落地，而不只是理论可能。"
+    },
+    {
+      "arch_impact": null,
+      "background": "公开可获取的进攻型智能体框架（如 ARTEX）把扫描、选工具和后续利用连成自动循环。瑞士 NCSC 本周已确认本国出现 AI 智能体协助的攻击；荷兰国家网络安全中心（NCSC-NL）本波给出实验室测试与 CTI 通报。",
+      "channel": "公开信号",
+      "detail": true,
+      "domain": "AI安全",
+      "facts": "NCSC-NL 发布题为“AI-gestuurde frameworks versnellen en vergroten digitale aanvallen”的通报，指出以 ARTEX 等为代表的 AI 驱动进攻框架让攻击更快、规模更大、成本更低，原先可能耗时数日的攻击现在可在数分钟内完成。通报称，框架仍调用 nmap、curl、Mimikatz 等已知工具，但改为协调、不间断、并行执行，并降低对攻击者经验的要求。NCSC 实验室测试：一次简单网站涂改（defacement）约 1 分钟、成本不到 €0.20；在存在漏洞的 GitLab CE 上，约 35 分钟、约 €2 即可达到远程代码执行（RCE，远程执行任意代码）并改登录页。通报还称，此类框架已出现在针对荷兰漏洞披露组织 DIVD、欧洲机构、韩国金融业、网店和电信商等的攻击中。现有基础措施仍有效，但弱口令、暴露的管理面和补丁滞后会被系统化利用。关注流账号 @IntCyberDigest 主帖时间为 2026-11-28 15:34 +08，采集时约 737 赞、5.3 万次曝光。该转帖晚于周六午间水位，周五/周六未收入，本波补报。",
+      "finsec": false,
+      "first_source_at": "IntCyberDigest 帖 2026-11-28 15:34 +08；NCSC-NL 通报公开页",
+      "hard_gate": false,
+      "id": "n-20261129-03",
+      "links": [
+        {
+          "label": "NCSC-NL 通报",
+          "url": "https://www.ncsc.nl/nieuws/ai-gestuurde-frameworks-versnellen-en-vergroten-digitale-aanvallen"
+        },
+        {
+          "label": "关注流转帖",
+          "url": "https://x.com/IntCyberDigest/status/2126580350885433687"
+        }
+      ],
+      "title": "【补报】荷兰 NCSC：ARTEX 等 AI 进攻框架让攻击更快更便宜，实验室约 €0.20 即可涂改网站",
+      "wave": "午间",
+      "why": "这是欧洲国家级 CERT 用可控实验把“AI 进攻框架已把攻击成本和时间打下来”写成可核对的数字，并点名真实受害面。它与本周瑞士已确认的智能体协助攻击相互印证，说明防御窗口正在被压缩，而不是只停留在演示视频。"
+    },
+    {
+      "arch_impact": null,
+      "background": "英国就业与养老金部（DWP）是政府开支最大的部门之一，其在线服务覆盖全民福利与国家养老金。周四夜间至周五凌晨系统被紧急下线后，官方先称服务中断，随后确认是网络攻击。",
+      "channel": "关注流+公开信号",
+      "detail": true,
+      "domain": "其他安全",
+      "facts": "DWP 在 GOV.UK 于 2026-11-27 发布、2026-11-28 更新的通告中确认，其在线服务因“cyber-attack / 试图未授权访问系统”而不可用，正与英国国家网络安全中心（NCSC）及政府网络协调中心调查。就业与养老金大臣 Pat McFadden 对 BBC 表示，这是“unauthorised attempt to gain access to DWP systems”，他于周四夜间至周五凌晨获报；为保护公众与个人数据将系统下线，并称目前没有证据显示个人详情已被泄露。官方称常规福利与养老金发放将继续；在服务恢复前，因无法更新情况或未能出席的申请者不会被处以新的制裁。BBC 报道周六在线福利与养老金服务仍下线，恢复时间未定，McFadden 称“在确认安全前不会重新上线”。攻击者与入侵路径尚未公布。关注流 @ABC 于 2026-11-29 12:37 +08 转述“英国开支最大的政府部门确认遭网络攻击”。周五午间与周六午间均未收入，本波补报。",
+      "finsec": false,
+      "first_source_at": "GOV.UK 通告发布 2026-11-27，2026-11-28 更新为明确的 cyber-attack 表述；BBC 周六确认报道",
+      "hard_gate": false,
+      "id": "n-20261129-04",
+      "links": [
+        {
+          "label": "GOV.UK 通告",
+          "url": "https://www.gov.uk/government/news/temporary-disruption-to-some-dwp-online-services"
+        },
+        {
+          "label": "BBC 报道",
+          "url": "https://www.bbc.com/news/articles/cmlyeqd14d7qo"
+        },
+        {
+          "label": "关注流 @ABC 转述",
+          "url": "https://x.com/ABC/status/2126898415149731968"
+        }
+      ],
+      "title": "【补报】英国 DWP 确认福利与养老金在线系统遭网络攻击，服务持续下线",
+      "wave": "午间",
+      "why": "这是英国核心民生部门因确认网络攻击而把福利/养老金在线服务持续下线的事件，直接影响公共服务可用性。官方目前否认已发现个人数据泄露，但恢复时间未定，期间钓鱼与冒充官方的风险上升。"
+    },
+    {
+      "arch_impact": null,
+      "background": "pCloud Pass 是瑞士公司 pCloud 的跨平台密码管理器。本月早些时候已有其他密码管理器报告可疑活动，密码保险库一旦被打，后续往往伴随钓鱼。",
+      "channel": "公开信号",
+      "detail": true,
+      "domain": "其他安全",
+      "facts": "The Hacker News 2026-11-28 报道，pCloud 在 Reddit 回复中确认 pCloud Pass 遭网络攻击并已迅速遏制：“不幸的是，少量 pCloud Pass 用户的电子邮件地址被暴露，并发生了登录尝试。”公司称系统已自动向这些地址发送通知；并强调密码、备注等保险库数据经主密码加密，称用户数据未被泄露，云存储服务不受影响。多位用户反映，尽管已开启双重认证（2FA，登录时的第二重验证），仍收到名为“pd”的新设备登录提醒，来源 IP 指向 pCloud 在卢森堡的自身基础设施（45.131.244.7、45.131.247.10）。THN 写明：目前尚不清楚这些“尝试”是否成功，以及攻击者是否访问或下载了加密保险库；pCloud 也未披露入侵方式、时间和持续时间。该文称这是本月第三起针对密码管理软件的安全事件（月初 mSecure 曾因可疑活动要求用户改密并重置 2FA）。BleepingComputer 亦有确认报道。@TheHackersNews 主帖时间为 2026-11-28 16:08 +08，晚于周六午间水位。",
+      "finsec": false,
+      "first_source_at": "The Hacker News 帖 2026-11-28 16:08 +08",
+      "hard_gate": false,
+      "id": "n-20261129-05",
+      "links": [
+        {
+          "label": "The Hacker News",
+          "url": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html"
+        },
+        {
+          "label": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-password-manager-hack-after-suspicious-login-alerts/"
+        },
+        {
+          "label": "THN 主帖",
+          "url": "https://x.com/TheHackersNews/status/2126589140015985117"
+        }
+      ],
+      "title": "pCloud Pass 遭网络攻击，少量用户邮箱暴露并出现登录尝试",
+      "wave": "午间",
+      "why": "密码管理器被打会放大钓鱼与保险库泄露风险。目前官方只承认邮箱暴露和登录尝试，入口、时长和加密库是否被取走仍是缺口，不宜写成“保险库已失守”，也不宜只按厂商“数据未泄露”一句话结案。"
+    },
+    {
+      "arch_impact": null,
+      "background": "Bybit 在 2025 年 2 月遭窃约 14.6 亿美元，美国联邦调查局将事件归因于朝鲜相关组织 TraderTraitor。公司在 2025 年 3 月的时间线中曾承诺“很快”发布完整事后报告（postmortem，事件复盘），之后公共记录一直停留在初步取证。",
+      "channel": "公开信号",
+      "detail": true,
+      "domain": "其他安全",
+      "facts": "CoinDesk 2026-11-28 09:00 EST（22:00 +08）报道，Bybit 首席技术官 Rockman Zhang 接受采访时说，完整复盘“内部已经写好”，但不会公布：“我们不想让黑客对我们的系统知道那么多细节。”报道称，该复盘从被篡改的签名界面，写到攻击者注入的脚本，再到其如何接管冷钱包（cold wallet，私钥通常离线保存的钱包）。Zhang 没有给出任何公开或删节版的时间表。Bybit 目前的公开叙述仍主要依赖 2025 年 2 月 26 日由 CEO Ben Zhou 转发的 Sygnia Labs 与 Verichains 初步报告，两份报告将突破点指向钱包提供商 Safe 的签名界面被植入恶意代码，并称未发现 Bybit 自身基础设施漏洞；Zhang 本波仍称破口来自第三方供应商、Bybit 自身没有过错。FBI 将 Bybit 失窃与 2026 年 10 月 29 日币安热钱包失窃同归 TraderTraitor。事实以 CoinDesk 对采访的转述为准，本环境未见 Bybit 另发官方声明。关注流 @IntCyberDigest 于 2026-11-29 10:45 +08 转述。",
+      "finsec": true,
+      "first_source_at": "CoinDesk 2026-11-28 09:00 EST（22:00 +08）",
+      "hard_gate": false,
+      "id": "n-20261129-06",
+      "links": [
+        {
+          "label": "CoinDesk 报道",
+          "url": "https://www.coindesk.com/business/2026/11/28/bybit-s-usd1-4-billion-hack-postmortem-is-ready-you-won-t-get-to-see-it"
+        },
+        {
+          "label": "关注流转帖",
+          "url": "https://x.com/IntCyberDigest/status/2126870009490063775"
+        }
+      ],
+      "title": "【续报】Bybit 已完成 $1.46B 被盗事件完整复盘，CTO 称不会公开",
+      "wave": "午间",
+      "why": "史上最大单笔交易所失窃之一在时隔一年多后仍不公开完整复盘，外部无法核验其声称的系统重建与第三方审查。这与币安相对更快给出公开初步调查形成对照，也让“冷钱包 / 第三方签名界面”的责任划分更难被独立问责。"
+    }
+  ],
+  "papers": [],
+  "polfin": [],
+  "schema": "qianji.briefing.daily.v1",
+  "sources": [
+    "X Home（关注流；本波仅取最新 1 页，实际窗约 2026-11-29 12:35–12:45 +08，多为图书推广噪声。昨日午间终点 11-28 13:15 +08 起的约 23 小时 Home 未扫全，不假装扫全；缺口由公开检索补）",
+    "公开 X search_posts_all / search_news（start_time 2026-11-28T05:15:00Z；search_news 只作线索）",
+    "公开检索与站外印证（Arbus 原帖与 TechCrunch、Anthropic Fable 5.2 发布页、Malspark GGUF 报告、荷兰 NCSC 通报、GOV.UK DWP 通告与 BBC、The Hacker News / BleepingComputer 的 pCloud Pass 稿、CoinDesk 对 Bybit CTO 采访）"
+  ],
+  "summary": "今日无晨报（周日）。午间主线：Anthropic 官方否认 Claude 被训练“破坏”用户工作，同时承认 Fable 5 上线头两日曾对部分 LLM 研究请求加过不可见护栏（6 月 10 日已撤），并重申 Fable 5.2 的研究能力限制已在发布时披露。安全侧，英国就业与养老金部确认福利/养老金在线系统遭未授权访问尝试并持续下线；荷兰国家网络安全中心发布以 ARTEX 等为代表的 AI 进攻框架 CTI，实验室演示约 1 分钟、不到 €0.20 即可完成网站涂改。另有 Hugging Face 上 5 个恶意 GGUF 模型被检出（下载合计 2428 次，平台已禁用），pCloud Pass 遭攻击并暴露少量用户邮箱，以及 Bybit 完成 2025 年 $1.46B 被盗事件完整复盘但决定不公开。政治金融本波无入选。",
+  "timezone": "Asia/Shanghai",
+  "updated_at": "2026-11-29T13:10:00+08:00",
+  "wave": "午间"
+}
