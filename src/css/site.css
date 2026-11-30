@@ -467,6 +467,16 @@ main,
   color: var(--accent-contrast);
 }
 
+@media (prefers-color-scheme: light) {
+  :root:not([data-theme]) .seg.theme-switch button[data-theme-set="system"][aria-pressed="true"],
+  :root:not([data-theme]) .seg.theme-switch button[data-theme-set="system"][aria-pressed="true"]:hover,
+  :root:not([data-theme]) .seg.theme-switch button[data-theme-set="system"][aria-pressed="true"]:focus-visible {
+    background: #000;
+    border-color: #000;
+    color: var(--accent-contrast);
+  }
+}
+
 .mirror {
   margin-top: 0;
   margin-bottom: 0;
