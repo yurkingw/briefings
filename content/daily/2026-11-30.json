@@ -1,0 +1,551 @@
+{
+  "date": "2026-11-30",
+  "github": {
+    "meta": {
+      "archive": "missing_no_gcp",
+      "gitstock_date": "2026-11-29",
+      "intersect_in_top10": "10/10",
+      "newcomers_count": 0,
+      "note": "GitStock 日键 2026-11-29 UTC（今日 2026-11-30 键 404，回落）；Trending OK；GH Archive 缺源（无 GCP）。涨星 Top10 全部为 GitStock∩Trending，按热榜今日涨星排序。脚本新锐 Top10 几乎全是越狱主机游戏补丁、模板化 Windows 游戏工具，人工再滤后无合格条目，不凑满 10。涨星∩新锐=0。",
+      "rising_count": 10
+    },
+    "newcomers": [],
+    "rising": [
+      {
+        "break": "破星 2.8万",
+        "gained": 1219,
+        "lang": "Python",
+        "license": "MIT",
+        "owner": "elementalsouls",
+        "owner_type": "个人",
+        "rank": 1,
+        "repo": "Claude-BugHunter",
+        "seen": "续见",
+        "slogan": "用 Claude 去挖洞的技能大礼包",
+        "stars": 28541,
+        "tags": [
+          "热榜",
+          "GitStock∩Trending"
+        ],
+        "url": "https://github.com/elementalsouls/Claude-BugHunter",
+        "what": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+        "why": "连续多日占据涨星榜首位，安全向 Claude Code 技能包今日再涨一千星以上，并越过 2.8 万星。"
+      },
+      {
+        "break": null,
+        "gained": 825,
+        "lang": "Shell",
+        "license": "MIT",
+        "owner": "obra",
+        "owner_type": "个人",
+        "rank": 2,
+        "repo": "superpowers",
+        "seen": "续见",
+        "slogan": "给智能体一套能落地的开发方法论",
+        "stars": 329870,
+        "tags": [
+          "热榜",
+          "GitStock∩Trending"
+        ],
+        "url": "https://github.com/obra/superpowers",
+        "what": "An agentic skills framework & software development methodology that works.",
+        "why": "高星智能体方法论仓继续留在榜眼前列，涨幅稳定，总星仍在 32 万级。"
+      },
+      {
+        "break": "破星 9千",
+        "gained": 717,
+        "lang": "Shell",
+        "license": "NOASSERTION",
+        "owner": "mjmirza",
+        "owner_type": "个人",
+        "rank": 3,
+        "repo": "app-store-compliance",
+        "seen": "续见",
+        "slogan": "上架被拒的常见坑，先过一遍",
+        "stars": 9170,
+        "tags": [
+          "热榜",
+          "GitStock∩Trending"
+        ],
+        "url": "https://github.com/mjmirza/app-store-compliance",
+        "what": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
+        "why": "上架拒稿与法规节点手册今日越过 9 千星，说明应用商店合规仍是开发者痛点。"
+      },
+      {
+        "break": null,
+        "gained": 657,
+        "lang": "TypeScript",
+        "license": "AGPL-3.0",
+        "owner": "firecrawl",
+        "owner_type": "组织",
+        "rank": 4,
+        "repo": "firecrawl",
+        "seen": "续见",
+        "slogan": "一张网搜、刮、接五百多个数据源",
+        "stars": 212941,
+        "tags": [
+          "热榜",
+          "GitStock∩Trending"
+        ],
+        "url": "https://github.com/firecrawl/firecrawl",
+        "what": "Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.",
+        "why": "多源搜索与刮取基础设施连续在榜，今日涨幅仍在六百星以上。"
+      },
+      {
+        "break": null,
+        "gained": 617,
+        "lang": "Python",
+        "license": "Apache-2.0",
+        "owner": "HKUDS",
+        "owner_type": "组织",
+        "rank": 5,
+        "repo": "CLI-Anything",
+        "seen": "续见",
+        "slogan": "让所有软件都能被智能体当命令行用",
+        "stars": 68149,
+        "tags": [
+          "热榜",
+          "GitStock∩Trending"
+        ],
+        "url": "https://github.com/HKUDS/CLI-Anything",
+        "what": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
+        "why": "让软件对智能体可调用的仓库继续留在中游，涨幅靠前。"
+      },
+      {
+        "break": "破星 2.1万",
+        "gained": 609,
+        "lang": "Python",
+        "license": "GPL-3.0",
+        "owner": "XiaoYouChR",
+        "owner_type": "个人",
+        "rank": 6,
+        "repo": "Ghost-Downloader-3",
+        "seen": "续见",
+        "slogan": "一个下载器想包圆所有下载",
+        "stars": 21092,
+        "tags": [
+          "热榜",
+          "GitStock∩Trending"
+        ],
+        "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
+        "what": "The only downloader you need. 下载器的集大成者。",
+        "why": "综合下载器今日越过 2.1 万星，仍是非技能类里涨得快的仓。"
+      },
+      {
+        "break": null,
+        "gained": 559,
+        "lang": "Python",
+        "license": "MIT",
+        "owner": "zhouxiaoka",
+        "owner_type": "个人",
+        "rank": 7,
+        "repo": "autoclip",
+        "seen": "续见",
+        "slogan": "一条长视频链接，自动剪成短视频",
+        "stars": 18624,
+        "tags": [
+          "热榜",
+          "GitStock∩Trending"
+        ],
+        "url": "https://github.com/zhouxiaoka/autoclip",
+        "what": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
+        "why": "本地优先的开源剪辑工具连续在榜，涨幅较头部略收。"
+      },
+      {
+        "break": null,
+        "gained": 556,
+        "lang": "Python",
+        "license": "MIT",
+        "owner": "mvanhorn",
+        "owner_type": "个人",
+        "rank": 8,
+        "repo": "last30days-skill",
+        "seen": "续见",
+        "slogan": "把网上近一个月的讨论收成一篇",
+        "stars": 77454,
+        "tags": [
+          "热榜",
+          "GitStock∩Trending"
+        ],
+        "url": "https://github.com/mvanhorn/last30days-skill",
+        "what": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
+        "why": "多源近一个月调研技能仍留在榜后段，涨幅与昨日同一量级。"
+      },
+      {
+        "break": "破星 7.5万",
+        "gained": 532,
+        "lang": "HTML",
+        "license": "MIT",
+        "owner": "cathrynlavery",
+        "owner_type": "个人",
+        "rank": 9,
+        "repo": "diagram-design",
+        "seen": "续见",
+        "slogan": "给编程智能体的编辑级示意图",
+        "stars": 75464,
+        "tags": [
+          "热榜",
+          "GitStock∩Trending"
+        ],
+        "url": "https://github.com/cathrynlavery/diagram-design",
+        "what": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+        "why": "给编程智能体用的示意图技能仓今日越过 7.5 万星。"
+      },
+      {
+        "break": "破星 8万",
+        "gained": 461,
+        "lang": "TypeScript",
+        "license": "NOASSERTION",
+        "owner": "toeverything",
+        "owner_type": "组织",
+        "rank": 10,
+        "repo": "AFFiNE",
+        "seen": "首见",
+        "slogan": "开源的 Notion 加白板替代",
+        "stars": 80341,
+        "tags": [
+          "热榜",
+          "GitStock∩Trending"
+        ],
+        "url": "https://github.com/toeverything/AFFiNE",
+        "what": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.",
+        "why": "开源知识库今日新入本榜 Top10，并越过 8 万星。"
+      }
+    ]
+  },
+  "metrics": {
+    "finsec": 0,
+    "gh_newcomers": 0,
+    "gh_rising": 10,
+    "hard_gate": 0,
+    "home_related": "4/10",
+    "news": 7,
+    "news_detail": 7,
+    "news_detail_morning": 5,
+    "news_detail_noon": 2,
+    "news_morning": 5,
+    "news_noon": 2,
+    "papers": 2,
+    "polfin": 3,
+    "polfin_detail": 3,
+    "polfin_detail_morning": 2,
+    "polfin_detail_noon": 1,
+    "polfin_morning": 2,
+    "polfin_noon": 1
+  },
+  "news": [
+    {
+      "arch_impact": null,
+      "background": "College Board 运营 SAT、AP 考试和 CSS Profile 助学金资料提交。美国大学申请季对账户开通和助学金材料时效很敏感，系统一旦停用，会直接卡住申请节奏。",
+      "channel": "公开信号",
+      "detail": true,
+      "domain": "其他安全",
+      "facts": "College Board 官方更新页称，已发现影响部分用户账户与产品的未授权活动。初步评估认为，活动涉及“近期也被用于进入其他大型机构系统的复杂 AI 工具”；调查仍在进行。活动触及学生与专业人士用于创建新账户、以及提交助学金 CSS Profile 申请的系统，使攻击者得以访问一部分用户的基本账户信息，并在部分情况下发起密码重置。发现后已加强防护，并通知联邦执法部门。官方称迄今没有证据表明考试成绩与考试内容库被不当访问。已有账户仍可登录，但功能收窄；新账户无法创建，CSS Profile 暂时停用。受影响用户将收到电子邮件说明。该页未标注精确发布时间；NPR、CBS、BleepingComputer 等公开报道集中于 2026-11-29。周末午间未收录，本波按补报写入。",
+      "finsec": false,
+      "first_source_at": "College Board 官方更新页（本波核到）；公开报道集中于 2026-11-29（NPR / CBS / BleepingComputer）",
+      "hard_gate": false,
+      "id": "n-20261130-01",
+      "links": [
+        {
+          "label": "College Board 官方更新",
+          "url": "https://newsroom.collegeboard.org/securityupdate"
+        },
+        {
+          "label": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/"
+        },
+        {
+          "label": "CBS News",
+          "url": "https://www.cbsnews.com/news/college-board-cyberattack-financial-aid-accounts/"
+        }
+      ],
+      "title": "【补报】College Board 确认申请季账户与助学金 CSS Profile 系统遭未授权访问",
+      "wave": "晨间",
+      "why": "这是申请季把“开户 + 助学金材料”同时停下的官方确认事件。AI 工具只是校方的初步判断，不宜写成已证实的攻击方法。目前没有成绩库失守的证据，但密码重置和邮箱通知会抬高钓鱼风险。"
+    },
+    {
+      "arch_impact": null,
+      "background": "Cloud One 是美国空军 2017 年起建设的旗舰云平台，整合微软、亚马逊、甲骨文与 Alphabet 的资源，承载人事与薪酬、后勤维修，以及汇集防空雷达等信息的指挥控制应用。",
+      "channel": "公开信号",
+      "detail": true,
+      "domain": "其他安全",
+      "facts": "路透社 2026-11-27 11:01 UTC（19:01 +08）独家报道，三名知情人士称黑客侵入 Cloud One；其中两人称，入侵是在近一个月左右的升级工作中被发现，并已造成平台中断。路透未能确定攻击者身份、入侵全貌，以及是否有数据被窃。空军向路透发表声明，称“不对特定网络与系统的安全态势、漏洞或运行状态置评”，并称持续采取审慎措施保护信息、系统与任务能力。报道还提到，美军网军（Cyber Command，负责网络作战与防御的部队）被叫去评估损失。美联社另引述一名未获授权公开讨论的人士，称入侵发生在 2026 年初，是“小麻烦”，未影响关键任务或机密系统；路透稿未采用这一定性。事实以路透对知情人士的转述和空军“不置评”声明为准，不写成已确认失窃或已危及作战系统。该稿发于周五午间之后，周末两波均未收录，本波按补报写入。",
+      "finsec": false,
+      "first_source_at": "路透社 2026-11-27 11:01 UTC（19:01 +08）",
+      "hard_gate": false,
+      "id": "n-20261130-02",
+      "links": [
+        {
+          "label": "路透独家",
+          "url": "https://www.reuters.com/3fec1b0a85a0/world/hackers-breach-us-air-force-flagship-cloud-one-computing-platform-2026-11-27/"
+        },
+        {
+          "label": "美联社",
+          "url": "https://apnews.com/article/air-force-hacking-cloud-computing-ai-ea8437e0d7d1017838713ef11c984f82"
+        }
+      ],
+      "title": "【补报】路透：黑客侵入美国空军旗舰云平台 Cloud One，范围与是否失窃未明",
+      "wave": "晨间",
+      "why": "这是对美军最大云平台之一的入侵报道，可能触及人事、薪酬、后勤甚至防空相关应用的控制面。目前只有匿名知情人士和“不置评”，范围和失窃仍是缺口，不宜把美联社的“小事”或路透的“可能危及”任一说当成已核实结论。"
+    },
+    {
+      "arch_impact": null,
+      "background": "WP Rocket 是安装量很大的 WordPress 加速插件。它会在访客浏览器里测量页面，并把结果报到一个公开的 AJAX 接口，再据此做优化。接口若对上报地址校验不严，就可能被改写成在服务器上落可执行文件。",
+      "channel": "公开信号",
+      "detail": true,
+      "domain": "其他安全",
+      "facts": "WP Rocket 官方通告称，CVE-2026-125812 影响 3.15 至 3.24.1、且开启了“CSS 背景图延迟加载（LazyLoad for CSS background images）”或“自行托管 Google 字体（Self-host Google Fonts / Host Fonts Locally）”的站点，攻击者可在未登录情况下执行任意代码。官方写明该问题已在 2026-11-19 发布的 3.24.2 中修复，并提醒：更新或关闭功能并不能清除攻击者此前植入的文件，曾暴露的站点应检查异常 PHP 文件。Patchstack 2026-11-27 发文，称这是未授权远程代码执行（RCE，无需登录即可在服务器上运行攻击者代码），CVSS 9.8，插件安装量超过 550 万；遥测显示首次利用尝试出现在 2026-11-25 15:27 UTC，次日自动攻击上升到当天阻断数万次。两条被滥用的优化功能默认关闭，但在做了性能调优的站点上常见。攻击打向 admin-ajax.php 的 action=rocket_beacon 测量接口。关注账号 @IntCyberDigest 于 2026-11-29 19:45 +08 转述。周末午间未收录，本波按补报写入。",
+      "finsec": false,
+      "first_source_at": "WP Rocket 官方通告（修复版 2026-11-19）；Patchstack 2026-11-27；关注账号转述 2026-11-29 19:45 +08",
+      "hard_gate": false,
+      "id": "n-20261130-03",
+      "links": [
+        {
+          "label": "WP Rocket 官方通告",
+          "url": "https://wp-rocket.me/docs/wp-rocket-security-advisory-and-mitigation-steps-for-cve-2026-125812/"
+        },
+        {
+          "label": "Patchstack",
+          "url": "https://patchstack.com/articles/critical-wp-rocket-rce-cve-2026-125812-under-active-attack/"
+        },
+        {
+          "label": "关注账号转述",
+          "url": "https://x.com/IntCyberDigest/status/2127005905975947293"
+        }
+      ],
+      "title": "【补报】WP Rocket 未授权远程代码执行（CVE-2026-125812）已在野，官方催更 3.24.2",
+      "wave": "晨间",
+      "why": "这是针对超 550 万安装量插件的未授权 RCE，而且已经从手工试探转到自动化利用。修到 3.24.2 只关掉入口，不等于清理已植入的 webshell（网页后门脚本），对托管大量 WordPress 站点的团队是即时代价。"
+    },
+    {
+      "arch_impact": null,
+      "background": "Jagex 运营 RuneScape 与 Old School RuneScape。游戏账号一旦邮箱和二次验证（2FA，登录时的第二重验证）材料被取，后续往往伴随大规模钓鱼。",
+      "channel": "公开信号",
+      "detail": true,
+      "domain": "其他安全",
+      "facts": "Jagex 在官网《November 28 Downtime》中确认，2026-11-28 发现部分系统遭到未授权访问。可能被访问的信息包括：电子邮箱、哈希后的密码（官方称“很难还原成明文”）、以及认证器令牌信息；初步调查显示未见游戏数据、支付信息或其他敏感数据暴露。发现后立即关闭登录服务器，并重置全部认证令牌；登录恢复后，验证码改发到账户邮箱，原认证器应用暂不可用，需重新设置。官方提醒改密、不要重复使用密码，并警惕钓鱼，因为邮箱已被暴露。后续更新称登录已稳定，部分邮箱服务商因邮件量对 2FA 邮件限速；并表示将在本周公布对停机时间的补偿（Make Good）。The Verge、PCGamesN 等亦有报道。关注账号 @IntCyberDigest 于 2026-11-29 20:45 +08 转述。周末午间未收录，本波按补报写入。",
+      "finsec": false,
+      "first_source_at": "Jagex 官网通告 2026-11-28；关注账号转述 2026-11-29 20:45 +08",
+      "hard_gate": false,
+      "id": "n-20261130-04",
+      "links": [
+        {
+          "label": "Jagex 官方通告",
+          "url": "https://secure.runescape.com/m=news/november-28-downtime"
+        },
+        {
+          "label": "The Verge",
+          "url": "https://www.theverge.com/tech/1045947/runescape-breach"
+        },
+        {
+          "label": "关注账号转述",
+          "url": "https://x.com/IntCyberDigest/status/2127021004509643168"
+        }
+      ],
+      "title": "【补报】RuneScape 开发商 Jagex 确认系统遭未授权访问，邮箱、哈希密码与认证令牌或被取",
+      "wave": "晨间",
+      "why": "这是官方确认的账号体系入侵：邮箱暴露加上认证令牌被重置，短期会把玩家赶到邮箱验证，也给钓鱼提供了窗口。官方否认支付与游戏数据暴露，但未说明入侵入口和持续时间。"
+    },
+    {
+      "arch_impact": null,
+      "background": "周六午间已报 n-20261128-04：网络监控软件 Cacti 1.2.31 存在未修补、公开概念验证（PoC）的访客侧远程代码执行链，报道称约四次 HTTP 请求即可，常被称作 4HTTP2ROOT。",
+      "channel": "公开信号",
+      "detail": true,
+      "domain": "其他安全",
+      "facts": "@TheHackersNews 于 2026-11-29 08:26 +08 更新称，修复已合入所有活跃分支，用于解决 Cacti 1.2.31 中的未授权远程代码执行链；正式版 1.2.32 仍待发布，并建议不要等待发版、先打已合入的补丁并采取缓解措施。THN 指向其原报道。本环境未见 Cacti 官方另发 1.2.32 下载公告，故不写成“已全量发版”。",
+      "finsec": false,
+      "first_source_at": "The Hacker News 更新帖 2026-11-29 08:26 +08",
+      "hard_gate": false,
+      "id": "n-20261130-05",
+      "links": [
+        {
+          "label": "THN 更新帖",
+          "url": "https://x.com/TheHackersNews/status/2126956016810229805"
+        },
+        {
+          "label": "THN 原报道",
+          "url": "https://thehackernews.com/2026/11/unpatched-cacti-zero-day-enables-rce-in.html"
+        }
+      ],
+      "title": "【续报】Cacti 为 4HTTP2ROOT 零日合入补丁，正式版 1.2.32 仍待发布",
+      "wave": "晨间",
+      "why": "公开 PoC 还在、正式版未出的窗口里，合入补丁降低了“完全无修”的风险，但只看发行说明、不跟分支补丁的运营方仍暴露着。需要把“已有补丁可打”和“1.2.32 已发布”分开写。"
+    },
+    {
+      "arch_impact": null,
+      "background": "11-28 开发者 Noah 发帖称自己的 Google 账号被封，时间点正值他使用谷歌智能体编程产品 Antigravity（代理式编程环境）之际。帖文大量传播后，开发者担心 Gemini 或 Antigravity 订阅会株连 Gmail、相册等主账号。",
+      "channel": "关注流",
+      "detail": true,
+      "domain": "AI产品",
+      "facts": "谷歌官方账号 @NewsFromGoogle 于 2026-11-30 10:03 +08 发长帖，称 Noah 的临时停用“是我们这边的失误，与 AI 使用无关”：自动化系统在寻找账号被劫持或滥用的异常信号时出现了误报（false positive，把正常使用错判成风险）。谷歌同时划清政策：若用户违反 Antigravity 或 Gemini 的禁止使用规则，标准做法是先警告，再只关闭该项服务，不会因此切断整个 Google 账号。为减少类似误伤，公司将扩大短信验证覆盖，让更多人可以自行解封。CEO 桑达尔·皮查伊（Sundar Pichai）于 12:06 +08 引用同一事件，确认“是自动化账号安全信号，不是 Antigravity 使用导致”，并称“从明天起”扩大短信验证，即自 12 月 1 日起滚动上线。Noah 已在 11-29 表示账号恢复，并称根因更像是“账号闲置 + 激活试用礼品”触发了风控，而非 Antigravity 本身。",
+      "finsec": false,
+      "first_source_at": "谷歌官方账号 @NewsFromGoogle 2026-11-30 10:03 +08；CEO 皮查伊 12:06 +08 再确认",
+      "hard_gate": false,
+      "id": "n-20261130-06",
+      "links": [
+        {
+          "label": "谷歌官方说明",
+          "url": "https://x.com/NewsFromGoogle/status/2127222026578563134"
+        },
+        {
+          "label": "皮查伊确认",
+          "url": "https://x.com/sundarpichai/status/2127253022636130380"
+        },
+        {
+          "label": "9to5Google 转述",
+          "url": "https://9to5google.com/2026/11/29/google-account-suspensions-sms/"
+        }
+      ],
+      "title": "谷歌官方：开发者账号停用是反劫持误报，与 Antigravity 无关，并将扩大短信自助解封",
+      "wave": "午间",
+      "why": "这不是新产品发布，而是官方第一次把“AI 工具不会株连 Google 主账号”写成可引用的口径，并给出可操作的解封改进。争议已经从单一误封扩到开发者还敢不敢把生产账号绑在谷歌模型上；官方回应来得及时，但社区是否买账，仍要看短信自助解封能否覆盖这类误报，以及后续会不会再出现主账号被连带冻结的案例。"
+    },
+    {
+      "arch_impact": null,
+      "background": "Rhysida 是 2023 年出现的勒索软件即服务（RaaS，把加密工具租给附属去下手）。Metabase 是开源商业智能平台（把数据库做成看板）；CVE-2026-72898 允许未登录者通过密码重置接口注入 SQL，进而拿到管理员权限。官方已发补丁，新加坡网络安全局 11-4 已就在野利用发出警报。",
+      "channel": "公开信号",
+      "detail": true,
+      "domain": "AI安全",
+      "facts": "印度安全公司 CloudSEK 在标注日期为 2026-11-29 的调查中写道，一个 Rhysida 附属的暂存服务器目录对外暴露，其中有定制的命令与控制（C2）框架、批量利用工具、Rhysida 加密器构建，以及来自美国、欧洲、印度、巴西和印度尼西亚的失窃数据。贯穿作业流程的是开源编码智能体 OpenCode：运维人员保留了重新进入的提示词，以及按项目划分的任务、事实和进度文件，让新的智能体会话能接着上次做。记录显示，勒索软件已在教育、医疗等机构部署或待命，并先打备份。CloudSEK 称，单是 Metabase 漏洞 CVE-2026-72898 就让该运维人员在多个国家的业务数据库上取得管理员权限；所有已确认的突破口都来自泄露凭据、默认密码或未修补软件。报告发布前已向相关国家 CERT 或尚未出现在泄露站上的受害者做协同通报。Metabase 官方补丁包括 0.58.24、0.59.21、0.60.17、0.61.11、0.62.9、0.63.5（及对应企业版 1.x）；若不能立刻升级，可临时封禁 /api/session/reset_password。不要把本报告写成新的零日披露——该漏洞的在野利用此前已被公开预警。",
+      "finsec": false,
+      "first_source_at": "CloudSEK 报告标注 2026-11-29；关注账号 @IntCyberDigest 2026-11-30 07:45 +08 转述",
+      "hard_gate": false,
+      "id": "n-20261130-07",
+      "links": [
+        {
+          "label": "CloudSEK 调查",
+          "url": "https://www.cloudsek.com/blog/rhysida-ransomware-ai-assisted-cyberattacks"
+        },
+        {
+          "label": "Metabase 官方通告",
+          "url": "https://www.metabase.com/blog/security-update"
+        },
+        {
+          "label": "新加坡 CSA 警报（11-4）",
+          "url": "https://www.csa.gov.sg/alerts-and-advisories/alerts/al-2026-158/"
+        }
+      ],
+      "title": "【补报】CloudSEK：Rhysida 附属暴露服务器显示其用开源智能体 OpenCode 辅助攻击，并利用 Metabase CVE-2026-72898 取得多国库权",
+      "wave": "午间",
+      "why": "新信息不是这枚 CVE 本身，而是把“开源编码智能体被写进勒索软件日常作业、还能靠交接文件续跑”落到了可核的作战服务器上。防御方面对的不只是新漏洞，还有早已有补丁的入口被自动化跑批。自托管且暴露在公网的 Metabase 实例若还未升级，风险仍然具体。"
+    }
+  ],
+  "papers": [
+    {
+      "dair_url": "https://x.com/dair_ai/status/2126725685175783663",
+      "short": "读世界模型，少用强化学习",
+      "url": "https://arxiv.org/abs/2611.34656",
+      "what": "作者问：智能体若能直接阅读模拟器源码，还要不要做任务向强化学习。做法是让编码智能体读环境源码、把控制策略写成程序，再用在线反馈或离线数据改写，而不做针对该任务的强化学习训练。测试涵盖 SMAC、MPE、MiniGrid、Box2D、D4RL、BabyAI，对照 QMIX、MAPPO、DQN、PPO、DreamerV3（训练 200 万至 1000 万环境步）。@dair_ai 转述，合成策略在更少交互下达到或超过这些基线；在 D4RL maze2d-umaze 上，智能体策略得分 154.0，CQL 为 94.7。",
+      "why": "它把“会读模拟器的编码智能体”直接拿来挑战常用强化学习基线，适合关心智能体还要不要烧大量交互次数的人。"
+    },
+    {
+      "dair_url": "https://x.com/dair_ai/status/2126726778274345451",
+      "short": "循环语言模型从更深输出里学",
+      "url": "https://arxiv.org/abs/2611.33468",
+      "what": "微软等把 OLMo-2-1B 改成共享循环块，让每个 token 多跑几遍同一块。@dair_ai 转发的介绍称：循环模型可以在没有标签或正确性过滤器的情况下，用自己更深的输出继续训练；额外遍次会在第一遍已经排在前面的词之间重新分配概率。",
+      "why": "循环语言模型回潮，这篇把“多走几步深度当训练信号”写清楚了，和只靠加层或加上下文的路线不同。介绍来自 @dair_ai 转发，细节以论文页为准。"
+    }
+  ],
+  "polfin": [
+    {
+      "angle": "选举与欧洲政经",
+      "arch_impact": null,
+      "background": "社会党首相佩德罗·桑切斯（Pedro Sánchez）执政约八年，是欧盟内为数不多的重量级中左翼政府之一。11-29 的大选将决定西班牙下一步税收、能源、移民劳工政策，以及马德里在欧盟里的位置。",
+      "channel": "关注流+公开信号",
+      "detail": true,
+      "facts": "西班牙 11-29 举行大选。BBC 直播称，计票超过 96% 时人民党（PP）约 133 席、极右翼 Vox 约 52 席、社会党约 115 席，国会绝对多数线为 176 席；接近完整计票时，两党（加纳瓦拉一小盟）合计约 186 席。桑切斯承认败选，称之为“悲伤的夜晚”，并称进步阵营未能强过右翼。POLITICO 2026-11-29 21:22 CET（30 日 04:22 +08）报道，计票几乎完成时人民党约 134 席、Vox 约 52 席，合计 186，为 350 席国会中的稳定多数；这结束了桑切斯的八年执政，并可能自佛朗哥独裁结束以来首次把极右翼带入中央政府。人民党领袖阿尔贝托·努涅斯·费霍（Alberto Núñez Feijóo）在胜选演说中点名祝贺 Vox 领袖圣地亚哥·阿巴斯卡尔（Santiago Abascal），但 Vox 是否正式入阁、还是只提供外部支持，当时尚未确认。关注流 @Polymarket 于 2026-11-30 07:14 +08 报道桑切斯承认败选。对欧元区和西班牙资产而言，组阁结果可能牵动税收、银行税、能源与移民劳工政策，但新政府经济纲领尚未落地，不宜把未宣布的政策写成已定。",
+      "finsec": false,
+      "first_source_at": "选举日 2026-11-29；BBC 直播计票；POLITICO 21:22 CET（30 日 04:22 +08）；关注流 @Polymarket 30 日 07:14 +08",
+      "hard_gate": false,
+      "id": "pf-20261130-01",
+      "links": [
+        {
+          "label": "BBC 直播",
+          "url": "https://www.bbc.com/news/live/ck1ew0l2dj6dt"
+        },
+        {
+          "label": "POLITICO",
+          "url": "https://www.politico.eu/article/spain-swings-right-in-election-early-results-suggest/"
+        },
+        {
+          "label": "关注流 @Polymarket",
+          "url": "https://x.com/Polymarket/status/2127179544759345319"
+        }
+      ],
+      "title": "西班牙人民党与 Vox 合计拿下多数，桑切斯承认败选",
+      "wave": "晨间",
+      "why": "这是欧元区大型经济体的政权更迭，也移除了欧盟里一个公开批评特朗普的中左翼重量级政府。市场含义取决于人民党与 Vox 如何分权，现在还停在选举结果，而不是已公布的财政或移民法案。"
+    },
+    {
+      "angle": "出口管制",
+      "arch_impact": null,
+      "background": "美国对英伟达高端 AI 芯片的出口许可在 11-19 收紧后，本月已出现东南亚停运、MATCH Act 等后续。黄仁勋上周复职后，下一步直接面对的是国会，而不是产品发布会。",
+      "channel": "关注流+公开信号",
+      "detail": true,
+      "facts": "白宫快速回应账号 @RapidResponse47 于 2026-11-29 21:43 UTC（30 日 05:43 +08）发布南草坪问答视频：被问及“中国是否应获得英伟达 Blackwell 产品”时，特朗普回答“不，他们不应该有。不——不能给 Blackwell。”关注流见到对该视频的转发。彭博 11-29 报道称，复职后的黄仁勋将面对议员对中方间谍活动与芯片走私的关切，其“回归巡演”下一站是国会。公开报道还提到，众议院闭门问询与参议院银行委员会公开听证安排在随后数日。这与本月已报的出口管制线是同一主题的增量表态，不是新的法律文本；先前“两三年后或可对华出售 Blackwell”的口径与此次“现在不行”并不矛盾，但需以正式听证记录为准，不把社交媒体视频写成已签署的新禁令。",
+      "finsec": false,
+      "first_source_at": "白宫快速回应视频 2026-11-29 21:43 UTC（30 日 05:43 +08）；彭博 11-29 报道",
+      "hard_gate": false,
+      "id": "pf-20261130-02",
+      "links": [
+        {
+          "label": "白宫快速回应视频",
+          "url": "https://x.com/RapidResponse47/status/2127156537181319178"
+        },
+        {
+          "label": "彭博（经彭博通讯社转发）",
+          "url": "https://bloom.bg/4CNt84n"
+        },
+        {
+          "label": "关注流转发",
+          "url": "https://x.com/peterwildeford/status/2127174012539215951"
+        }
+      ],
+      "title": "特朗普再表态中国不应获得 Blackwell，黄仁勋将赴国会面对芯片走私与出口管制质询",
+      "wave": "晨间",
+      "why": "总统当面把“现在不给 Blackwell”又说了一遍，且时间点就在黄仁勋赴国会之前，会立刻影响对华供货预期和走私执法的政治压力。真正的变量仍是听证上的质询，以及出口许可是否再收一档。"
+    },
+    {
+      "angle": "出口管制",
+      "arch_impact": null,
+      "background": "彭博上周五报道，一套由技嘉组装、含 72 颗受对华出口限制的英伟达 Blackwell 芯片的机柜，出现在上海一座数据中心，并与商人 Alice Huang（与英伟达 CEO 黄仁勋无亲属关系）有关联。晨间已报特朗普再表态“不应给中国 Blackwell”，以及黄仁勋将赴国会面对芯片走私与出口管制质询。",
+      "channel": "关注流+公开信号",
+      "detail": true,
+      "facts": "技嘉发言人 Vincent Liu 在周一记者会上说，公司已根据序列号，把这批在上海被报道发现的、装有违禁英伟达芯片的 AI 服务器，追溯到 2025 年末发往一名马来西亚客户的出货；公司称设备本不该出现在上海，也不清楚如何到达那里。路透援引该公司称，若发现该客户违反防转移协议，将立即停运；技嘉相信在发出那台被彭博追到上海的服务器之后，还向同一客户做了小批量后续出货。该公司未说明该客户是否为上周被美方列入黑名单、与 Alice Huang 有关的新加坡公司 Megaspeed。技嘉称已取得出货所需的出口许可，并否认是介绍 Alice Huang 与黄仁勋认识的一方。路透称技嘉股价周一早盘下跌近 6%。本波核到路透报道（@Reuters 2026-11-30 12:10 +08）及《新海峡时报》转载。",
+      "first_source_at": "技嘉周一记者会；路透 @Reuters 2026-11-30 12:10 +08",
+      "hard_gate": false,
+      "id": "pf-20261130-03",
+      "links": [
+        {
+          "label": "路透报道（官方账号）",
+          "url": "https://x.com/Reuters/status/2127253809072054712"
+        },
+        {
+          "label": "路透短链",
+          "url": "https://reut.rs/4zPNyGS"
+        },
+        {
+          "label": "新海峡时报转载",
+          "url": "https://www.nst.com.my/business/corporate/2026/11/1589018/taiwans-gigabyte-traces-banned-nvidia-chips-reportedly-china"
+        }
+      ],
+      "title": "【续报】技嘉：上海发现的违禁 Blackwell 服务器序列号可追溯至 2025 年末发往马来西亚客户的出货",
+      "wave": "午间",
+      "why": "这把“Blackwell 如何出现在上海”从报道推进到组装厂认领出货路径，但路径在马来西亚客户之后就断了。它加强了“出口管制的执行难点在第三国转运”这一判断，也会给黄仁勋赴国会质询再添一层具体的供应链问题。目前还没有美方对技嘉本身立案的公开信息，不宜写成已认定的违法出货。"
+    }
+  ],
+  "schema": "qianji.briefing.daily.v1",
+  "sources": [
+    "X Home（关注流；账号 1876665128432934913 @veiledempyrean；6 页硬顶，实际窗 2026-11-30 05:41–07:40 +08。请求 start_time 2026-11-29T05:00:00Z 以接周日午间终点 13:10 +08，因分页未抵达；缺口 2026-11-29 13:10–30 日 05:41 +08 由公开检索补，不假装扫全）",
+    "公开 X search_posts_all / search_news / get_users_posts（公开搜索 start_time 2026-11-29T05:00:00Z；@dair_ai 论文窗 start_time 2026-11-28T16:00:00Z；search_news 只作线索）",
+    "公开检索与站外印证（College Board 官方更新页、BleepingComputer / CBS；路透 Cloud One 独家与美联社；WP Rocket 官方通告与 Patchstack；Jagex 官网通告与 The Verge；The Hacker News Cacti 更新；BBC / POLITICO 西班牙大选；白宫快速回应视频与彭博对黄仁勋国会行程的报道；arXiv 2611.34656、2611.33468）",
+    "GitHub：GitStock 日榜 JSON（日键 2026-11-29 UTC，今日键 404 回落）+ GitHub Trending daily HTML（脚本抽成小 JSON）对照合并；GH Archive 缺源（无 GCP），未假装扫描",
+    "X Home 午间（关注流；同一账号；本波实际扫 10 页，窗 2026-11-30 10:09–约 12:50 +08。未抵达晨间 Home 终点 07:40 +08，缺口 07:40–10:09 +08 由公开检索补，不假装扫全）",
+    "公开 X 检索午间（start_time 2026-11-29T23:30:00Z；search_news 只作线索；论文与 GitHub 本波不重扫）",
+    "公开检索与站外印证（@NewsFromGoogle / @sundarpichai 与 9to5Google；CloudSEK 报告与 Metabase 官方通告、新加坡 CSA 11-4 警报；路透技嘉报道与《新海峡时报》转载）"
+  ],
+  "summary": "午间增量：谷歌官方承认开发者 Noah 的账号停用是反劫持系统误报，与 Antigravity / Gemini 使用无关，并承诺 AI 服务违规只关该服务、自 12 月 1 日起扩大短信自助解封；CloudSEK 11-29 报告称，一个 Rhysida 勒索软件附属的暴露服务器显示其用开源智能体 OpenCode 辅助作战，并利用已有补丁的 Metabase 漏洞 CVE-2026-72898 取得多国业务库管理员权限。政经上，技嘉周一称上海发现的违禁英伟达 Blackwell 服务器序列号可追溯至 2025 年末发往马来西亚客户的出货，公司称不知如何流入上海。晨间周末补报（College Board、Cloud One、WP Rocket、Jagex、Cacti；西班牙大选与特朗普 Blackwell 表态）仍见下栏。",
+  "timezone": "Asia/Shanghai",
+  "updated_at": "2026-11-30T13:25:00+08:00",
+  "wave": "午间"
+}
