@@ -337,7 +337,14 @@ const missedDay = selectStage(briefings, new Date("2026-11-07T04:00:00Z"));
 if (missedDay.daily || !missedDay.weekly || missedDay.week !== "2026-W45") {
   fail("stage selector should keep this week's weekly when today's daily is missing");
 }
-const missedBoth = selectStage(briefings, new Date("2026-12-01T04:00:00Z"));
+const sampleWeekBriefings = {
+  daily: briefings.daily.filter((item) => item.date === "2026-11-05" || item.date === "2026-11-06"),
+  weekly: briefings.weekly.filter((item) => item.week === "2026-W45"),
+};
+const missedBoth = selectStage(sampleWeekBriefings, new Date("2099-06-15T04:00:00Z"));
+const probeHasContent = sampleWeekBriefings.daily.some((item) => item.date === missedBoth.date)
+  || sampleWeekBriefings.weekly.some((item) => item.week === missedBoth.week);
+if (probeHasContent) fail("off-sample probe must be a day and week absent from the sample input");
 if (missedBoth.daily || missedBoth.weekly) fail("stage selector should be empty off the sample week");
 
 const builtStage = selectStage(briefings);
