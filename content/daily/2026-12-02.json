@@ -293,20 +293,20 @@
     "gh_newcomers": 4,
     "gh_rising": 10,
     "hard_gate": 0,
-    "home_related": "4/9",
-    "news": 6,
-    "news_detail": 6,
+    "home_related": "5/14",
+    "news": 8,
+    "news_detail": 8,
     "news_detail_morning": 6,
-    "news_detail_noon": 0,
+    "news_detail_noon": 2,
     "news_morning": 6,
-    "news_noon": 0,
+    "news_noon": 2,
     "papers": 2,
-    "polfin": 3,
-    "polfin_detail": 3,
+    "polfin": 6,
+    "polfin_detail": 6,
     "polfin_detail_morning": 3,
-    "polfin_detail_noon": 0,
+    "polfin_detail_noon": 3,
     "polfin_morning": 3,
-    "polfin_noon": 0
+    "polfin_noon": 3
   },
   "news": [
     {
@@ -462,6 +462,72 @@
       "title": "USB2Shell（CVE-2026-98232）：恶意 U 盘可在锁屏的 Linux 上拿到 root",
       "wave": "晨间",
       "why": "它把“物理接触加一块特制 U 盘”重新变成对未打补丁 Linux 机器的高权限入口，而且绕过了锁屏和“不挂载就安全”的直觉。对笔记本、共享工位、展会演示机和数据中心的调试口，补丁优先级很高；在未出补丁或无法立即升级的环境，物理端口管控比软件提示更有用。"
+    },
+    {
+      "arch_impact": null,
+      "background": "开源权重（open-weights，把模型参数公开，允许别人下载、改训和在自有机器上运行）模型，过去几个月主要由非美国实验室领跑编程与智能体评测。Amazon 在 AWS re:Invent 上给出了自己的美国开源权重旗舰。",
+      "channel": "公开信号",
+      "detail": true,
+      "domain": "AI产品",
+      "facts": "Amazon 官方页标注 Published: December 01, 2026，介绍 Amazon Ergo：面向软件工程和智能体工作流的开源权重模型。官方写明它是混合专家（MoE，mixture-of-experts，每个 token 只走网络中的一部分专家、从而在总参数很大时仍控制单次计算量）Transformer，总参数 1.1 万亿，每个 token 实际激活 550 亿参数，上下文窗口 100 万 token，最大输出 12.8 万 token。AWS What’s New（Posted on: Dec 1, 2026）称 Ergo 已在 Amazon Bedrock 上线，可在 SageMaker AI 上用自有数据微调，也可把权重拿到自有硬件上部署；在 Bedrock 上承诺零数据留存、提示和输出不用于训练，并写明 Ergo 在中国不可用。官方定价为每百万输入 token 1 美元、每百万输出 token 3 美元；在 Trainium3 上称输出速度超过每秒 400 个 token，在 Trainium3SR（为解码阶段配备专用 SRAM 芯片）的 Turbo 模式下称可达每秒 2,200 个输出 token。官方称，在其报告的全部七项编程基准上，Ergo 位列美国开源权重模型第一，在其比较的全部开源权重模型中为第一或第二；具体分数因基准而异，且部分来自官方自行评测。杰夫·贝索斯（Jeff Bezos）于 2026-12-01 18:12 UTC（12-02 02:12 +08）发帖公布 1.1 万亿 / 550 亿激活等规格，该帖互动显著高于普通产品帖；@awscloud 于 19:51 UTC（03:51 +08）发官方介绍。上述时间均早于今日晨报定稿（07:55 +08），晨报未收录，本波按补报写入。",
+      "finsec": false,
+      "first_source_at": "@JeffBezos 2026-12-01 18:12 UTC（12-02 02:12 +08）；Amazon 官方页标注 December 01, 2026；AWS What’s New 标注 Posted on: Dec 1, 2026。晨报窗口内已公开但未收录，本波补报。",
+      "hard_gate": false,
+      "id": "n-20261202-07",
+      "links": [
+        {
+          "label": "Amazon 官方介绍",
+          "url": "https://www.aboutamazon.com/amazon-ergo"
+        },
+        {
+          "label": "AWS What’s New",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/"
+        },
+        {
+          "label": "AWS 新闻博客",
+          "url": "https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/"
+        },
+        {
+          "label": "@JeffBezos 介绍帖",
+          "url": "https://x.com/JeffBezos/status/2127828099622695164"
+        },
+        {
+          "label": "@awscloud 官方帖",
+          "url": "https://x.com/awscloud/status/2127853202699661765"
+        }
+      ],
+      "title": "【补报】Amazon 发布开源权重模型 Ergo：1.1 万亿参数的混合专家模型，已在 Bedrock 上线",
+      "wave": "午间",
+      "why": "这是美国大型云与电商公司把开源权重旗舰写成“可下载、可改训、可自托管”的一次明确放权，直接加入编程和智能体模型的价格与速度竞争。对要在自有环境跑模型、或希望少绑一家闭源实验室的团队，Ergo 提供了一条官方支持的新选项；基准领先的表述来自官方自己的对比，独立复现仍有待观察。"
+    },
+    {
+      "arch_impact": null,
+      "background": "把大模型用于防御性网络安全（找可利用漏洞、做红队演练）已是云厂商和模型实验室的重点，但也最容易把“新模型发布”听成“今天就能在生产环境随便用”。",
+      "channel": "公开信号",
+      "detail": true,
+      "domain": "AI安全",
+      "facts": "OpenAI 官方博客标注 December 1, 2026，题为《OpenAI and AWS expand partnership at re:Invent》。官方账号 @OpenAI 于 2026-12-02 00:30 UTC（08:30 +08，晨报定稿之后）发帖称，GPT-6.2 Cyber 是其新的网络安全模型，强调更强的网络任务表现和更高效的 token 使用。符合条件的客户将通过 OpenAI API、Codex 和 Amazon Bedrock 获得 GPT-6.2 Cyber 的早期访问；官方博客对 Bedrock 的表述是 GPT-6.2 Cyber “即将上线”（coming soon to Bedrock），同时写明：符合条件的 AWS 客户现在即可通过 Daybreak Red 使用 GPT-6 Cyber，通过 Daybreak Blue 使用 GPT-6 Sol 和 GPT-6 Luna，用于发现应用中的可利用缺陷并测试防御。为帮助关键服务行业起步，OpenAI 出资提供最高 2500 万美元的 AWS 积分，符合条件的客户每家可获得 5 万美元，用于 Bedrock 上符合资格的 Daybreak 模型，积分于 2027 年 3 月 31 日到期。双方还宣布联合的前线部署工程（forward deployed engineering，派人进驻客户自己的环境，协助把模型接到现有系统和流程里）项目。博客举例称，摩根大通正把 OpenAI Cyber 模型用在 Bedrock 上做红队和渗透测试；Robinhood 与 Notion 的安全负责人也为 Daybreak 与 AWS Continuum 的配合提供了评价。应用积分的入口见 OpenAI 与 AWS 的合作页。本条以官方博客为准，不把 6.2 Cyber 写成已在 Bedrock 上全面开放。",
+      "finsec": false,
+      "first_source_at": "OpenAI 官方博客标注 December 1, 2026；@OpenAI 2026-12-02 00:30 UTC（08:30 +08）",
+      "hard_gate": false,
+      "id": "n-20261202-08",
+      "links": [
+        {
+          "label": "OpenAI 官方博客",
+          "url": "https://openai.com/index/openai-aws-reinvent-2026/"
+        },
+        {
+          "label": "@OpenAI 官方帖",
+          "url": "https://x.com/OpenAI/status/2127923202923860274"
+        },
+        {
+          "label": "AWS 积分申请页",
+          "url": "https://openai.com/business/partners/aws/#daybreak-credit-interest"
+        }
+      ],
+      "title": "OpenAI 发布 GPT-6.2 Cyber，并与 AWS 扩大合作：为关键行业提供最高 2500 万美元云积分",
+      "wave": "午间",
+      "why": "这是 OpenAI 把网络安全专用模型和云上落地绑在一起的一次正式产品化：一边给防御团队新模型，一边用积分和驻场工程降低起步成本。对关键行业安全团队，眼前可用来做红队的是已开放的 GPT-6 Cyber 等 Daybreak 模型；6.2 Cyber 仍是早期访问、在 Bedrock 上尚未写成本日全面可用。把进攻性能力交给防御方，也会继续引出误用和责任边界问题。"
     }
   ],
   "papers": [
@@ -567,6 +633,97 @@
       "title": "【续报】黄仁勋国会闭门作证：路透称其否认泄密，CFO 称“一切完整”",
       "wave": "晨间",
       "why": "这是昨午预告的闭门作证落地后的第一轮公司与白宫口径：否认泄密、财务负责人强调经营完整、总统希望尽快结束问询。它并不等于调查结束或管制政策已经改口，但会直接影响本周围绕英伟达治理与出口合规的政治温度。"
+    },
+    {
+      "arch_impact": null,
+      "background": "今晨已报：彭博称商务部长 Howard Lutnick 拒绝出席原定 12 月 10 日的参议院银行委员会听证会，该听证涉及英伟达等相关出口管制；当时有参议员提到可能发出传票。",
+      "channel": "公开信号",
+      "detail": true,
+      "domain": "政治金融",
+      "facts": "路透官方账号于 2026-12-02 02:30 UTC（10:30 +08）发帖：白宫表示，Lutnick 将就英伟达出口问题出席参议院委员会听证。美联社账号随后于 02:48 UTC（10:48 +08）发帖称，在共和党籍委员会主席威胁发出传票之后，Lutnick 将出席参议院银行委员会关于英伟达的听证。美联社稿件标题为《White House says Lutnick will testify before Congress on Nvidia after GOP chair threatens subpoena》，更新时间写为 2026-12-01 8:50 PM CST。本条只记录白宫公开口径和美联社、路透已发出的上述表述；新的听证日期是否仍为 12 月 10 日，本波打开的页面未写成已确认，不臆测。",
+      "finsec": false,
+      "first_source_at": "@Reuters 2026-12-02 02:30 UTC（10:30 +08）；@AP 02:48 UTC（10:48 +08）；美联社稿更新 2026-12-01 8:50 PM CST",
+      "hard_gate": false,
+      "id": "pf-20261202-04",
+      "links": [
+        {
+          "label": "美联社",
+          "url": "https://apnews.com/article/nvidia-lutnick-jensen-huang-congress-subpoena-b198d4b37821cf50c874e6e0cdc87da9"
+        },
+        {
+          "label": "@AP 帖",
+          "url": "https://x.com/AP/status/2127958161675972798"
+        },
+        {
+          "label": "路透快讯",
+          "url": "https://reut.rs/4Akrgy6"
+        },
+        {
+          "label": "@Reuters 帖",
+          "url": "https://x.com/Reuters/status/2127953493889593725"
+        }
+      ],
+      "title": "【续报】白宫表示商务部长 Lutnick 将就英伟达出口管制出席参议院听证",
+      "wave": "午间",
+      "why": "这是今晨“拒绝出席”之后的程序转折：在传票威胁之后，白宫改口称部长将到场。它并不自动意味着出口管制政策已经改口，但会把 12 月的国会问询从“可能缺席”拉回到正式对质，并与黄仁勋作证、芯片流向调查叠在同一政治周期里。"
+    },
+    {
+      "arch_impact": null,
+      "background": "今晨已报作证后的第一轮公司与白宫口径：路透称黄仁勋否认泄密、首席财务官称“一切完整”，彭博称特朗普对其作证表示肯定。午间是议员在闭门问询结束后的公开表态。",
+      "channel": "公开信号",
+      "detail": true,
+      "domain": "政治金融",
+      "facts": "路透官方账号于 2026-12-02 04:25 UTC（12:25 +08）发帖：美国议员对英伟达首席执行官黄仁勋在闭门问询中，就其与一名被指为北京间谍的人士的婚外关系、以及先进芯片流入中国所作的回答表示怀疑，并称这些回答暴露出对国家安全问题的深刻误解。路透短链为 https://reut.rs/4jPQTkw（本波打开路透全文页返回 401，正文细节不以未打开的全文为准）。Axios 同日报道称，这场由众议院外交事务委员会与中国问题特设委员会进行的问询历时约 12 小时；外交事务委员会主席 Brian Mast 对记者表示，黄仁勋对多数问题的回答是 “I don’t know” 或 “I don’t recall”，并说如果他在宣誓下如实称不知情，那就存在对国家安全、军事应用与英伟达芯片交叉点的“有意无视”（willful blindness）。中国问题特设委员会主席 John Moolenaar 说，黄仁勋“对中国构成的挑战非常天真”。上述评价是议员的公开定性，不是已经查实的公司违法结论。",
+      "finsec": false,
+      "first_source_at": "@Reuters 2026-12-02 04:25 UTC（12:25 +08）；Axios 2026-12-02 报道",
+      "hard_gate": false,
+      "id": "pf-20261202-05",
+      "links": [
+        {
+          "label": "@Reuters 帖",
+          "url": "https://x.com/Reuters/status/2127982338877387131"
+        },
+        {
+          "label": "路透短链",
+          "url": "https://reut.rs/4jPQTkw"
+        },
+        {
+          "label": "Axios 报道",
+          "url": "https://www.axios.com/2026/12/02/jensen-huang-nvidia-gop-rebuke-china-smuggling"
+        }
+      ],
+      "title": "【续报】路透：国会议员对黄仁勋闭门作证的回答表示怀疑",
+      "wave": "午间",
+      "why": "今晨还是公司否认与白宫肯定，午间变成主持问询的委员会主席公开表示不满。这会加大本周围绕出口合规和治理的政治压力，也可能影响后续公开听证或管制讨论的语气；调查结果和政策是否收紧，仍要看后续程序，不能从议员措辞直接推出。"
+    },
+    {
+      "arch_impact": null,
+      "background": "美国限制先进 AI 芯片对华出口后，执法部门一直在查芯片是否经转口或云服务流入中国。英伟达今日同时面对国会问询和出口合规的舆论压力。",
+      "channel": "关注流+公开信号",
+      "detail": true,
+      "domain": "政治金融",
+      "facts": "彭博官方账号 @business 于 2026-12-02 04:15 UTC（12:15 +08）发帖，并出现在本波关注流：美国当局正加强对先进计算机芯片可能走私到中国的审查，包括近几周向英伟达发出传票，为正在进行的刑事调查提供协助，消息来源是知情人士。彭博新闻稿链至《DOJ sent subpoenas to Nvidia for help in chip smuggling probes》。Bloomberg Law 同稿（标注 December 2, 2026, 3:43 AM UTC）写明：英伟达不是这些调查的重点，而是被当作证人，协助检察官调查并可能起诉涉嫌违反美国出口管制法的行为；对英伟达的部分信息要求可追溯到数月前，另有一些是在该公司深陷危机期间发出的。本条按“知情人士向彭博介绍”记录，不把英伟达写成已被立案的调查对象。",
+      "finsec": false,
+      "first_source_at": "@business 2026-12-02 04:15 UTC（12:15 +08）；Bloomberg Law 标注 December 2, 2026, 3:43 AM UTC",
+      "hard_gate": false,
+      "id": "pf-20261202-06",
+      "links": [
+        {
+          "label": "彭博报道",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-02/doj-sent-subpoenas-to-nvidia-for-help-in-chip-smuggling-probes"
+        },
+        {
+          "label": "Bloomberg Law",
+          "url": "https://news.bloomberglaw.com/tech-and-telecom-law/doj-sent-subpoenas-to-nvidia-for-help-in-chip-smuggling-probes"
+        },
+        {
+          "label": "@business 帖",
+          "url": "https://x.com/business/status/2127979873910009939"
+        }
+      ],
+      "title": "彭博：美国司法部近几周向英伟达发出传票，作为证人协助调查芯片走私",
+      "wave": "午间",
+      "why": "传票本身不等于指控，但说明出口管制已经从政策辩论进入刑事取证阶段，而且公司被要求提供内部信息。对英伟达和下游系统集成商、转售与云服务商，合规文件和出货路径会成为接下来几周的实质风险点，也会给国会听证提供新的背景。"
     }
   ],
   "schema": "qianji.briefing.daily.v1",
@@ -581,10 +738,18 @@
     "美联社（巴菲特）",
     "@dair_ai",
     "GitStock 日榜",
-    "GitHub Trending daily"
+    "GitHub Trending daily",
+    "Amazon 官方 Ergo 介绍",
+    "AWS What’s New / AWS 新闻博客",
+    "@JeffBezos / @awscloud",
+    "OpenAI 官方博客（AWS re:Invent 合作）",
+    "@OpenAI",
+    "美联社 / 路透（Lutnick 将出席听证）",
+    "路透 / Axios（黄仁勋作证续报）",
+    "彭博 / Bloomberg Law（司法部传票）"
   ],
-  "summary": "隔夜到今晨的主线，是英伟达在华盛顿 GTC 放出开放模型路线和轨道计算平台，国会与行政当局继续追问芯片出口管制；安全侧则是美国官方确认攻击方已在用智能体进攻框架提速。Google DeepMind 开源 CellGemma，用于预测人体细胞对候选药物的反应，并称实验室已验证一组让抗性肿瘤细胞重新对 CAR T（嵌合抗原受体 T 细胞免疫疗法）敏感的候选化合物。英伟达宣布 Nemotron 4 家族（首款 Super 计划 2027 年初推出），并与 SpaceX 合作推出面向轨道数据中心的 Space Computing / Kyber Galaxy。CISA 关于 ARTEX 等智能体进攻框架的警报页面日期为 11-30（官方账号 12-01 20:59 +08 发帖，作补报）；微软同日披露一起与 AI 辅助测试平台相关的 ISP 入侵。政经上，伯克希尔宣布沃伦·巴菲特去世，享年 96 岁；彭博称商务部长 Lutnick 拒绝出席 12 月 10 日参议院银行委员会听证会；黄仁勋国会闭门作证的续报是：路透称他否认泄密、CFO 称“一切完整”，彭博称特朗普对其作证表示肯定。",
+  "summary": "午间增量：Amazon 在 re:Invent 推出开源权重模型 Ergo（晨报窗口内已公开但未收录，本波补报）；OpenAI 发布 GPT-6.2 Cyber，并与 AWS 扩大网络安全合作。政经续报上，白宫称商务部长 Lutnick 将出席参议院关于芯片出口的听证；路透称议员对黄仁勋闭门作证的回答表示怀疑；彭博称司法部近几周向英伟达发出传票，把该公司当作证人协助调查芯片走私。晨间主线仍是英伟达在华盛顿 GTC 的开放模型路线与轨道计算、CISA 与微软关于智能体进攻框架的官方确认，以及伯克希尔宣布沃伦·巴菲特去世。",
   "timezone": "Asia/Shanghai",
-  "updated_at": "2026-12-02T07:55:00+08:00",
-  "wave": "晨间"
+  "updated_at": "2026-12-02T12:54:00+08:00",
+  "wave": "午间"
 }
