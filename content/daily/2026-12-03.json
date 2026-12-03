@@ -1,0 +1,764 @@
+{
+  "date": "2026-12-03",
+  "github": {
+    "meta": {
+      "archive": "missing_no_gcp",
+      "gitstock_date": "2026-12-02",
+      "gitstock_ok": true,
+      "intersect": "GitStock∩Trending 在今日 Top10 为 10/10",
+      "newcomers_note": "脚本候选经人工剔除游戏外挂、占位仓库，以及同一分钟同星数的非官方便携安装包克隆后保留 3 条，不凑满 10。",
+      "rising_newcomer_overlap": 0,
+      "trending_ok": true
+    },
+    "newcomers": [
+      {
+        "break": null,
+        "gained": null,
+        "lang": "C++",
+        "owner": "mxhm11cr",
+        "owner_type": "个人",
+        "rank": 1,
+        "repo": "mxhm11cr/WSM",
+        "seen": null,
+        "slogan": "在 Windows 桌面上跑 macOS 应用",
+        "stars": 735,
+        "tags": [
+          "新锐"
+        ],
+        "url": "https://github.com/mxhm11cr/WSM",
+        "what": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
+        "why": "新仓库首日即超过 700 星，说明“在 Windows 里直接跑 Mac 应用”仍然有明确围观；需观察是否持续提交，而不只是发布日脉冲。"
+      },
+      {
+        "break": null,
+        "gained": null,
+        "lang": "Rust",
+        "owner": "wrong-nebula",
+        "owner_type": "个人",
+        "rank": 2,
+        "repo": "wrong-nebula/forma",
+        "seen": null,
+        "slogan": "给智能体用的轻量 3D 建模引擎",
+        "stars": 580,
+        "tags": [
+          "新锐"
+        ],
+        "url": "https://github.com/wrong-nebula/forma",
+        "what": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server.",
+        "why": "把无界面建模做成智能体可调用的 CLI 和 MCP，定位清楚，首日星数进入新锐前列。"
+      },
+      {
+        "break": null,
+        "gained": null,
+        "lang": "JavaScript",
+        "owner": "matheusmongarde",
+        "owner_type": "个人",
+        "rank": 3,
+        "repo": "matheusmongarde/zapflow",
+        "seen": null,
+        "slogan": "把 WhatsApp 变成自托管 CRM",
+        "stars": 249,
+        "tags": [
+          "新锐"
+        ],
+        "url": "https://github.com/matheusmongarde/zapflow",
+        "what": "开源、可自托管的 WhatsApp CRM：客服、Kanban 漏斗、Pix 支付、日程，以及可在本地或 VPS 运行的 Claude、GPT、Gemini 智能体。",
+        "why": "面向巴西市场的自托管客服工具，需求具体；星数低于前两条，但是筛选后仍清晰可推荐的新仓库。"
+      }
+    ],
+    "rising": [
+      {
+        "break": null,
+        "gained": 1593,
+        "lang": "Python",
+        "owner": "elementalsouls",
+        "owner_type": "个人",
+        "rank": 1,
+        "repo": "elementalsouls/Claude-BugHunter",
+        "seen": "续见",
+        "slogan": "用 Claude 去挖洞的技能大礼包",
+        "stars": 33115,
+        "tags": [
+          "热榜",
+          "GitStock∩Trending",
+          "续见"
+        ],
+        "url": "https://github.com/elementalsouls/Claude-BugHunter",
+        "what": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+        "why": "连续多日占据涨星榜首位，昨日越过 3 万星后今日再涨约 1,593。"
+      },
+      {
+        "break": null,
+        "gained": 975,
+        "lang": "Shell",
+        "owner": "obra",
+        "owner_type": "个人",
+        "rank": 2,
+        "repo": "obra/superpowers",
+        "seen": "续见",
+        "slogan": "给智能体一套能落地的开发方法论",
+        "stars": 331406,
+        "tags": [
+          "热榜",
+          "GitStock∩Trending",
+          "续见"
+        ],
+        "url": "https://github.com/obra/superpowers",
+        "what": "An agentic skills framework and software development methodology that works.",
+        "why": "体量已经极大，仍保持每日近千星的增量，说明这套技能包还在被广泛复制和引用。"
+      },
+      {
+        "break": null,
+        "gained": 842,
+        "lang": "TypeScript",
+        "owner": "firecrawl",
+        "owner_type": "组织",
+        "rank": 3,
+        "repo": "firecrawl/firecrawl",
+        "seen": "续见",
+        "slogan": "一张网搜、刮、接进智能体",
+        "stars": 215375,
+        "tags": [
+          "热榜",
+          "GitStock∩Trending",
+          "续见"
+        ],
+        "url": "https://github.com/firecrawl/firecrawl",
+        "what": "面向智能体的网页抓取与知识接入工具，把网站和资料库接到智能体工作流里。",
+        "why": "从昨日第 5 升至第 3，总星超过 21 万仍保持每日 800+ 增量，是智能体数据接入层的持续热门。"
+      },
+      {
+        "break": null,
+        "gained": 807,
+        "lang": "HTML",
+        "owner": "cathrynlavery",
+        "owner_type": "个人",
+        "rank": 4,
+        "repo": "cathrynlavery/diagram-design",
+        "seen": "续见",
+        "slogan": "给编程智能体的编辑级示意图",
+        "stars": 77867,
+        "tags": [
+          "热榜",
+          "GitStock∩Trending",
+          "续见"
+        ],
+        "url": "https://github.com/cathrynlavery/diagram-design",
+        "what": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor and other coding agents. 54 diagram types. Self-contained HTML + SVG.",
+        "why": "连续在榜，今日仍有约 800 星增量，设计/智能体绘图需求还在释放。"
+      },
+      {
+        "break": null,
+        "gained": 793,
+        "lang": "Python",
+        "owner": "zhouxiaoka",
+        "owner_type": "个人",
+        "rank": 5,
+        "repo": "zhouxiaoka/autoclip",
+        "seen": "续见",
+        "slogan": "一条长视频链接，自动剪成短视频",
+        "stars": 20956,
+        "tags": [
+          "热榜",
+          "GitStock∩Trending",
+          "续见"
+        ],
+        "url": "https://github.com/zhouxiaoka/autoclip",
+        "what": "开源、本地优先的 AI 切片工具，把播客、访谈、课程等长视频自动剪成短视频，并生成字幕、封面和发布文案。",
+        "why": "昨日越过 2 万星后今日仍留在前段，说明“一键出短视频”仍是明确的需求。"
+      },
+      {
+        "break": null,
+        "gained": 771,
+        "lang": "Python",
+        "owner": "XiaoYouChR",
+        "owner_type": "个人",
+        "rank": 6,
+        "repo": "XiaoYouChR/Ghost-Downloader-3",
+        "seen": "续见",
+        "slogan": "一个下载器想包圆所有下载",
+        "stars": 23497,
+        "tags": [
+          "热榜",
+          "GitStock∩Trending",
+          "续见"
+        ],
+        "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
+        "what": "开源下载器 Ghost-Downloader 的第 3 代。",
+        "why": "连续多日留在涨星榜前段，仍是这条赛道里被集中加星的选项。"
+      },
+      {
+        "break": null,
+        "gained": 691,
+        "lang": "Python",
+        "owner": "mvanhorn",
+        "owner_type": "个人",
+        "rank": 7,
+        "repo": "mvanhorn/last30days-skill",
+        "seen": "续见",
+        "slogan": "把网上近一个月的讨论收成一篇",
+        "stars": 79555,
+        "tags": [
+          "热榜",
+          "GitStock∩Trending",
+          "续见"
+        ],
+        "url": "https://github.com/mvanhorn/last30days-skill",
+        "what": "AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket and 15+ sources.",
+        "why": "适合做短期舆情综述的技能包，连续多日稳定出现在日榜中前段。"
+      },
+      {
+        "break": null,
+        "gained": 578,
+        "lang": "Python",
+        "owner": "HKUDS",
+        "owner_type": "组织",
+        "rank": 8,
+        "repo": "HKUDS/CLI-Anything",
+        "seen": "续见",
+        "slogan": "让所有软件都能被智能体当命令行用",
+        "stars": 69946,
+        "tags": [
+          "热榜",
+          "GitStock∩Trending",
+          "续见"
+        ],
+        "url": "https://github.com/HKUDS/CLI-Anything",
+        "what": "CLI-Anything: Making ALL Software Agent-Native. CLI-Hub: https://clianything.cc/",
+        "why": "把现有软件变成智能体可调用接口的方向，仍在日榜上稳定吸星。"
+      },
+      {
+        "break": null,
+        "gained": 557,
+        "lang": "Python",
+        "owner": "jingyaogong",
+        "owner_type": "个人",
+        "rank": 9,
+        "repo": "jingyaogong/minimind",
+        "seen": "续见",
+        "slogan": "两小时从零训出一个 64M 小模型",
+        "stars": 74790,
+        "tags": [
+          "热榜",
+          "GitStock∩Trending",
+          "续见"
+        ],
+        "url": "https://github.com/jingyaogong/minimind",
+        "what": "教人在约两小时内从零训练一个 64M 参数小语言模型的开源项目。",
+        "why": "连续留在 Top10，教学向小模型训练的关注还在延续。"
+      },
+      {
+        "break": null,
+        "gained": 466,
+        "lang": "TypeScript",
+        "owner": "toeverything",
+        "owner_type": "组织",
+        "rank": 10,
+        "repo": "toeverything/AFFiNE",
+        "seen": "新入",
+        "slogan": "开源知识库，不只是 Notion",
+        "stars": 81736,
+        "tags": [
+          "热榜",
+          "GitStock∩Trending",
+          "新入"
+        ],
+        "url": "https://github.com/toeverything/AFFiNE",
+        "what": "A next-gen knowledge base that brings planning, sorting and creating together, positioned as an open alternative to Notion and Miro.",
+        "why": "昨日不在 Top10，今日以约 466 星增量进入榜尾，接替跌出前十的 app-store-compliance。"
+      }
+    ]
+  },
+  "metrics": {
+    "finsec": 0,
+    "gh_newcomers": 3,
+    "gh_rising": 10,
+    "hard_gate": 0,
+    "home_related": "2/4",
+    "news": 9,
+    "news_detail": 9,
+    "news_detail_morning": 7,
+    "news_detail_noon": 2,
+    "news_morning": 7,
+    "news_noon": 2,
+    "papers": 3,
+    "polfin": 7,
+    "polfin_detail": 7,
+    "polfin_detail_morning": 5,
+    "polfin_detail_noon": 2,
+    "polfin_morning": 5,
+    "polfin_noon": 2
+  },
+  "news": [
+    {
+      "arch_impact": null,
+      "background": "dots 是 OpenAI 的主动助手（proactive assistant，会持续盯任务、在你开口前先做准备的智能体）。此前主要出现在更高档套餐和部分地区，欧洲用户能否用、Plus 用户能不能用，一直是产品覆盖的缺口。",
+      "channel": "公开信号",
+      "detail": true,
+      "domain": "AI产品",
+      "facts": "OpenAI 官方博客标注 December 2, 2026，题为《Bringing dots to more people in ChatGPT》。官方账号 @OpenAI 于 2026-12-02 14:39 UTC（22:39 +08）发帖：dots 现已包含在 Plus、Pro、Business 和 Enterprise 套餐中，并覆盖全球，包括欧盟、英国、冰岛、挪威、瑞士和列支敦士登，正在 ChatGPT 中滚动推出。官方博客的书面表述是：正在把 dots 带到全球 ChatGPT Plus，并把可用性扩大到欧洲经济区（EEA）、英国和瑞士；dots 现已在 Plus、Pro、Business Standard 和 Business Premium 上全球可用，并在 ChatGPT Enterprise 上默认开启。博客把 dots 写成可承担持续性任务的主动个人助手。CEO @sama 于 12-03 06:03 +08 引用该帖，称 Plus 今日可用来，并提到一次他更喜欢的 ChatGPT 应用改版；改版细节以官方博客未展开的部分为准，不在此写成独立产品发布。该帖未出现在本波有限的 Home 窗，由公开信号核到。",
+      "finsec": false,
+      "first_source_at": "@OpenAI 2026-12-02 14:39 UTC（22:39 +08）；官方博客标注 December 2, 2026",
+      "hard_gate": false,
+      "id": "n-20261203-01",
+      "links": [
+        {
+          "label": "OpenAI 官方博客",
+          "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/"
+        },
+        {
+          "label": "@OpenAI 官方帖",
+          "url": "https://x.com/OpenAI/status/2128136924430991456"
+        }
+      ],
+      "title": "OpenAI 把 dots 放到 Plus，并扩到欧洲经济区、英国和瑞士",
+      "wave": "晨间",
+      "why": "这是把“会自己盯着任务往前推进的助手”从高阶套餐和局部地区，放到更主流的 Plus 和欧洲市场。对已经在用 ChatGPT 处理邮件、日程和跟进的人，覆盖范围比新模型更直接；它也给下午看到的 Salesforce 合作提供了产品底座。"
+    },
+    {
+      "arch_impact": null,
+      "background": "受监管的银行、医疗和政府客户往往不能把推理（inference，模型根据提示生成回答的过程）放到公共云里。AWS 的 AI Factories 是把专用 AI 基础设施放到客户自己机房、由 AWS 托管的方案。昨日已报 OpenAI 与 AWS 在 re:Invent 扩大合作，以及 GPT-6.2 Cyber 和云积分，但未单列这场“前线模型进客户机房”的产品开通。",
+      "channel": "公开信号",
+      "detail": true,
+      "domain": "AI产品",
+      "facts": "AWS 官方“What’s New”页面标注 Posted on: Dec 2, 2026，题为《AWS AI Factories now bring Anthropic and OpenAI models to customers’ own data centers》。稿件写明：AWS AI Factories 现在通过 Amazon Bedrock 提供 Anthropic 的 Claude 模型和 OpenAI 的模型，推理在客户自有数据中心进行；该方案提供专用、全托管的 AI 基础设施和 AWS 服务，面向有严格安全、监管和数据主权要求的工作负载。客户可使用熟悉的 Bedrock API 构建推理、智能体、编程和企业应用，同时把推理留在自己的数据中心。稿件称，AWS Nitro System 为 AWS Trainium 和 NVIDIA GPU 提供“零操作员访问”（zero operator access），限制旨在防止包括 AWS 操作员和模型提供方在内的任何人接触敏感客户数据。Claude 与 OpenAI 模型在 AI Factories 中的具体可用性随地理区域而异。OpenAI 官方账号于 2026-12-02 18:25 UTC（12-03 02:25 +08）发帖呼应：客户现在可以通过 Amazon Bedrock，在 AWS AI Factories 支持下于自有数据中心运行其模型，由 AWS 建设并运营专用基础设施，推理留在客户安全边界内，并继续使用与 AWS 区域相同的 Bedrock API。本条以 AWS 官方稿为准，不把“现已开通”写成所有地区、所有模型都已可下单。",
+      "finsec": false,
+      "first_source_at": "AWS What’s New 标注 Dec 2, 2026；@OpenAI 2026-12-02 18:25 UTC（12-03 02:25 +08）",
+      "hard_gate": false,
+      "id": "n-20261203-02",
+      "links": [
+        {
+          "label": "AWS What’s New",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ai-factories-frontiermodels-on-premises/"
+        },
+        {
+          "label": "@OpenAI 官方帖",
+          "url": "https://x.com/OpenAI/status/2128193948124619259"
+        }
+      ],
+      "title": "AWS AI Factories：可在客户自有数据中心运行 Anthropic 与 OpenAI 模型",
+      "wave": "晨间",
+      "why": "这是把最受关注的两家前线模型，放到“算力和接口仍是 AWS，但数据不出自己机房”的形态里。对不能上公有云的行业客户，它可能比再等一个新模型更关键；同时也把云厂商、模型公司和现场机房绑得更紧，后续要看区域可用性和合同条款，而不是只看发布句。"
+    },
+    {
+      "arch_impact": null,
+      "background": "Salesforce 是广泛使用的客户关系管理（CRM）系统。OpenAI 与其自 2023 年起合作，模型已用于 Agentforce 等产品。把销售、营销和审批流程接到 ChatGPT 和 dots，意味着助手要在客户原有权限和审批链里工作，而不是另建一套。",
+      "channel": "公开信号",
+      "detail": true,
+      "domain": "AI产品",
+      "facts": "OpenAI 官方博客标注 December 2, 2026，题为《OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots》。官方账号 @OpenAI 于 2026-12-02 21:12 UTC（12-03 05:12 +08）发帖概述同一安排。增强版 Salesforce 插件现为测试版（beta），把 Marketing Cloud、Revenue Cloud 以及新的 Sales Cloud 技能引入 ChatGPT，团队可用语音讨论客户信息，并把持续性工作交给 dots。Salesforce 将向其全部开发者和知识工作者提供 ChatGPT Enterprise 和 Codex。Slack Voice 将由 OpenAI 的 GPT-Live 模型驱动，用于与 Slackbot 语音对话；Slack 还计划在模型于 Bedrock 上面向政府工作负载可用后，把 OpenAI 模型作为 GovSlack 中 Slackbot 的选项。Salesforce 将作为合作方和客户加入 OpenAI 的 Daybreak 安全项目，其专业服务团队也会用 Daybreak 协助客户加固 Salesforce 部署。博客写明：ChatGPT 工作区管理员控制插件访问和是否允许写入；Salesforce 仍执行已连接账户的权限、业务规则和必要审批，用户要在屏幕上审阅并批准拟议的记录更新。插件在 ChatGPT 中以 beta 提供，可用范围取决于套餐和工作区设置。该帖未出现在本波有限的 Home 窗，由公开信号核到。",
+      "finsec": false,
+      "first_source_at": "OpenAI 官方博客标注 December 2, 2026；@OpenAI 2026-12-02 21:12 UTC（12-03 05:12 +08）",
+      "hard_gate": false,
+      "id": "n-20261203-03",
+      "links": [
+        {
+          "label": "OpenAI 官方博客",
+          "url": "https://openai.com/index/expanding-our-salesforce-partnership/"
+        },
+        {
+          "label": "@OpenAI 官方帖",
+          "url": "https://x.com/OpenAI/status/2128235894683648028"
+        }
+      ],
+      "title": "OpenAI 扩大与 Salesforce 合作：销售与营收流程进入 ChatGPT 和 dots",
+      "wave": "晨间",
+      "why": "这是把刚扩大覆盖的 dots，接到企业里已经在用的销售和审批系统上。对销售和营收团队，意义是少切系统、把跟进交给助手；对安全与合规人员，关键句是“权限和审批仍走 Salesforce，写入要人审”。目前仍是 beta，不能当成已经全量铺开。"
+    },
+    {
+      "arch_impact": null,
+      "background": "抗量子密码（PQC）是为了在未来量子计算机有能力破解现有公钥算法之前，提前换上新算法。美国国家安全系统已有 Commercial National Security Algorithm Suite 2.0（CNSA 2.0，国家安全系统应采用的商业算法套件）时间表。此次不同的是，NSA 把“立即加速”和“前线 AI 公司向政府做了负责任披露”写进同一份新闻稿。",
+      "channel": "公开信号",
+      "detail": true,
+      "domain": "AI安全",
+      "facts": "NSA 新闻稿标注 Dec. 2, 2026，题为《NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems》。稿件建议国家安全系统（NSS）的所有者、运营方和厂商立即加速转向抗量子密码，并称推迟现代化会暴露敏感信息、增加成本并干扰关键任务系统。关键句是：前线超级智能（Frontier SI）公司已与美国政府接触，负责任地披露了影响目前仍在使用的某些密码系统安全性的近期发现；这一威胁与既有的量子计算担忧叠加，对保护敏感信息的密码系统构成重大威胁。稿件还写：对手已经在收集加密信息，以便在能力具备后解密；固件签名和硬件信任根尤其难在全寿命周期内更换。NSA 同步发布顾问文件《Immediate Actions to Push Toward Post-Quantum》，要求盘点公钥算法、数字签名和固件校验等密码依赖，优先处理难以事后更新的固件签名与硬件信任根，在采购中写明 CNSA 2.0，并为已部署设备制定包括必要硬件更换在内的过渡计划，同时保证系统具备密码敏捷性。@IntCyberDigest 于 2026-12-02 20:05 UTC（12-03 04:05 +08）发帖转述上述要点。本条以 NSA 新闻稿为准；稿件未点名具体公司或具体算法，不把外界对个别实验室研究的报道写成这条新闻稿已经点名的内容。",
+      "finsec": false,
+      "first_source_at": "NSA 新闻稿标注 Dec. 2, 2026；@IntCyberDigest 2026-12-02 20:05 UTC（12-03 04:05 +08）",
+      "hard_gate": false,
+      "id": "n-20261203-04",
+      "links": [
+        {
+          "label": "NSA 新闻稿",
+          "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/"
+        },
+        {
+          "label": "@IntCyberDigest 帖",
+          "url": "https://x.com/IntCyberDigest/status/2128218897832722500"
+        }
+      ],
+      "title": "NSA：国家安全系统应立即加速转向抗量子密码；称前沿 AI 公司已披露相关发现",
+      "wave": "晨间",
+      "why": "这是美国密码主管部门把“AI 相关发现”和“现在就加速换算法”直接写进对国家安全系统的公开要求，而不是再给一个遥远的时间表。对关键基础设施和长期在外部署、难以更新固件的设备，采购和库存盘点会立刻受影响；具体发现内容仍未公开，不宜把新闻稿理解成某个常用算法今天已被实用破解。"
+    },
+    {
+      "arch_impact": null,
+      "background": "昨日简报已写 CISA 观察到攻击方使用 ARTEX、Cairn 等智能体进攻框架提速入侵。Cairn 是开源的进攻性智能体框架。此次是一家前线 AI 公司用自己的调查，公开描述一次针对其云凭证的实战尝试。",
+      "channel": "公开信号",
+      "detail": true,
+      "domain": "AI安全",
+      "facts": "Perplexity 于 2026-12-02 发布报告《How Perplexity defended against an autonomous AI attacker》。BleepingComputer 同日报道并援引该报告：攻击从 10 月下旬开始、持续约两周，目标是窃取可经 Amazon Bedrock 调用前线模型的云凭证。11 月 2 日，公司的智能体平台 Perplexity Computer 发现新注册账户在探测 API 和用于拉取外部网址内容的功能。攻击方进行服务端请求伪造（SSRF）以图触及 AWS 元数据服务和内部系统，并尝试枚举云存储、发现 API、提权和访问其他客户数据。峰值约为 13 分钟内 4.8 万次请求、针对约 2.8 万个潜在 API 端点，超过每秒 200 次请求；为绕过限流，攻击方使用了 40 多个一次性邮箱账户和约 290 个住宅及云代理 IP。Perplexity 称现有控制挡住了攻击，未访问到内部服务、客户私有数据或平台密钥。调查中发现攻击方一台暴露在公网的服务器，显示另有两家未具名公司遭到类似针对，Perplexity 称在那些目标上看到部分侵入迹象，但本报未独立核验这两家是否失陷。TechCrunch 同日报道称，该攻击使用开源框架 Cairn，与近日受到关注的 ARTEX 同类。本条以公司报告和已打开的 BleepingComputer、TechCrunch 报道为准；本波直接抓取 Perplexity 博客页未成功，不转写未打开原文中的未引细节。",
+      "finsec": false,
+      "first_source_at": "Perplexity 报告与 BleepingComputer、TechCrunch 均标注 2026-12-02；@BleepinComputer 2026-12-02 21:09 UTC（12-03 05:09 +08）",
+      "hard_gate": false,
+      "id": "n-20261203-05",
+      "links": [
+        {
+          "label": "Perplexity 官方报告",
+          "url": "https://www.perplexity.ai/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker"
+        },
+        {
+          "label": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/"
+        },
+        {
+          "label": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/"
+        },
+        {
+          "label": "@BleepinComputer 帖",
+          "url": "https://x.com/BleepinComputer/status/2128235058179801209"
+        }
+      ],
+      "title": "Perplexity：挡住一起旨在窃取云凭证的自主智能体攻击",
+      "wave": "晨间",
+      "why": "它把“智能体进攻框架已经进实战”从政府警报推进到一家前线公司的公开复盘，而且目标直接是调用前线模型的云凭证。对运行智能体和云模型的团队，这是可对照自己暴露面的案例；对两家未具名公司是否失陷，目前只有攻击者服务器上的间接迹象，不能写成已确认的新受害者名单。"
+    },
+    {
+      "arch_impact": null,
+      "background": "鸿海（Hon Hai / Foxconn）是全球最大电子代工厂之一，为苹果等品牌组装设备，也生产 AI 服务器。针对此类供应链企业的入侵，关注点通常是员工与供应商数据和产线是否受影响，而不是现场是否被加密勒索。",
+      "channel": "公开信号",
+      "detail": true,
+      "domain": "其他网络安全",
+      "facts": "BleepingComputer 于 2026-12-02 报道，威胁组织 WhiteArmor 在暗网泄露站发帖，声称窃取约 55 GB、约 3.01 万个文件，内容涉及招聘和员工记录（包括中国居民身份证号、电话和住址）、供应商信息、工厂门禁和投标数据，并要求 1500 万美元比特币赎金，威胁在 12 月 19 日公布。鸿海向该媒体证实：服务器曾被攻陷，集团网络安全团队已按既有流程封控受影响服务器并修补相关漏洞，未发现主机被恶意加密，IT 系统服务继续正常运行，运营正常，对财务和业务无重大影响；公司知悉集团相关数据出现在暗网，但未确认 WhiteArmor 所称的数据类型与规模。伦敦交易所通路上也出现题为《Statement on Cyberattack on Certain Group Systems》的公司公告摘要，内容与上述口径一致。@BleepinComputer 于 2026-12-02 19:29 UTC（12-03 03:29 +08）发帖。本条区分“公司确认系统被入侵、且知悉数据出现在暗网”与“未确认 55 GB / 1500 万美元勒索细节”，不把后者写成已核实事实。",
+      "finsec": false,
+      "first_source_at": "BleepingComputer 文标注 December 2, 2026；@BleepinComputer 2026-12-02 19:29 UTC（12-03 03:29 +08）；鸿海向媒体及公司公告同日证实入侵",
+      "hard_gate": false,
+      "id": "n-20261203-06",
+      "links": [
+        {
+          "label": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/"
+        },
+        {
+          "label": "@BleepinComputer 帖",
+          "url": "https://x.com/BleepinComputer/status/2128209914896027846"
+        }
+      ],
+      "title": "鸿海证实部分集团信息系统遭攻击；未确认勒索团伙所称数据规模",
+      "wave": "晨间",
+      "why": "这是全球电子与 AI 服务器供应链上的头部厂商公开确认入侵。即使公司称业务未受重大影响，员工和供应商数据是否外流仍取决于后续举证，而不是否认加密勒索就能自动排除泄露。对苹果及其他客户，短期重点是供应商通知和身份数据风险，而不是产线停摆。"
+    },
+    {
+      "arch_impact": null,
+      "background": "Osaic Wealth 是美国大型独立经纪自营商和投资顾问公司，为理财顾问和客户提供交易、组合管理和退休规划。此类公司持有姓名、社会保障号和账户信息，泄露后的主要风险是身份盗用和定向钓鱼，而不是交易系统当即停摆。",
+      "channel": "公开信号",
+      "detail": true,
+      "domain": "其他网络安全",
+      "facts": "BleepingComputer 于 2026-12-02 报道，Osaic Wealth 正在通知客户发生安全事件。公司称，在外部专家协助下，于 11 月 11 日确认未经授权访问发生在 11 月 1 日至 9 日；随后经复核，可能被访问的数据包括全名、社会保障号、账户号、电话、电子邮件，以及提供给 Osaic 的其他信息。客户通知写明：取证确定未经授权方在上述期间访问了相关系统及其中可访问的某些数据，相关系统已完成修复以防止再次未授权访问。报道称，得克萨斯州检察长数据泄露门户显示受影响人数为 3,336,120 人；该门户还列出账户号和信用卡或借记卡号等财务细节。公司提供 12 个月三大征信机构信用监控和欺诈协助，报名截止期为 90 天。公司未说明入侵途径，也未与已知勒索组织对上号。@BleepinComputer 于 2026-12-02 22:32 UTC（12-03 06:32 +08）发帖。本条以公司通知和已打开的报道为准，未在本波打开得州门户原页，人数和卡号字段转述报道，不另作发挥。",
+      "finsec": false,
+      "first_source_at": "BleepingComputer 文标注 December 2, 2026；@BleepinComputer 2026-12-02 22:32 UTC（12-03 06:32 +08）",
+      "hard_gate": false,
+      "id": "n-20261203-07",
+      "links": [
+        {
+          "label": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/"
+        },
+        {
+          "label": "@BleepinComputer 帖",
+          "url": "https://x.com/BleepinComputer/status/2128256127666102524"
+        }
+      ],
+      "title": "Osaic Wealth 通知数据泄露，得州门户显示约 333 万人受影响",
+      "wave": "晨间",
+      "why": "333 万量级、且包含社会保障号和账户信息，已经属于美国财富管理行业里需要单独记录的通知事件。它不改金融基础设施本身，但会在未来几周推高受影响客户的钓鱼和开户欺诈风险；入侵途径仍未披露，补丁范围只能等公司或监管后续说明。"
+    },
+    {
+      "arch_impact": null,
+      "background": "今年 8 月 SpaceX 收购 Cursor 后，OpenAI 曾通知将于 11 月 12 日切断对该编程工具的模型供应，理由是无法确信 SpaceX 会遵守其使用条款；11 月 12 日又宣布暂时延期。该产品后来改称 Grok Build，并入 SpaceX 的 AI 业务。",
+      "channel": "公开信号",
+      "detail": true,
+      "domain": "AI产品",
+      "facts": "OpenAI 在 8 月 28 日那篇《Our decision on Cursor following its acquisition by SpaceX》文首更新（Update on December 2, 2026）：已与 SpaceX 达成新协议，OpenAI 模型将继续在 Grok Build（原 Cursor）中可用，并将把 Astra 模型的访问扩大到更多开发者和企业；协议就模型及输出的使用加上更强保护，同时提到 OpenAI 对自身安全措施的改进和持续投入。Grok Build 官方账号 @build 于 2026-12-02 23:46 UTC（12-03 07:46 +08）发帖：OpenAI 模型现已在 Grok Build 中可用，包括整个 GPT-6 家族（Astra、Sol 6.2），并称将继续支持多种第三方模型。该帖发布时间略早于晨报定稿（07:55 +08），晨报未收录；本波按尚未覆盖的过门槛信号补入。Grok Build 文档写明，第三方模型不计入订阅包含额度，Premium 及以上按 API 标价从预付额度扣费，Plus 与免费档不可用第三方模型。财务条款双方未披露。",
+      "finsec": false,
+      "first_source_at": "@build 2026-12-02 23:46 UTC（12-03 07:46 +08）；OpenAI 官方页 Update on December 2, 2026",
+      "hard_gate": false,
+      "id": "n-20261203-08",
+      "links": [
+        {
+          "label": "OpenAI 官方更新",
+          "url": "https://openai.com/index/our-decision-on-cursor-following-its-acquisition-by-spacex/"
+        },
+        {
+          "label": "@build 官方帖",
+          "url": "https://x.com/build/status/2128274521883054094"
+        }
+      ],
+      "title": "OpenAI 与 SpaceX 达成新协议：模型继续留在 Grok Build（原 Cursor），并扩大 Astra 覆盖",
+      "wave": "午间",
+      "why": "这是把“切断供应”改成“留下并扩大 Astra”，等于把一个被广泛使用的编程工具重新接回 OpenAI 的模型分发网。它不消除两家公司过去在合同和条款上的对立，但改变了开发者能否在 Grok Build 里继续选 GPT-6 / Astra 的现实，也给 OpenAI 的分发留下一条原本可能关掉的通道。"
+    },
+    {
+      "arch_impact": null,
+      "background": "今晨已报：NSA 要求国家安全系统立即加速转向抗量子密码（post-quantum cryptography，设计上要能抵抗未来量子计算机破解的加密），并写明前沿 AI 公司已向美国政府披露影响现有部分密码系统的发现。当时还没有这些公司自己的联合表态。",
+      "channel": "关注流+公开信号",
+      "detail": true,
+      "domain": "AI安全",
+      "facts": "Anthropic 与 OpenAI 官方页面均标注 December 2, 2026，标题为《Joint statement on transition to post-quantum cryptography》。声明署名是 Amazon、Anthropic、Apple、Cloudflare、Google、Microsoft、OpenAI 和 Oracle；不以 Cloudflare 早期帖文中一度出现、随后不再使用的 SpaceX 署名为准。全文支持美国政府要求各组织尽快迁移到 NIST 抗量子密码标准，并称正在帮助组织与政府在互联网范围内实施这一转变。Anthropic 官方账号 @AnthropicAI 于 2026-12-03 03:18 UTC（11:18 +08）发布该声明，本波 Home 可见，互动显著高于其日常基线；@OpenAI 于 03:55 UTC（11:55 +08）发布同一文本。Cloudflare CEO Matthew Prince（@eastdakota）在 03:25 UTC（11:25 +08）发帖称：公司被通报过相关情况，事关重大，尚不能公开全部细节，但应紧急把加密系统迁到抗量子（他称为或许更准确的“后 AI”）标准。声明本身没有新增具体漏洞细节或迁移时间表。",
+      "finsec": false,
+      "first_source_at": "@AnthropicAI 2026-12-03 03:18 UTC（11:18 +08）；官方页标注 December 2, 2026",
+      "hard_gate": false,
+      "id": "n-20261203-09",
+      "links": [
+        {
+          "label": "Anthropic 联合声明",
+          "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography"
+        },
+        {
+          "label": "OpenAI 联合声明",
+          "url": "https://openai.com/index/joint-statement-post-quantum-cryptography/"
+        },
+        {
+          "label": "@AnthropicAI 官方帖",
+          "url": "https://x.com/AnthropicAI/status/2128328091781226844"
+        },
+        {
+          "label": "@eastdakota 帖",
+          "url": "https://x.com/eastdakota/status/2128329678633287903"
+        }
+      ],
+      "title": "【续报】八家科技公司联合声明，支持加快转向 NIST 抗量子密码标准",
+      "wave": "午间",
+      "why": "今晨是政府侧发指引并暗示 AI 公司有所披露；午间是被点名的产业方公开站到同一立场。它把“尽快迁移”从监管要求变成八家基础设施和模型公司的共同口径，会加快企业采购和升级节奏。Prince 的表态说明通报内容比声明文本更重，但在官方细节公开前，不应把“已有实用破解”写成已证实事实。"
+    }
+  ],
+  "papers": [
+    {
+      "dair_url": "https://x.com/dair_ai/status/2128148440840544678",
+      "short": "最少支架的智能体套件反而更强",
+      "url": "https://arxiv.org/abs/2612.02442",
+      "what": "微软等提出 Freehand：只给模型一个 shell、一块自己管的记忆和一个费用表，其余工作流、超时和保留什么上下文都由模型决定。@dair_ai 介绍称，在前线模型上，它在 11 个设定里都超过各模型官方套件（Codex、Claude Code、Gemini CLI），平均高 5.1 分、成本低约 49%，且对方更慢。较弱模型上，官方套件又赢回去。论文：Freehand: The Bitter Lesson Comes to Agent Harnesses（arXiv:2612.02442）。",
+      "why": "它直接检验“给智能体加更多预设流程是否总是更好”。做套件和评测的人，值得先看前线模型和较弱模型为什么结论相反。"
+    },
+    {
+      "dair_url": "https://x.com/dair_ai/status/2128145878368035215",
+      "short": "决策头可以很小",
+      "url": "https://arxiv.org/abs/2611.15592",
+      "what": "Elvis Saravia 与 Ritvik Rastogi 的论文《Small Heads, Strong Decisions》（arXiv:2611.15592）在同一骨干、数据和训练设定下比较五种决策读出头。@dair_ai 转发的介绍称：五种头的域内准确率都在 81.3%–82.0%；一个约 50 万参数的余弦头，能打平约 2700 万参数的联合结构头，推理还更快。真正拉开差距的是骨干，不是头的复杂度。",
+      "why": "很多产品把“决策模型”做得很重。这篇把头的规模从必须做大，降成可以先做小、把算力留给骨干的经验结果。"
+    },
+    {
+      "dair_url": "https://x.com/dair_ai/status/2127886271896850884",
+      "short": "语言模型改自己的权重",
+      "url": "https://arxiv.org/abs/2611.21885",
+      "what": "论文《Language Models Can Rewrite Their Own Weights》（arXiv:2611.21885）展示：一个 27B 模型在没有梯度、也不另做常规训练的情况下改写自己的权重。@dair_ai 转发的介绍称，模型拿到自身权重、带评分的答案和自运行能力后，对从未见过的 490 道题把准确率提高了 6.6 分。这与“大模型去改更小模型的权重”不同，是自己改自己。",
+      "why": "它把持续学习和自我改进从外挂训练循环，推进到“模型直接改参数”的实验。结果是否稳健、会不会只在特定任务上成立，需要看原文设定，不适合先当成通用能力。"
+    }
+  ],
+  "polfin": [
+    {
+      "arch_impact": null,
+      "background": "昨晨已报：彭博称商务部长 Howard Lutnick 拒绝出席原定 12 月 10 日的参议院银行委员会听证会；昨午续报白宫改口称他将就英伟达出口问题出席，但当时打开的稿件未写明新的日期是否仍为 12 月 10 日。",
+      "channel": "公开信号",
+      "detail": true,
+      "domain": "政治金融",
+      "facts": "彭博官方账号 @business 于 2026-12-02 18:10 UTC（12-03 02:10 +08）发帖：参议院银行委员会在一份声明中表示，Lutnick 将于 12 月 17 日就英伟达相关事件接受参议员访谈。CNBC 报道（标注 2026-12-02）写得更细：委员会先宣布他同意在闭门场合接受宣誓、逐字记录的访谈；Lutnick 随后在 X 上发帖称愿意公开听证；商务部发言人向 CNBC 证实，他打算公开作证。本条记录的是日期和形式的更新：从“将出席、日期未确认”推进到“委员会宣布 12 月 17 日访谈，商务部又证实公开作证意向”。最终是公开听证还是闭门访谈，以委员会正式安排为准，不把社交帖写成已经发出的通知。",
+      "finsec": false,
+      "first_source_at": "@business / 彭博 2026-12-02 18:10 UTC（12-03 02:10 +08）；CNBC 报道 2026-12-02，援引委员会声明与商务部确认",
+      "hard_gate": false,
+      "id": "pf-20261203-01",
+      "links": [
+        {
+          "label": "彭博报道",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-02/lutnick-to-be-interviewed-on-nvidia-by-senate-panel-on-dec-17"
+        },
+        {
+          "label": "CNBC 报道",
+          "url": "https://www.cnbc.com/2026/12/02/howard-lutnick-nvidia-china-senate-banking.html"
+        },
+        {
+          "label": "@business 帖",
+          "url": "https://x.com/business/status/2128189995315793969"
+        }
+      ],
+      "title": "【续报】Lutnick 将于 12 月 17 日就英伟达出口接受参议院银行委员会问询，商务部称他打算公开作证",
+      "wave": "晨间",
+      "why": "12 月 17 日把出口管制执行部门负责人重新放到国会问询的日历上，而且可能公开进行。它并不自动意味着管制条文已经改口，但会与黄仁勋作证、司法部传票和芯片流向调查叠在同一政治周期里，成为未来两周的硬时间点。"
+    },
+    {
+      "arch_impact": null,
+      "background": "黄仁勋在被短暂解职后已复职，并于本周在国会就芯片流向等问题长时间接受问询。行政当局如何公开定位英伟达，会直接影响出口管制辩论的政治气氛。",
+      "channel": "关注流+公开信号",
+      "detail": true,
+      "domain": "政治金融",
+      "facts": "彭博官方账号 @business 于 2026-12-02 22:50 UTC（12-03 06:50 +08）发帖：一名五角大楼高层官员为英伟达辩护，称其是美国与中国竞争开源 AI 所不可或缺的，时间是在该公司新近复职的首席执行官黄仁勋回答议员问题的次日。稿件链接为《Top Pentagon Official Defends Nvidia as America’s Crown Jewel》。该帖出现在本波 Home。本条只采用彭博官方账号已发出的上述表述，未打开付费全文，不补充官员姓名、具体场合或其他未核到的细节。",
+      "finsec": false,
+      "first_source_at": "@business / 彭博 2026-12-02 22:50 UTC（12-03 06:50 +08）",
+      "hard_gate": false,
+      "id": "pf-20261203-02",
+      "links": [
+        {
+          "label": "彭博报道",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-02/top-pentagon-official-defends-nvidia-as-america-s-crown-jewel"
+        },
+        {
+          "label": "@business 帖",
+          "url": "https://x.com/business/status/2128260457387426178"
+        }
+      ],
+      "title": "彭博：五角大楼高层官员为英伟达辩护，称其是美国与中国竞争开源 AI 的关键",
+      "wave": "晨间",
+      "why": "在国会刚结束对黄仁勋的长时间问询之后，国防部门公开把英伟达说成对华开源 AI 竞争的关键，是行政当局内部的定位信号。它不能抵消调查或传票，但说明“卡公司”和“把公司当国家资产用”这两条线会同时存在。"
+    },
+    {
+      "arch_impact": null,
+      "background": "昨午已报，彭博称美国司法部近几周向英伟达发出传票，作为证人协助芯片走私调查。公司是否配合、以何种身份配合，是调查进入公开阶段后的下一句。",
+      "channel": "公开信号",
+      "detail": true,
+      "domain": "政治金融",
+      "facts": "路透官方账号 @Reuters 于 2026-12-02 18:40 UTC（12-03 02:40 +08）发帖：Nvidia has told US government it will cooperate with investigations, Rubio says。本条以路透官方账号帖文为准。本波打开路透短链时返回 401，未能核对全文中的场合、原话和调查范围，不补充帖文以外的细节，也不把“配合调查”写成已结案或已排除嫌疑。",
+      "finsec": false,
+      "first_source_at": "@Reuters 2026-12-02 18:40 UTC（12-03 02:40 +08）",
+      "hard_gate": false,
+      "id": "pf-20261203-03",
+      "links": [
+        {
+          "label": "@Reuters 官方帖",
+          "url": "https://x.com/Reuters/status/2128197577535328635"
+        },
+        {
+          "label": "路透短链",
+          "url": "https://reut.rs/4fePHom"
+        }
+      ],
+      "title": "路透：鲁比奥称英伟达已向美国政府表示将配合调查",
+      "wave": "晨间",
+      "why": "国务卿公开转述公司将配合调查，把英伟达从“被问询的对象”推进到“官方确认的配合姿态”。这与司法部传票、国会听证是同一事件链上的程序进展，仍不是调查结论。"
+    },
+    {
+      "arch_impact": null,
+      "background": "Rassvet 被英国政府称为俄罗斯对标星链（Starlink）的卫星系统，旨在增强军事通信、远程打击和无人机作战。对卫星与跨境支付通道的制裁，属于空间能力与战争融资交织的产业政策工具。",
+      "channel": "公开信号",
+      "detail": true,
+      "domain": "政治金融",
+      "facts": "英国政府新闻稿由外交发展部和外交大臣 Ed Miliband 于 2026 年 12 月 2 日发布，题为《UK targets Kremlin’s attempts to weaponise space with new round of sanctions》。稿件称，英国成为北约中首个制裁该系统主要开发与运营方的国家；Miliband 在布鲁塞尔出席北约外长会议时宣布 17 项新制裁，目标包括俄罗斯继续对乌作战所需的技术、海外网络和资金通道。点名包括五家正在开发 Rassvet 的公司。同批还制裁被指属于俄军总参谋部情报总局（GRU）第 20 局、涉嫌以俄罗斯航空员工身份运作采购网的 Maksim Vladimirovich Filchenkov，以及与克里姆林宫关联的 A7 网络有关、设在多哥、运营 AMANI AI 跨境支付服务的一家运营商。路透官方账号于 2026-12-02 12:40 UTC（20:40 +08）发帖。本条以英国政府稿为准。",
+      "finsec": false,
+      "first_source_at": "英国政府新闻稿标注 2 December 2026；@Reuters 2026-12-02 12:40 UTC（20:40 +08）",
+      "hard_gate": false,
+      "id": "pf-20261203-04",
+      "links": [
+        {
+          "label": "英国政府新闻稿",
+          "url": "https://www.gov.uk/government/news/uk-targets-kremlins-attempts-to-weaponise-space-with-new-round-of-sanctions"
+        },
+        {
+          "label": "@Reuters 帖",
+          "url": "https://x.com/Reuters/status/2128106950298620229"
+        }
+      ],
+      "title": "英国制裁俄罗斯 Rassvet 卫星系统相关企业，称是北约中首个采取该行动的国家",
+      "wave": "晨间",
+      "why": "这是把对俄制裁从地面军工和银行，延伸到卫星通信和跨境支付通道。对关注空间基础设施和规避制裁资金链的人，Rassvet 与 AMANI AI 是两条可跟踪的具体实体线；效果取决于盟国是否跟进，以及相关公司是否另有替代渠道。"
+    },
+    {
+      "arch_impact": null,
+      "background": "新云（neocloud）是近两年以租用英伟达 GPU 为主业的云计算新玩家。在出口管制收紧后，芯片是否会被转售或租给受限制的最终用户，是监管和公司合规的核心摩擦点。",
+      "channel": "公开信号",
+      "detail": true,
+      "domain": "政治金融",
+      "facts": "The Information 官方账号 @theinformation 于 2026-12-02 22:00 UTC（12-03 06:00 +08）发帖称：新云高管表示，向英伟达提供最终客户名单现在是获得 GPU 的前提；英伟达法务团队今夏还出台一项指引，中国的 AI 公司不应占一家新云客户基数的 51% 以上。该账号另于 12-03 02:30 +08 发帖称，有推理服务商高管表示，英伟达部分最先进服务器芯片的多年租约价格在几周内下跌 30% 至 40%。本条只记录 The Information 官方账号已发出的上述独家表述，未打开付费全文，不补充未展示的合同细节，也不把租金下跌写成已普遍发生的市场价格。",
+      "finsec": false,
+      "first_source_at": "@theinformation 2026-12-02 22:00 UTC（12-03 06:00 +08）；租金相关帖 12-03 02:30 +08",
+      "hard_gate": false,
+      "id": "pf-20261203-05",
+      "links": [
+        {
+          "label": "@theinformation 客户名单帖",
+          "url": "https://x.com/theinformation/status/2128247878661321145"
+        },
+        {
+          "label": "@theinformation 租金帖",
+          "url": "https://x.com/theinformation/status/2128195012630335885"
+        }
+      ],
+      "title": "The Information：新云厂商称，拿英伟达 GPU 须提交最终客户名单，并限制中国客户占比",
+      "wave": "晨间",
+      "why": "如果“先交最终客户名单、再限制中国客户占比”确实成为拿货前提，这就是把出口管制从海关文件推进到云厂商的销售配额和客户结构，属于供应链合规上的架构变化。租约价格下跌是另一条市场信号，目前仍是单一消息源和个别高管转述，需要后续订单和财报交叉验证。"
+    },
+    {
+      "arch_impact": null,
+      "background": "今晨已报黄仁勋就出口管制等问题接受国会问询、鲁比奥称英伟达将配合调查，以及 Lutnick 定于 12 月 17 日接受参议院银行委员会问询。当时尚未出现众议院情报委员会的新日程。",
+      "channel": "公开信号",
+      "detail": true,
+      "domain": "政治金融",
+      "facts": "路透官方账号 @Reuters 于 2026-12-03 04:10 UTC（12:10 +08）发帖：众议院情报委员会主席要求黄仁勋出席机密听证会。路透稿写明：主席 Rick Crawford 在给黄仁勋的信中，要求他于 12 月 9 日在机密场合作证。Congress.gov 已登记闭门听证会，标题为 Foreign CI Threats to Advanced U.S. Technology Companies (CLOSED)，时间 2026-12-09 10:00（当地），证人栏列出 Nvidia 总裁、CEO 兼董事 Jensen Huang。本条记录的是委员会发出邀请并已出现在国会日程上；黄仁勋是否出席、以何种许可级别作证，以委员会和英伟达后续确认为准，不把“已列出证人”写成已经到场。",
+      "finsec": false,
+      "first_source_at": "@Reuters 2026-12-03 04:10 UTC（12:10 +08）；Congress.gov 日程 2026-12-09",
+      "hard_gate": false,
+      "id": "pf-20261203-06",
+      "links": [
+        {
+          "label": "@Reuters 官方帖",
+          "url": "https://x.com/Reuters/status/2128340996844929054"
+        },
+        {
+          "label": "Congress.gov 日程",
+          "url": "https://www.congress.gov/event/119th-congress/house-event/119632"
+        }
+      ],
+      "title": "【续报】众议院情报委员会主席要求黄仁勋 12 月 9 日出席机密听证会；Congress.gov 已列出该闭门场次",
+      "wave": "午间",
+      "why": "这是在已经进行的众议院闭门访谈和 12 月 17 日参议院银行问询之外，又多了一个情报委员会的机密场次，把讨论从出口执行进一步拉到反间谍和外国渗透风险。它增加了黄仁勋面对不同委员会的密度，也说明国会不再把此事只当成商务或外交事务。"
+    },
+    {
+      "arch_impact": null,
+      "background": "超速国际（Megaspeed）是本轮英伟达芯片流向争议的中心企业之一，已被列入美国实体清单（Entity List，未经许可不得获取受控美国技术的贸易黑名单）。今晨已报调查、问询和客户名单限制，但还没有新的机柜房东切割动作。",
+      "channel": "公开信号",
+      "detail": true,
+      "domain": "政治金融",
+      "facts": "彭博官方账号 @business 于 2026-12-03 04:25 UTC（12:25 +08）发帖：DayOne 正在终止与 Megaspeed 一家子公司的合同，是又一家与这家新加坡公司拉开距离的计算基础设施房东。彭博报道援引知情人士称：DayOne 上周告知贷款机构，正在切断与 Megaspeed 马来西亚子公司 Speedmatrix 的合作，Speedmatrix 向 DayOne 租用了约 18 兆瓦容量；DayOne 称将在 90 天内正式终止关系，与美国要求相关国家数据中心运营商在该时限内取得出口许可才能继续采购先进硬件的节奏一致。稿件称这至少是第二例房东切割：今年 2 月，Bain Capital 旗下 Bridge Data Centres 已将 Megaspeed 移出其马来西亚设施。DayOne 未回应置评请求。路透称暂无法独立核实该报道。本条以彭博官方账号及其报道为准，不写成 DayOne 已发表公告。",
+      "finsec": false,
+      "first_source_at": "@business 2026-12-03 04:25 UTC（12:25 +08）",
+      "hard_gate": false,
+      "id": "pf-20261203-07",
+      "links": [
+        {
+          "label": "彭博报道",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-03/dayone-cuts-ties-with-megaspeed-unit-following-us-chip-curbs"
+        },
+        {
+          "label": "@business 帖",
+          "url": "https://x.com/business/status/2128344758351253802"
+        }
+      ],
+      "title": "彭博：数据中心运营商 DayOne 正终止与 Megaspeed 马来西亚子公司的机柜合同",
+      "wave": "午间",
+      "why": "实体清单之后，压力开始传到机柜合同和贷款条款。18 兆瓦和 90 天时限是可核对的执行细节，说明东南亚“新云”（neocloud，以转租先进 GPU 为主的云服务商）的物理承载也在收缩。它不自动证明芯片已经转运，但会改变 Megaspeed 及相关客户还能在哪里跑受控算力。"
+    }
+  ],
+  "schema": "qianji.briefing.daily.v1",
+  "sources": [
+    "OpenAI 官方博客（dots、Salesforce）",
+    "AWS What’s New（AI Factories）",
+    "NSA 新闻稿（立即转向抗量子密码）",
+    "Perplexity 报告（经 BleepingComputer / TechCrunch）",
+    "BleepingComputer（鸿海、Osaic Wealth）",
+    "彭博 / CNBC（Lutnick 12-17、五角大楼）",
+    "路透官方账号（鲁比奥）",
+    "英国政府新闻稿（Rassvet 制裁）",
+    "The Information 官方账号",
+    "@dair_ai",
+    "GitStock 日榜",
+    "GitHub Trending daily",
+    "OpenAI 官方更新（Grok Build / 原 Cursor 与 SpaceX 新协议）",
+    "@build",
+    "Anthropic / OpenAI 联合声明（抗量子密码）",
+    "@AnthropicAI",
+    "路透官方账号 / Congress.gov（众议院情报委员会 12-09）",
+    "彭博官方账号（DayOne / Megaspeed）"
+  ],
+  "summary": "午间主线有两条产品与安全增量，加上英伟达相关的政经续报。OpenAI 宣布与 SpaceX 达成新协议，模型继续留在 Grok Build（原 Cursor），并将扩大 Astra 的覆盖；今晨 NSA 要求加快转向抗量子密码（post-quantum cryptography，设计上要能抵抗未来量子计算机破解的加密）之后，亚马逊、Anthropic、Apple、Cloudflare、Google、Microsoft、OpenAI 和 Oracle 发表联合声明支持这一指引。Cloudflare CEO Matthew Prince 称公司被通报过相关情况，事关重大，但尚不能公开全部细节。政经方面，众议院情报委员会主席要求黄仁勋于 12 月 9 日出席机密听证会，Congress.gov 已列出该闭门场次；彭博称数据中心运营商 DayOne 正终止与 Megaspeed 马来西亚子公司的机柜合同。晨间已报的 dots 放开到 Plus、AWS AI Factories、Salesforce 合作，以及 Perplexity、鸿海、Osaic 与 Lutnick 12 月 17 日问询等，仍构成当日背景。",
+  "timezone": "Asia/Shanghai",
+  "updated_at": "2026-12-03T13:10:00+08:00",
+  "wave": "午间"
+}
