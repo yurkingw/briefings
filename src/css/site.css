@@ -1580,7 +1580,7 @@ td a {
 
   .metrics-line { display: block; }
 
-  #metrics.brf-properties { display: none; }
+  #metrics { display: none; }
 
   .table-wrap {
     overflow-x: visible;
@@ -1683,6 +1683,8 @@ td a {
     font-weight: 500;
     color: var(--meta);
     white-space: nowrap;
+    word-break: keep-all;
+    overflow-wrap: normal;
     padding-bottom: var(--s-2);
   }
 
@@ -1869,8 +1871,8 @@ td a {
   font-size: 13px;
   font-weight: 500;
   line-height: 1.45;
-  white-space: nowrap;
-  overflow-x: auto;
+  white-space: normal;
+  overflow-wrap: break-word;
 }
 
 .brf-properties {
@@ -2103,6 +2105,21 @@ td .brf-status-row { margin: var(--s-1) 0 0; }
   line-height: var(--t4-lh);
 }
 
+#metrics.brf-metrics .brf-properties-row {
+  display: block;
+  border-bottom: 0;
+  padding: 0;
+}
+
+#metrics.brf-metrics .brf-properties-row:nth-child(3n + 2),
+#metrics.brf-metrics .brf-properties-row:nth-child(3n + 3) {
+  border-left: 1px solid var(--line);
+}
+
+#metrics.brf-metrics .brf-properties-row:nth-child(n + 4) {
+  border-top: 1px solid var(--line);
+}
+
 .gh-detail {
   margin: 0;
   padding: var(--inset-card);
@@ -2282,6 +2299,7 @@ td .brf-status-row { margin: var(--s-1) 0 0; }
   .table-wrap td[data-label="Links"] {
     width: 1%;
     white-space: nowrap;
+    word-break: keep-all;
     overflow-wrap: normal;
   }
 
