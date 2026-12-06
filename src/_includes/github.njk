@@ -2,7 +2,6 @@
 {% set gh = briefing.github if briefing.github else {} %}
 {% set rising = gh.rising if gh.rising else [] %}
 {% set newcomers = gh.newcomers if gh.newcomers else [] %}
-{% set summary = gh.meta | summaryView %}
 {% set risingInsight = rising | boardInsight(gh.meta, "rising") %}
 {% set newInsight = newcomers | boardInsight(gh.meta, "newcomers") %}
 
@@ -10,8 +9,6 @@
   <button type="button" role="tab" id="tab-gh-rising" aria-controls="gh-rising" aria-selected="true" tabindex="0">{{ labels.trending }}</button>
   <span class="seg-gap" aria-hidden="true">·</span>
   <button type="button" role="tab" id="tab-gh-newcomers" aria-controls="gh-newcomers" aria-selected="false" tabindex="-1">{{ labels.newcomers }}</button>
-  <span class="seg-gap" aria-hidden="true">·</span>
-  <button type="button" role="tab" id="tab-gh-summary" aria-controls="gh-summary" aria-selected="false" tabindex="-1">{{ labels.summary }}</button>
 </div>
 
 {% macro repoRows(items, kind) %}
@@ -129,22 +126,6 @@
   {{ repoDetails(newLead, "newcomer") }}
   {{ repoRest(newRest, "newcomers") }}
   {% else %}
-  <p class="empty">{{ labels.noEntries }}</p>
-  {% endif %}
-</div>
-
-<div class="sub-panel summary" id="gh-summary" role="tabpanel" aria-labelledby="tab-gh-summary" hidden inert>
-  {% if summary.lines.length %}
-  <ol class="gh-summary-list">
-    {% for line in summary.lines %}
-    <li lang="zh-Hans">{{ line }}</li>
-    {% endfor %}
-  </ol>
-  {% endif %}
-  {% if summary.calib %}
-  {{ ui.callout(labels.basis, summary.calib, "info", summary.calib | textLang) }}
-  {% endif %}
-  {% if not summary.lines.length and not summary.calib %}
   <p class="empty">{{ labels.noEntries }}</p>
   {% endif %}
 </div>

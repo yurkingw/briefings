@@ -288,60 +288,7 @@
     {% endif %}
   </section>
 
-  {% if isDaily %}
-  <section class="page-panel" id="panel-appendix" role="tabpanel" aria-labelledby="tab-appendix" hidden inert>
-    {% if news.length %}
-    <h2>{{ labels.dayTotal }}</h2>
-    <div class="table-wrap">
-      <table>
-        <thead>
-          <tr>
-            <th scope="col">#</th>
-            <th scope="col">{{ labels.section }}</th>
-            <th scope="col">{{ labels.domain }}</th>
-            <th scope="col">{{ labels.title }}</th>
-            <th scope="col">{{ labels.wave }}</th>
-            <th scope="col">{{ labels.channel }}</th>
-            <th scope="col">finsec</th>
-            <th scope="col">{{ labels.links }}</th>
-          </tr>
-        </thead>
-        <tbody>
-          {% for item in news %}
-          <tr>
-            <td data-label="#">{{ item.id }}</td>
-            <td data-label="{{ labels.section }}">{{ labels.news }}</td>
-            <td data-label="{{ labels.domain }}"{% if item.domain | textLang %} lang="zh-Hans"{% endif %}>{{ item.domain }}</td>
-            <td class="col-title" data-label="{{ labels.title }}"{% if item | displayTitle | textLang %} lang="zh-Hans"{% endif %}>
-              <span class="cell-short is-title">{{ item | displayTitle }}</span>
-              {% if item.hard_gate === true %}<span class="brf-status-row"><span class="brf-status" data-tone="danger">{{ labels.hardGate }}</span></span>{% endif %}
-            </td>
-            <td data-label="{{ labels.wave }}"{% set waveLabel = item.wave | displayWave %}{% if waveLabel | textLang %} lang="zh-Hans"{% endif %}{% if not waveLabel %} class="is-empty"{% endif %}>{% if waveLabel %}{{ waveLabel }}{% else %}—{% endif %}</td>
-            <td data-label="{{ labels.channel }}"{% if item.channel | textLang %} lang="zh-Hans"{% endif %}{% if not item.channel %} class="is-empty"{% endif %}>{% if item.channel %}{{ item.channel }}{% else %}—{% endif %}</td>
-            <td data-label="finsec"{% if item.finsec !== true %} class="is-empty"{% endif %}>{% if item.finsec === true %}<span class="brf-status">finsec</span>{% else %}—{% endif %}</td>
-            <td data-label="{{ labels.links }}"{% if not item.links or not item.links.length %} class="is-empty"{% endif %}>{{ ui.cellLinks(item.links) }}</td>
-          </tr>
-          {% endfor %}
-          {% for item in polfin %}
-          <tr>
-            <td data-label="#">{{ item.id }}</td>
-            <td data-label="{{ labels.section }}">{{ labels.polfin }}</td>
-            <td data-label="{{ labels.domain }}"{% if item | itemKicker | textLang %} lang="zh-Hans"{% endif %}>{{ item | itemKicker }}</td>
-            <td class="col-title" data-label="{{ labels.title }}"{% if item | displayTitle | textLang %} lang="zh-Hans"{% endif %}><span class="cell-short is-title">{{ item | displayTitle }}</span></td>
-            <td data-label="{{ labels.wave }}"{% set waveLabel = item.wave | displayWave %}{% if waveLabel | textLang %} lang="zh-Hans"{% endif %}{% if not waveLabel %} class="is-empty"{% endif %}>{% if waveLabel %}{{ waveLabel }}{% else %}—{% endif %}</td>
-            <td data-label="{{ labels.channel }}"{% if item.channel | textLang %} lang="zh-Hans"{% endif %}{% if not item.channel %} class="is-empty"{% endif %}>{% if item.channel %}{{ item.channel }}{% else %}—{% endif %}</td>
-            <td data-label="finsec"{% if item.finsec !== true and item.hard_gate !== true %} class="is-empty"{% endif %}>{% if item.finsec === true or item.hard_gate === true %}<span class="brf-status">finsec</span>{% else %}—{% endif %}</td>
-            <td data-label="{{ labels.links }}"{% if not item.links or not item.links.length %} class="is-empty"{% endif %}>{{ ui.cellLinks(item.links) }}</td>
-          </tr>
-          {% endfor %}
-        </tbody>
-      </table>
-    </div>
-    {% else %}
-    <p class="empty">{{ labels.noEntries }}</p>
-    {% endif %}
-  </section>
-  {% else %}
+  {% if not isDaily %}
   <section class="page-panel" id="panel-decisions" role="tabpanel" aria-labelledby="tab-decisions" hidden inert>
     {% if decisions.length %}
     {{ ui.callout(labels.hardGate, briefing | financeLead, "danger", "zh-Hans") }}
@@ -356,7 +303,6 @@
         <div class="brf-properties-row"><dt>{{ labels.whyItMatters }}</dt><dd{% if card.why | textLang %} lang="zh-Hans"{% endif %}>{% if card.why %}{{ card.why }}{% else %}—{% endif %}</dd></div>
         <div class="brf-properties-row"><dt>{{ labels.architectureImpact }}</dt><dd{% if card.arch_impact | textLang %} lang="zh-Hans"{% endif %}>{% if card.arch_impact %}{{ card.arch_impact }}{% else %}—{% endif %}</dd></div>
         <div class="brf-properties-row"><dt>{{ labels.controlDomains }}</dt><dd{% if domainItems.length and domainItems | join("") | textLang %} lang="zh-Hans"{% endif %}>{% if domainItems.length %}{{ domainItems | join("、") }}{% else %}—{% endif %}</dd></div>
-        <div class="brf-properties-row"><dt>{{ labels.costTradeoff }}</dt><dd>—</dd></div>
       </dl>
     </article>
     {% endfor %}
