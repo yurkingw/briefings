@@ -2108,7 +2108,8 @@ td .brf-status-row { margin: var(--s-1) 0 0; }
 #metrics.brf-metrics .brf-properties-row {
   display: block;
   border-bottom: 0;
-  padding: 0;
+  border-left: 0;
+  padding: var(--s-3);
 }
 
 #metrics.brf-metrics .brf-properties-row:nth-child(3n + 2),
