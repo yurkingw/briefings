@@ -1,0 +1,168 @@
+{
+  "date": "2026-12-05",
+  "github": {
+    "meta": {
+      "archive": "missing_no_gcp",
+      "note": "周末增量不更新 GitHub 双榜"
+    },
+    "newcomers": [],
+    "rising": []
+  },
+  "metrics": {
+    "finsec": 0,
+    "gh_newcomers": 0,
+    "gh_rising": 0,
+    "hard_gate": 0,
+    "home_related": "0/5",
+    "news": 5,
+    "news_detail": 5,
+    "news_detail_morning": 0,
+    "news_detail_noon": 5,
+    "news_morning": 0,
+    "news_noon": 5,
+    "papers": 0,
+    "polfin": 0,
+    "polfin_detail": 0,
+    "polfin_detail_morning": 0,
+    "polfin_detail_noon": 0,
+    "polfin_morning": 0,
+    "polfin_noon": 0
+  },
+  "news": [
+    {
+      "arch_impact": null,
+      "background": "OpenAI 上周公开困惑度倡议后，同行是否给出可对照的训练曲线，是跨实验室度量能否落地的关键。",
+      "channel": "公开信号",
+      "detail": true,
+      "domain": "AI产品",
+      "facts": "@AnthropicAI 于 2026-12-04 19:21 UTC（12-05 03:21 +08）发帖：OpenAI 的 @merettm 近日分享了预训练损失趋势；Anthropic 首席科学家 Jared Kaplan 现分享本公司曲线，并讨论把 loss 作为前沿节奏度量的利弊。该帖公开指标约 720 万次展示、约 1.9 万赞。本环境未打开配图长文全部细节，不抄录未核的具体 loss 数字。",
+      "finsec": false,
+      "first_source_at": "@AnthropicAI 2026-12-04 19:21 UTC（12-05 03:21 +08）",
+      "hard_gate": false,
+      "id": "n-20261205-01",
+      "links": [
+        {
+          "label": "@AnthropicAI",
+          "url": "https://x.com/AnthropicAI/status/2128932614069444731"
+        }
+      ],
+      "title": "Anthropic：Jared Kaplan 公开预训练损失曲线，讨论用 loss 衡量前沿节奏",
+      "wave": "午间",
+      "why": "这是把「跨实验室可对照的训练度量」从单边倡议推进到 Anthropic 公开响应。对关注能力上限与披露口径的人，可比的是方法与曲线形态，而不是社交转述中的单一数字。"
+    },
+    {
+      "arch_impact": null,
+      "background": "外卖平台同时握有住址与联系方式。若攻击路径写明「自动化 AI 工具」，会直接改写消费级平台对智能体攻防的威胁模型。",
+      "channel": "公开信号",
+      "detail": true,
+      "domain": "其他安全",
+      "facts": "DoorDash 帮助中心文《What to know about a recent DoorDash security incident》写明：11 月发现未授权方使用 AI 工具取得用户信息；已切断访问并打补丁；绝大多数受影响信息为姓名、邮箱、电话与配送/投递地址；未访问完整银行账户、支付卡或密码。@IntCyberDigest 另转述访问窗口约为 10 月 22 日至 11 月 25 日，且一小部分 Dasher 的配送单量与推荐奖金金额被访问；官方文未给出受影响人数。",
+      "finsec": false,
+      "first_source_at": "DoorDash Help；@IntCyberDigest 2026-12-04 23:14 UTC（12-05 07:14 +08）",
+      "hard_gate": false,
+      "id": "n-20261205-02",
+      "links": [
+        {
+          "label": "DoorDash 帮助中心",
+          "url": "https://help.doordash.com/en-us/consumers/article/november-2026-security-incident"
+        },
+        {
+          "label": "@IntCyberDigest",
+          "url": "https://x.com/IntCyberDigest/status/2128991236895953223"
+        }
+      ],
+      "title": "DoorDash：攻击者用自动化 AI 工具取得用户联系与配送地址；无密码与支付卡",
+      "wave": "午间",
+      "why": "这是大型消费平台把「AI 工具参与入侵」写进正式事故说明。住址类数据足以支撑精准诈骗，即使用户密码未丢。"
+    },
+    {
+      "arch_impact": "架构冲击：硬件驱动/灯控下载改走哈希核对或厂商签名镜像；临时阻断 G.SKILL 官网下载域。",
+      "background": "硬件品牌官网是驱动与灯控软件的默认可信来源。官网被劫持等于供应链第一跳失守。",
+      "channel": "公开信号",
+      "detail": true,
+      "domain": "其他安全",
+      "facts": "BleepingComputer 确认：G.SKILL 官方网站遭入侵，软件下载被用于分发恶意安装包；恶意安装器滥用合法数字签名可执行文件拉起 JavaScript 后门，可远程执行代码并投放额外恶意软件。@IntCyberDigest 称其于 12 月 4 日检查 RGB 灯控（Trident Z Lighting Control）下载页，四个下载链接均指向恶意域名。建议在官网修复前不要从该站下载软件。",
+      "finsec": false,
+      "first_source_at": "@BleepinComputer / BC；@IntCyberDigest 2026-12-04 约 21:08–21:59 UTC",
+      "hard_gate": false,
+      "id": "n-20261205-03",
+      "links": [
+        {
+          "label": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/"
+        },
+        {
+          "label": "@BleepinComputer",
+          "url": "https://x.com/BleepinComputer/status/2128972478626267395"
+        }
+      ],
+      "title": "G.SKILL 官网下载页被劫持，软件安装包投放恶意后门",
+      "wave": "午间",
+      "why": "「品牌官网 + 签名文件」仍可被改成投毒通道。企业软件白名单若只认出版社名，挡不住这一跳。"
+    },
+    {
+      "arch_impact": "架构冲击：按 KEV/BOD 时限完成 PingIDM 与 Azure APIM 修补，并复查异常授权变更。",
+      "background": "身份与 API 管理面一旦进入 KEV，联邦与参照 BOD 的组织就有明确催修时钟。",
+      "channel": "公开信号",
+      "detail": true,
+      "domain": "其他安全",
+      "facts": "CISA 公告日期 2026-12-04：基于在野利用证据，将 CVE-2026-80325（Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource）、CVE-2026-80326（PingIDM Improper Preservation of Permissions）与 CVE-2026-139934（Microsoft Azure API Management Incorrect Authorization）列入 Known Exploited Vulnerabilities Catalog。@CISACyber 同期发帖指向 KEV 目录。",
+      "finsec": false,
+      "first_source_at": "CISA Alert 2026-12-04；@CISACyber 约 20:05 UTC（12-05 04:05 +08）",
+      "hard_gate": false,
+      "id": "n-20261205-04",
+      "links": [
+        {
+          "label": "CISA Alert",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog"
+        },
+        {
+          "label": "@CISACyber",
+          "url": "https://x.com/CISACyber/status/2128943811678134521"
+        }
+      ],
+      "title": "CISA 将 Ping Identity PingIDM 两洞与 Azure API Management 一洞列入 KEV",
+      "wave": "午间",
+      "why": "身份目录与云 API 管理同日入 KEV，说明控制面授权错误正在被实网打到。未隔离的 PingIDM 与 Azure APIM 策略应按已利用窗口处理。"
+    },
+    {
+      "arch_impact": "架构冲击：限制 TeamCity 管理面暴露，打热修，轮换构建凭据并核验近期产物。",
+      "background": "CI/CD 构建代理是软件供应链的高权限节点。TeamCity 一旦被打，下游产物信任链会一起塌。",
+      "channel": "公开信号",
+      "detail": true,
+      "domain": "其他安全",
+      "facts": "BleepingComputer 2026-12-04 报道：攻击者正利用 JetBrains TeamCity On-Premises 的严重漏洞 CVE-2026-136858 劫持构建代理。@BleepinComputer 于 19:18 UTC（12-05 03:18 +08）发帖。具体受影响版本与热修以 JetBrains 公告为准；本栏以 BC 报道的在野利用为准。",
+      "finsec": false,
+      "first_source_at": "BleepingComputer 2026-12-04 约 19:18 UTC",
+      "hard_gate": false,
+      "id": "n-20261205-05",
+      "links": [
+        {
+          "label": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/"
+        },
+        {
+          "label": "@BleepinComputer",
+          "url": "https://x.com/BleepinComputer/status/2128931994041979115"
+        }
+      ],
+      "title": "JetBrains TeamCity 严重漏洞被利用以劫持构建代理",
+      "wave": "午间",
+      "why": "构建代理被劫持等于攻击者可写进发布流水线。TeamCity 实例应按已利用事件做热修与代理失陷排查。"
+    }
+  ],
+  "papers": [],
+  "polfin": [],
+  "schema": "qianji.briefing.daily.v1",
+  "sources": [
+    "https://x.com/AnthropicAI/status/2128932614069444731",
+    "https://help.doordash.com/en-us/consumers/article/november-2026-security-incident",
+    "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
+    "https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+    "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/"
+  ],
+  "summary": "周末增量补发（无晨报例行）。Anthropic 首席科学家 Jared Kaplan 公开预训练损失曲线，回应 OpenAI 困惑度倡议；DoorDash 披露攻击者用自动化 AI 工具取得用户姓名、邮箱、电话与配送地址（无密码/卡号）；G.SKILL 官网下载页被劫持投放恶意安装包；CISA 将 Ping Identity PingIDM 两洞与 Azure API Management 一洞列入 KEV；JetBrains TeamCity 严重漏洞被用于劫持构建代理。",
+  "timezone": "Asia/Shanghai",
+  "updated_at": "2026-12-05T23:00:00+08:00",
+  "wave": "午间"
+}
