@@ -13,6 +13,7 @@ import {
   unmappedCjkWaves,
   displayTitle,
   finalJudgments,
+  ghSeenValue,
   ghWindowValue,
   isoWeekRangeLabel,
   remainderNews,
@@ -727,8 +728,22 @@ function assertGithubRows(name, panelHtml, rows, idPrefix) {
     if (!row.includes('class="brf-row-meta"')) fail(`${name} row is missing meta`);
     const card = details[index] || "";
     if (!card.includes(`id="${idPrefix}-${item.rank}"`)) fail(`${name} detail id missing for ${item.repo}`);
-    for (const key of ["What", "Why it rose", "+N/window", "Stars", "Launched", "Links"]) {
-      if (!card.includes(`>${key}<`)) fail(`${name} detail missing ${key}`);
+    const kind = String(idPrefix).includes("newcomer") ? "newcomer" : "rising";
+    const windowValue = ghWindowValue(item, kind);
+    const launched = ghSeenValue(item);
+    const detailFields = [
+      ["What", item.what || item.slogan || ""],
+      ["Why it rose", item.why || ""],
+      ["+N/window", windowValue === "—" ? "" : windowValue],
+      ["Stars", item.stars == null || item.stars === "" ? "" : String(item.stars)],
+      ["Launched", launched === "—" ? "" : launched],
+      ["Links", item.url || ""],
+    ];
+    for (const [key, value] of detailFields) {
+      const text = String(value ?? "").trim();
+      const present = card.includes(`>${key}<`);
+      if (!text && present) fail(`${name} ${item.repo} shows empty ${key}`);
+      if (text && !present) fail(`${name} detail missing ${key}`);
     }
     const heading = (card.match(/<h3>([^<]*)<\/h3>/) || [])[1] || "";
     if (item.slogan && heading.includes(item.slogan)) fail(`${name} detail heading glues the slogan`);
@@ -1323,6 +1338,33 @@ if (titleAudit.failures.length) {
 }
 if (!titleAudit.counts["无样本"]) fail("EN-R2 audit did not record an empty panel as 无样本");
 if (!titleAudit.counts["N/A"]) fail("EN-R2 audit did not record a table-only variant as N/A");
+
+function assertNoEmptyDetailRows(name, pageHtml) {
+  const articles = pageHtml.match(/<article class="(?:gh-detail|paper-card|detail-card)"[\s\S]*?<\/article>/g) || [];
+  for (const article of articles) {
+    const rows = article.match(/<div class="brf-properties-row">[\s\S]*?<\/div>/g) || [];
+    for (const row of rows) {
+      const dd = row.match(/<dd\b[^>]*>([\s\S]*?)<\/dd>/);
+      const text = dd ? dd[1].replace(/<[^>]+>/g, "").replace(/\s+/g, " ").trim() : "";
+      if (!text || text === "—") {
+        const dt = (row.match(/<dt>([^<]*)<\/dt>/) || [])[1] || "?";
+        fail(`${name} detail row ${dt} is empty`);
+      }
+    }
+  }
+}
+for (const file of walk(path.join(root, "_site"))) {
+  if (!file.endsWith(".html")) continue;
+  assertNoEmptyDetailRows(path.relative(root, file), fs.readFileSync(file, "utf8"));
+}
+const wsmCard = (read("_site/daily/2026-12-03/index.html").match(/<article class="gh-detail" id="gh-newcomer-1"[\s\S]*?<\/article>/) || [])[0] || "";
+if (!wsmCard.includes(">Stars<") || !wsmCard.includes(">735<")) fail("WSM detail dropped Stars 735");
+if (!wsmCard.includes(">Links<") || !wsmCard.includes("https://github.com/mxhm11cr/WSM")) fail("WSM detail dropped its link");
+if (wsmCard.includes(">+N/window<") || wsmCard.includes(">Launched<")) fail("WSM detail still shows an empty window or launch row");
+const focusCard = (read("_site/weekly/2026-W48/index.html").match(/<article class="gh-detail" id="gh-newcomer-2"[\s\S]*?<\/article>/) || [])[0] || "";
+if (!focusCard.includes(">Launched<") || !focusCard.includes(">11-27<")) fail("focus-clock detail dropped Launched 11-27");
+if (!focusCard.includes(">Stars<") || !focusCard.includes(">373<")) fail("focus-clock detail dropped Stars 373");
+if (focusCard.includes(">+N/window<")) fail("focus-clock detail still shows an empty +N/window row");
 
 if (failures.length) {
   console.error(failures.map((item) => `- ${item}`).join("\n"));

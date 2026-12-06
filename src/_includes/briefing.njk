@@ -222,14 +222,22 @@
       <article class="paper-card" id="paper-{{ loop.index }}">
         <h3 class="card-title">#{{ loop.index }} · <span class="detail-title">{{ paper.short }}</span></h3>
         <dl class="brf-properties">
+          {% if fields.grabbed and fields.grabbed != "—" %}
           <div class="brf-properties-row"><dt>{{ labels.what }}</dt><dd{% if fields.grabbed | textLang %} lang="zh-Hans"{% endif %}>{{ fields.grabbed }}</dd></div>
+          {% endif %}
+          {% if fields.points and fields.points != "—" %}
           <div class="brf-properties-row"><dt>{{ labels.points }}</dt><dd{% if fields.points | textLang %} lang="zh-Hans"{% endif %}>{{ fields.points }}</dd></div>
+          {% endif %}
+          {% if fields.why and fields.why != "—" %}
           <div class="brf-properties-row"><dt>{{ labels.whyRead }}</dt><dd{% if fields.why | textLang %} lang="zh-Hans"{% endif %}>{{ fields.why }}</dd></div>
+          {% endif %}
+          {% if paper | paperLinkList | length %}
           <div class="brf-properties-row"><dt>{{ labels.links }}</dt><dd>
             {% for view in paper | paperLinkList %}
             <a class="{{ "paper-dair" if view.label == "DAIR" else "paper-main" }}" href="{{ view.href }}" title="{{ view.title }}" target="_blank" rel="noopener noreferrer">{{ view.label }}</a>
             {% endfor %}
           </dd></div>
+          {% endif %}
         </dl>
       </article>
       {% endfor %}

@@ -393,18 +393,23 @@ function paperRows(rows, briefing, html, meta) {
         ["Points", fields.points, "points"],
         ["Why read", fields.why, "why"],
       ]) {
-        const got = textOf(pairs.get(label));
-        if (got !== norm(value)) {
+        const expected = norm(value);
+        const present = pairs.has(label);
+        const got = present ? textOf(pairs.get(label)) : "";
+        const empty = !expected || expected === "—";
+        if (empty ? present : got !== expected) {
           rows.push(row({
             ...base,
             variant: "papers:body",
             sourceField: `papers[${index}].${field}`,
             source: norm(paper[field] || paper.what || ""),
-            generated: norm(value),
+            generated: expected,
             visible: got,
             selector: "article.paper-card dd",
             status: "FAIL",
-            note: "rendered paper body differs from paperFields",
+            note: empty
+              ? "empty paper field must be omitted, not shown as —"
+              : "rendered paper body differs from paperFields",
           }));
         }
       }

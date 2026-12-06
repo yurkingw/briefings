@@ -45,12 +45,24 @@
     </p>
     <h3>#{{ item.rank }} · <span class="detail-title">{{ item.repo }}</span></h3>
     <dl class="brf-properties">
-      <div class="brf-properties-row"><dt>{{ labels.what }}</dt><dd{% if (item.what or item.slogan) | textLang %} lang="zh-Hans"{% endif %}>{% if item.what %}{{ item.what }}{% elif item.slogan %}{{ item.slogan }}{% else %}—{% endif %}</dd></div>
-      <div class="brf-properties-row"><dt>{{ labels.whyItRose }}</dt><dd{% if item.why | textLang %} lang="zh-Hans"{% endif %}>{% if item.why %}{{ item.why }}{% else %}—{% endif %}</dd></div>
+      {% if item.what or item.slogan %}
+      <div class="brf-properties-row"><dt>{{ labels.what }}</dt><dd{% if (item.what or item.slogan) | textLang %} lang="zh-Hans"{% endif %}>{% if item.what %}{{ item.what }}{% else %}{{ item.slogan }}{% endif %}</dd></div>
+      {% endif %}
+      {% if item.why %}
+      <div class="brf-properties-row"><dt>{{ labels.whyItRose }}</dt><dd{% if item.why | textLang %} lang="zh-Hans"{% endif %}>{{ item.why }}</dd></div>
+      {% endif %}
+      {% if (item | ghWindowValue(kind)) != "—" %}
       <div class="brf-properties-row"><dt>{{ labels.windowDelta }}</dt><dd>{{ item | ghWindowValue(kind) }}</dd></div>
-      <div class="brf-properties-row"><dt>{{ labels.stars }}</dt><dd>{% if item.stars == null %}—{% else %}{{ item.stars }}{% endif %}</dd></div>
+      {% endif %}
+      {% if item.stars != null %}
+      <div class="brf-properties-row"><dt>{{ labels.stars }}</dt><dd>{{ item.stars }}</dd></div>
+      {% endif %}
+      {% if (item | ghSeenValue) != "—" %}
       <div class="brf-properties-row"><dt>{{ labels.launched }}</dt><dd{% if item | ghSeenValue | textLang %} lang="zh-Hans"{% endif %}>{{ item | ghSeenValue }}</dd></div>
-      <div class="brf-properties-row"><dt>{{ labels.links }}</dt><dd>{% if item.url %}<a href="{{ item.url }}" title="{{ item.url }}" target="_blank" rel="noopener noreferrer">{{ item.url }}</a>{% else %}—{% endif %}</dd></div>
+      {% endif %}
+      {% if item.url %}
+      <div class="brf-properties-row"><dt>{{ labels.links }}</dt><dd><a href="{{ item.url }}" title="{{ item.url }}" target="_blank" rel="noopener noreferrer">{{ item.url }}</a></dd></div>
+      {% endif %}
     </dl>
   </article>
   {% endfor %}
