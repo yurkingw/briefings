@@ -78,10 +78,10 @@
         <tr>
           <td data-label="#">{{ item.rank }}</td>
           <td class="col-short" data-label="{{ labels.shortName }}"><span class="cell-short" title="{{ item.repo }}">{{ item.repo }}</span></td>
-          <td data-label="Slogan"{% if item.slogan | textLang %} lang="zh-Hans"{% endif %}>{% if item.slogan %}{{ item.slogan }}{% else %}—{% endif %}</td>
-          <td data-label="+N">{{ item | ghWindowValue(kind) }}</td>
-          <td data-label="{{ labels.stars }}">{% if item.stars == null %}—{% else %}{{ item.stars }}{% endif %}</td>
-          <td data-label="{{ labels.links }}">{% if item.url %}{{ ui.cellLinks([item.url]) }}{% else %}—{% endif %}</td>
+          <td data-label="Slogan"{% if item.slogan | textLang %} lang="zh-Hans"{% endif %}{% if not item.slogan %} class="is-empty"{% endif %}>{% if item.slogan %}{{ item.slogan }}{% else %}—{% endif %}</td>
+          <td data-label="+N"{% if (item | ghWindowValue(kind)) == "—" %} class="is-empty"{% endif %}>{{ item | ghWindowValue(kind) }}</td>
+          <td data-label="{{ labels.stars }}"{% if item.stars == null %} class="is-empty"{% endif %}>{% if item.stars == null %}—{% else %}{{ item.stars }}{% endif %}</td>
+          <td data-label="{{ labels.links }}"{% if not item.url %} class="is-empty"{% endif %}>{% if item.url %}{{ ui.cellLinks([item.url]) }}{% else %}—{% endif %}</td>
         </tr>
         {% endfor %}
       </tbody>

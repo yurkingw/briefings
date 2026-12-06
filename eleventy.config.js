@@ -41,7 +41,7 @@ import {
   withNotes,
 } from "./lib/pages-parity.js";
 import { absoluteUrl, site } from "./lib/site.js";
-import { textLang } from "./lib/ui-labels.js";
+import { metricsLine, textLang } from "./lib/ui-labels.js";
 
 const METRIC_LABELS = {
   news: "News",
@@ -63,8 +63,12 @@ export default function (eleventyConfig) {
     "src/js": "js",
     "node_modules/@fontsource-variable/inter/files/inter-latin-wght-normal.woff2": "fonts/inter-latin-wght-normal.woff2",
     "node_modules/@fontsource-variable/inter/files/inter-latin-ext-wght-normal.woff2": "fonts/inter-latin-ext-wght-normal.woff2",
+    "node_modules/@fontsource-variable/cormorant-garamond/files": "fonts/cormorant-garamond",
+    "node_modules/@fontsource-variable/plus-jakarta-sans/files": "fonts/plus-jakarta-sans",
+    "node_modules/@fontsource-variable/noto-sans-sc/files": "fonts/noto-sans-sc",
   });
   eleventyConfig.addFilter("excerpt", (value, max = 150) => excerpt(value, max));
+  eleventyConfig.addFilter("metricsLine", metricsLine);
   eleventyConfig.addFilter("absoluteUrl", (url) => absoluteUrl(url));
   eleventyConfig.addFilter("yesNo", (value) => (value ? "Yes" : "No"));
   eleventyConfig.addFilter("metricLabel", (key) => METRIC_LABELS[key] || key);

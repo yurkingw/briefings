@@ -479,51 +479,77 @@ if (!narrow.includes(".seg") || !/flex:\s*1\s*0\s*100%/.test(narrow)) {
   fail("at 390px .seg must sit on its own full row");
 }
 if (/overflow\s*:\s*hidden/.test(narrow)) fail("390 layout must not clip Night with overflow:hidden");
-if (!cssSource.includes("--accent: #2f5f9e") || !cssSource.includes("--accent: #b54a4a")) {
-  fail("day-blue / night-red accent tokens changed");
+for (const banned of ["#2f5f9e", "#b54a4a", "#EFE6DA", "#F8F4ED", "#1A1613", "#82807E", "#8C8A88", "#B2B0AF", "#6B6967"]) {
+  if (cssSource.toLowerCase().includes(banned.toLowerCase())) fail(`retired Flint color leaked: ${banned}`);
 }
-if (!cssSource.includes("--bg: #ebe9e6") || !cssSource.includes("--bg: #0a0b0c")) {
-  fail("H page ground --bg missing");
+if (/--accent\s*:/.test(cssSource)) fail("colorful --accent must stay out of the Flint shell");
+if (/backdrop-filter\s*:/.test(cssSource)) fail("Flint shell must not use backdrop-filter");
+if (!cssSource.includes("--ground: #E8E6E5") || !cssSource.includes("--ground: #1E1C1B")) {
+  fail("Flint --ground missing");
 }
-if (!cssSource.includes("--surface: #ffffff") || !cssSource.includes("--surface: #141516")) {
-  fail("H --surface missing");
+if (!cssSource.includes("--card: #F8F7F6") || !cssSource.includes("--card: #2B2928")) {
+  fail("Flint --card missing");
 }
-if (!cssSource.includes("--surface-raised: #ffffff") || !cssSource.includes("--surface-raised: #1a1b1d")) {
-  fail("H --surface-raised missing");
+if (!cssSource.includes("--card-hover: #F1EFEE") || !cssSource.includes("--card-hover: #242221")) {
+  fail("Flint --card-hover missing");
 }
-if (!cssSource.includes("--surface-soft: #f0f0f1") || !cssSource.includes("--surface-soft: #1c1c1e")) {
-  fail("H callout --surface-soft missing");
+if (!cssSource.includes("--body: #4A4846") || !cssSource.includes("--body: #B8B6B4")) {
+  fail("Flint --body missing");
 }
-if (!cssSource.includes("--ink: #0a0a0a") || !cssSource.includes("--ink: #f2f2f2")) {
-  fail("H --ink missing");
+if (!cssSource.includes("--meta: #5C5A58") || !cssSource.includes("--meta: #9C9A98")) {
+  fail("Flint --meta missing");
 }
-if (!cssSource.includes("--muted: #6b6b6b") || !cssSource.includes("--muted: #9a9a9a")) {
-  fail("H --muted missing");
+if (!cssSource.includes("--pill: #D3D1CF") || !cssSource.includes("--pill: #373533")) {
+  fail("Flint --pill missing");
 }
-if (!cssSource.includes("--line: #e2e0dc") || !cssSource.includes("--line: #2a2c2e")) {
-  fail("H --line missing");
+if (!cssSource.includes("--pill-hover: #C5C3C1") || !cssSource.includes("--pill-hover: #444240")) {
+  fail("Flint --pill-hover missing");
 }
-if (!cssSource.includes("--line-strong: #c4c2be") || !cssSource.includes("--line-strong: #3a3c40")) {
-  fail("H --line-strong missing");
+if (!cssSource.includes("--bg: #E8E6E5") || !cssSource.includes("--bg: #1E1C1B")) {
+  fail("Flint page ground --bg missing");
 }
-if (!cssSource.includes("--cta: #0a0a0a") || !cssSource.includes("--cta-contrast: #ffffff")) {
-  fail("H day --cta missing");
+if (!cssSource.includes("--surface: #F8F7F6") || !cssSource.includes("--surface: #2B2928")) {
+  fail("Flint --surface missing");
 }
-if (!cssSource.includes("--cta: #f2f2f2") || !cssSource.includes("--cta-contrast: #0a0a0a")) {
-  fail("H night --cta missing");
+if (!cssSource.includes("--surface-raised: #F8F7F6") || !cssSource.includes("--surface-raised: #2B2928")) {
+  fail("Flint --surface-raised missing");
 }
-if (!cssSource.includes("--radius-sm: 10px") || !cssSource.includes("--radius-md: 16px") || !cssSource.includes("--radius-lg: 22px") || !cssSource.includes("--radius-pill: 999px")) {
-  fail("H radii missing");
+if (!cssSource.includes("--surface-soft: #F1EFEE") || !cssSource.includes("--surface-soft: #242221")) {
+  fail("Flint callout --surface-soft missing");
 }
-if (!cssSource.includes("--shadow-card: 0 1px 2px rgba(0,0,0,.04), 0 12px 32px rgba(0,0,0,.08)")) {
+if (!cssSource.includes("--ink: #242221") || !cssSource.includes("--ink: #E8E6E5")) {
+  fail("Flint --ink missing");
+}
+if (!cssSource.includes("--muted: #5C5A58") || !cssSource.includes("--muted: #9C9A98")) {
+  fail("Flint --muted missing");
+}
+if (!cssSource.includes("--line: #D3D1CF") || !cssSource.includes("--line: rgba(232, 230, 229, 0.12)")) {
+  fail("Flint --line missing");
+}
+if (!cssSource.includes("--line-strong: #D3D1CF") || !cssSource.includes("--line-strong: rgba(232, 230, 229, 0.12)")) {
+  fail("Flint --line-strong missing");
+}
+if (!cssSource.includes("--cta: #242221") || !cssSource.includes("--cta-contrast: #F8F7F6")) {
+  fail("Flint day --cta missing");
+}
+if (!cssSource.includes("--cta: #E8E6E5") || !cssSource.includes("--cta-contrast: #1E1C1B")) {
+  fail("Flint night --cta missing");
+}
+if (!cssSource.includes("--radius-sm: 10px") || !cssSource.includes("--radius-md: 16px") || !cssSource.includes("--radius-lg: 20px") || !cssSource.includes("--radius-pill: 999px")) {
+  fail("Flint radii missing");
+}
+if (!cssSource.includes("--shadow-card: 0 1px 2px rgba(36, 34, 33, 0.04), 0 10px 28px rgba(36, 34, 33, 0.06)")) {
   fail("day --shadow-card missing");
 }
-if (!cssSource.includes("--shadow-card: 0 0 0 1px rgba(255,255,255,.08), 0 16px 40px rgba(0,0,0,.45)")) {
+if (!cssSource.includes("--shadow-card: 0 0 0 1px rgba(232, 230, 229, 0.10), 0 16px 40px rgba(0, 0, 0, 0.40)")) {
   fail("night --shadow-card missing");
 }
 if (/--shadow-card\s*:\s*none\b/.test(cssSource)) fail("--shadow-card must not be none");
-if (!cssSource.includes("--shadow-soft: 0 4px 16px rgba(0,0,0,.06)")) fail("day --shadow-soft missing");
-if (!cssSource.includes("--shadow-soft: 0 0 0 1px rgba(255,255,255,.06)")) fail("night --shadow-soft missing");
+if (!cssSource.includes("--shadow-soft: 0 1px 2px rgba(36, 34, 33, 0.04), 0 10px 28px rgba(36, 34, 33, 0.06)")) fail("day --shadow-soft missing");
+if (!cssSource.includes("--shadow-soft: 0 0 0 1px rgba(232, 230, 229, 0.10), 0 16px 40px rgba(0, 0, 0, 0.40)")) fail("night --shadow-soft missing");
+if (!cssSource.includes('"Cormorant Garamond"') || !cssSource.includes('"Plus Jakarta Sans"') || !cssSource.includes('"Noto Sans SC"')) {
+  fail("Flint font stack missing");
+}
 if (!/\.sheet\s*\{[^}]*background:\s*var\(--surface\)/.test(cssSource)) fail("sheet is missing --surface");
 if (!/\.sheet\s*\{[^}]*border-radius:\s*var\(--radius-lg\)/.test(cssSource)) fail("sheet is missing radius-lg");
 if (!/\.sheet\s*\{[^}]*box-shadow:\s*var\(--shadow-card\)/.test(cssSource)) fail("sheet is missing --shadow-card");

@@ -161,9 +161,9 @@
             </span>
             {% endif %}
           </td>
-          <td data-label="{{ labels.channel }}"{% if item.channel | textLang %} lang="zh-Hans"{% endif %}>{% if item.channel %}{{ item.channel }}{% else %}—{% endif %}</td>
-          <td data-label="{{ labels.firstSeen }}"{% if item.first_source_at | textLang %} lang="zh-Hans"{% endif %}>{% if item.first_source_at %}{{ item.first_source_at }}{% else %}—{% endif %}</td>
-          <td data-label="{{ labels.links }}">{{ cellLinks(item.links) }}</td>
+          <td data-label="{{ labels.channel }}"{% if item.channel | textLang %} lang="zh-Hans"{% endif %}{% if not item.channel %} class="is-empty"{% endif %}>{% if item.channel %}{{ item.channel }}{% else %}—{% endif %}</td>
+          <td data-label="{{ labels.firstSeen }}"{% if item.first_source_at | textLang %} lang="zh-Hans"{% endif %}{% if not item.first_source_at %} class="is-empty"{% endif %}>{% if item.first_source_at %}{{ item.first_source_at }}{% else %}—{% endif %}</td>
+          <td data-label="{{ labels.links }}"{% if not item.links or not item.links.length %} class="is-empty"{% endif %}>{{ cellLinks(item.links) }}</td>
         </tr>
         {% endfor %}
       </tbody>
