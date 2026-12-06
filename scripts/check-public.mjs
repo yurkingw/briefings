@@ -152,8 +152,11 @@ if (!fs.existsSync(css)) fail("missing _site/css/site.css");
 const todayPage = html["daily-2026-11-06"];
 if (todayPage) {
   assertNoToc("2026-11-06", todayPage);
-  for (const label of ["Today", "News", "Politics & Finance", "Papers", "GitHub", "Appendix"]) {
+  for (const label of ["Today", "News", "Politics & Finance", "Papers", "GitHub"]) {
     if (!decodeEntities(todayPage).includes(label)) fail(`2026-11-06 page missing label ${label}`);
+  }
+  if (decodeEntities(todayPage).includes(">Appendix<") || todayPage.includes('id="tab-appendix"') || todayPage.includes('id="panel-appendix"')) {
+    fail("2026-11-06 still renders Appendix");
   }
   if (!todayPage.includes(">Morning<") || !todayPage.includes(">Afternoon<")) fail("2026-11-06 page dropped a wave tab");
   if (!JSON.parse(read("content/daily/2026-11-06.json")).news.some((item) => item.wave === "晨间")) {
@@ -171,8 +174,11 @@ if (todayPage) {
   }
 }
 if (html.daily) {
-  for (const label of ["Today", "News", "Papers", "Appendix", "Hot this wave"]) {
+  for (const label of ["Today", "News", "Papers", "Hot this wave"]) {
     if (!html.daily.includes(label)) fail(`daily page missing label ${label}`);
+  }
+  if (html.daily.includes(">Appendix<") || html.daily.includes('id="tab-appendix"') || html.daily.includes('id="panel-appendix"')) {
+    fail("daily page still renders Appendix");
   }
   if (!html.daily.includes("午间")) fail("daily page dropped original-language body text");
   if ((html.daily.includes("$133") || html.daily.includes("€1.18") || html.daily.includes("1.33")) && !/unconfirmed/i.test(html.daily)) {
@@ -824,8 +830,6 @@ if (html.daily) {
     ">Other points<",
     'id="panel-papers"',
     'id="panel-github"',
-    'id="panel-appendix"',
-    ">Day total<",
     'class="brf-link-cards"',
   ]);
   const shown = propertyPairs(html.daily);
@@ -841,10 +845,14 @@ if (html.daily) {
     fail("daily mainline is not a warning callout");
   }
   const tabs = tabLabels(firstBlock(html.daily, 'class="page-tabs', "</div>"));
-  if (tabs.join("|") !== "News|Politics & Finance|Papers|GitHub|Appendix") fail(`S1 tabs ${tabs.join("|")}`);
+  if (tabs.join("|") !== "News|Politics & Finance|Papers|GitHub") fail(`S1 tabs ${tabs.join("|")}`);
   const bar = firstBlock(html.daily, 'class="page-tabs', "</div>");
   if (!/aria-controls="panel-news"[^>]*aria-selected="true"/.test(bar)) fail("S1 default tab is not 要闻");
-  for (const id of ["panel-polfin", "panel-papers", "panel-github", "panel-appendix"]) {
+  for (const id of ["tab-appendix", "tab-appendix-end", "panel-appendix", "tab-gh-summary", "gh-summary"]) {
+    if (html.daily.includes(`id="${id}"`)) fail(`S1 daily still renders #${id}`);
+  }
+  if (html.daily.includes("<h2>Day total</h2>")) fail("S5 day-total panel is still rendered");
+  for (const id of ["panel-polfin", "panel-papers", "panel-github"]) {
     const open = openingTag(html.daily, id);
     if (!open.includes(" hidden")) fail(`S1 ${id} is not hidden`);
     if (!open.includes("inert")) fail(`S1 ${id} is not inert`);
@@ -923,7 +931,7 @@ if (html["daily-2026-11-06"]) {
     if (paper.dair_url && !papers.includes(`href="${paper.dair_url}"`)) fail("S3 missing dair url");
   }
   const rising = sliceBetween(html.daily, 'id="gh-rising"', 'id="gh-newcomers"');
-  const newcomers = sliceBetween(html.daily, 'id="gh-newcomers"', 'id="gh-summary"');
+  const newcomers = sliceBetween(html.daily, 'id="gh-newcomers"', 'class="page-tabs page-tabs-bottom');
   assertGithubRows("S4 rising", rising, dailyJson.github.rising.slice(0, 5), "gh-rising");
   assertGithubRows("S4 newcomers", newcomers, dailyJson.github.newcomers.slice(0, 5), "gh-newcomer");
   for (const [name, panel] of [["S4 rising", rising], ["S4 newcomers", newcomers]]) {
@@ -932,16 +940,14 @@ if (html["daily-2026-11-06"]) {
   }
   if (!rising.includes(">Other repositories<") || !newcomers.includes(">Other repositories<")) fail("F2 rest repo table missing");
   if (!/aria-controls="gh-rising"[^>]*aria-selected="true"/.test(html.daily)) fail("S4 Trending is not the default GitHub tab");
-  if (!html.daily.includes(">Trending<") || !html.daily.includes(">Newcomers<") || !html.daily.includes(">Summary<")) {
+  if (!html.daily.includes(">Trending<") || !html.daily.includes(">Newcomers<")) {
     fail("S4 GitHub sub-tabs missing");
   }
-  const summary = sliceBetween(html.daily, 'id="gh-summary"', 'id="panel-appendix"');
-  if (summary.includes("<table")) fail("S4 总结 is a wide table");
-  if (!summary.includes(">Basis<")) fail("S4 Summary is missing the Basis callout");
-  if (!summary.includes("缺源")) fail("S4 总结 dropped the archive note");
-  const appendix = sliceBetween(html.daily, 'id="panel-appendix"', 'class="page-tabs page-tabs-bottom');
-  for (const header of ["#", "Section", "Domain", "Title", "Wave", "Channel", "finsec", "Links"]) {
-    if (!appendix.includes(`>${header}<`)) fail(`S5 appendix missing ${header}`);
+  if (html.daily.includes(">Summary</button>") || html.daily.includes('id="tab-gh-summary"') || html.daily.includes('id="gh-summary"')) {
+    fail("S4 GitHub Summary sub-tab is still rendered");
+  }
+  if (html.daily.includes('class="brf-callout-lead">Basis<') || html.daily.includes("Archive: missing") || html.daily.includes("Missing sources:")) {
+    fail("S4 GitHub Summary copy is still rendered");
   }
   if (!html.daily.includes('class="brf-rows"') || !html.daily.includes('class="brf-status"')) {
     fail("daily is missing Rows or Status");
@@ -1002,10 +1008,11 @@ if (html.weekly) {
   }
   const decisionHtml = html.weekly.match(/<article class="decision"[\s\S]*?<\/article>/g) || [];
   if (decisionHtml.length !== weeklyJson.decisions.length) fail(`C-W2 decision count ${decisionHtml.length}`);
-  const decisionKeys = ["Facts", "Judgment", "Why it matters", "Architecture impact", "Control domains", "Cost tradeoff"];
+  const decisionKeys = ["Facts", "Judgment", "Why it matters", "Architecture impact", "Control domains"];
   decisionHtml.forEach((card, index) => {
     const labels = [...card.matchAll(/<dt>([^<]+)<\/dt>/g)].map((match) => match[1]);
     if (labels.join("|") !== decisionKeys.join("|")) fail(`C-W2 decision ${index + 1} keys ${labels.join("|")}`);
+    if (card.includes("Cost tradeoff")) fail(`C-W2 decision ${index + 1} still shows an empty Cost tradeoff`);
     if (!card.includes(`id="decision-${index + 1}"`)) fail(`C-W2 missing decision-${index + 1}`);
   });
   const finance = sliceBetween(html.weekly, 'id="panel-decisions"', 'class="page-tabs page-tabs-bottom');
@@ -1020,7 +1027,7 @@ if (html.weekly) {
     if (!finance.includes(line)) fail("S6 最终判断 dropped a judgment line");
   }
   const weeklyRising = sliceBetween(html.weekly, 'id="gh-rising"', 'id="gh-newcomers"');
-  const weeklyNew = sliceBetween(html.weekly, 'id="gh-newcomers"', 'id="gh-summary"');
+  const weeklyNew = sliceBetween(html.weekly, 'id="gh-newcomers"', 'id="panel-decisions"');
   if (weeklyJson.github.rising.length) {
     assertGithubRows("S6 rising", weeklyRising, weeklyJson.github.rising.slice(0, 5), "gh-rising");
   }
@@ -1069,8 +1076,12 @@ if (html.weekly) {
     if (!calloutLeads(panel).includes("This week")) fail(`${name} lead is not This week`);
     assertLeadAbsent(name, panel, ["Window", "Today"]);
   }
-  const weeklyGhSummary = sliceBetween(html.weekly, 'id="gh-summary"', 'id="panel-decisions"');
-  if (!weeklyGhSummary.includes('class="brf-callout-lead">Basis<')) fail("W45 GH Basis lead changed");
+  if (html.weekly.includes('id="gh-summary"') || html.weekly.includes('id="tab-gh-summary"') || html.weekly.includes(">Summary</button>")) {
+    fail("W45 still renders GitHub Summary");
+  }
+  if (html.weekly.includes('class="brf-callout-lead">Basis<') || html.weekly.includes("Archive: missing") || html.weekly.includes("Missing sources:")) {
+    fail("W45 still renders GitHub Summary copy");
+  }
   if (!finance.includes('class="brf-callout-lead">Hard gate<')) fail("W45 finance lead is no longer Hard gate");
   assertChrome("weekly", html.weekly);
 }
@@ -1103,6 +1114,12 @@ if (!/\.cell-link\s*\{[^}]*text-overflow:\s*ellipsis/.test(cssSource)) {
 }
 if (!baseSource.includes('a[href^="#"]') || !baseSource.includes("revealTarget") || !baseSource.includes("selectTab")) {
   fail("smooth scroll does not intercept TOC and hot jumps");
+}
+if (!/if \(initial\) revealTarget\(initial\);/.test(baseSource)) {
+  fail("an unknown hash must fall through to the default tab");
+}
+if (/hash-notice|redirect banner|tab was removed/i.test(baseSource)) {
+  fail("hash fallback must not show a redirect banner");
 }
 if (!baseSource.includes("scrollIntoView") || !baseSource.includes('block: "start"')) {
   fail("smooth scroll is missing scrollIntoView block start");
@@ -1365,6 +1382,57 @@ const focusCard = (read("_site/weekly/2026-W48/index.html").match(/<article clas
 if (!focusCard.includes(">Launched<") || !focusCard.includes(">11-27<")) fail("focus-clock detail dropped Launched 11-27");
 if (!focusCard.includes(">Stars<") || !focusCard.includes(">373<")) fail("focus-clock detail dropped Stars 373");
 if (focusCard.includes(">+N/window<")) fail("focus-clock detail still shows an empty +N/window row");
+
+function assertRetiredSurfaces(name, text) {
+  if (!text.includes('id="panel-news"')) return;
+  for (const id of ["tab-appendix", "tab-appendix-end", "panel-appendix", "tab-gh-summary", "gh-summary"]) {
+    if (text.includes(`id="${id}"`)) fail(`${name} still renders #${id}`);
+  }
+  if (text.includes(">Appendix<")) fail(`${name} still shows an Appendix tab`);
+  if (text.includes(">Summary</button>")) fail(`${name} still shows a Summary tab`);
+  if (text.includes('class="gh-summary-list"')) fail(`${name} still shows the GitHub summary list`);
+  if (text.includes('class="brf-callout-lead">Basis<')) fail(`${name} still shows the GitHub Basis callout`);
+  if (text.includes("<h2>Day total</h2>")) fail(`${name} still shows the day-total panel`);
+  if (text.includes("Archive: missing") || text.includes("Missing sources:")) {
+    fail(`${name} still renders GitHub Summary copy`);
+  }
+  const bars = [...text.matchAll(/<div class="page-tabs[\s\S]*?<\/div>/g)].map((match) => match[0]);
+  if (bars.length) {
+    const tabs = tabLabels(bars[0]);
+    const expected = text.includes('id="panel-decisions"')
+      ? "News|Politics & Finance|Papers|GitHub|Financial Decisions"
+      : "News|Politics & Finance|Papers|GitHub";
+    if (tabs.join("|") !== expected) fail(`${name} tabs ${tabs.join("|")}`);
+    if (!/aria-controls="panel-news"[^>]*aria-selected="true"/.test(bars[0])) {
+      fail(`${name} default tab is not News`);
+    }
+  }
+  if (text.includes('id="tab-gh-rising"')) {
+    const githubPanel = sliceBetween(
+      text,
+      'id="panel-github"',
+      text.includes('id="panel-decisions"') ? 'id="panel-decisions"' : 'class="page-tabs page-tabs-bottom',
+    );
+    const githubBar = firstBlock(githubPanel, 'class="sub-tabs', "</div>");
+    const githubTabs = tabLabels(githubBar);
+    if (githubTabs.join("|") !== "Trending|Newcomers") fail(`${name} GitHub sub-tabs ${githubTabs.join("|")}`);
+    if (!/aria-controls="gh-rising"[^>]*aria-selected="true"/.test(githubBar)) {
+      fail(`${name} GitHub default is not Trending`);
+    }
+  }
+  if (!text.includes('id="panel-decisions"')) return;
+  const cards = text.match(/<article class="decision"[\s\S]*?<\/article>/g) || [];
+  const keys = ["Facts", "Judgment", "Why it matters", "Architecture impact", "Control domains"];
+  cards.forEach((card, index) => {
+    const labels = [...card.matchAll(/<dt>([^<]+)<\/dt>/g)].map((match) => decodeEntities(match[1]));
+    if (labels.join("|") !== keys.join("|")) fail(`${name} decision ${index + 1} keys ${labels.join("|")}`);
+    if (labels.includes("Cost tradeoff")) fail(`${name} decision ${index + 1} still shows an empty Cost tradeoff`);
+  });
+}
+for (const file of walk(path.join(root, "_site"))) {
+  if (!file.endsWith(".html")) continue;
+  assertRetiredSurfaces(path.relative(root, file), fs.readFileSync(file, "utf8"));
+}
 
 if (failures.length) {
   console.error(failures.map((item) => `- ${item}`).join("\n"));

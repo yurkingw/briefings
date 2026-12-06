@@ -443,11 +443,11 @@ function paperRows(rows, briefing, html, meta) {
 
 function githubRows(rows, briefing, html, meta) {
   const github = briefing.github || {};
-  const panel = sliceFrom(html, "panel-github", ["panel-appendix", "panel-decisions"]);
+  const panel = sliceFrom(html, "panel-github", ["panel-decisions", "sources"]);
   for (const kind of ["rising", "newcomers"]) {
     const items = github[kind] || [];
     const subId = kind === "rising" ? "gh-rising" : "gh-newcomers";
-    const sub = sliceFrom(panel, subId, ["gh-newcomers", "gh-summary", "panel-appendix", "panel-decisions"]);
+    const sub = sliceFrom(panel, subId, ["gh-newcomers", "panel-decisions", "sources"]);
     if (!items.length) {
       rows.push(row({
         ...meta,
@@ -556,6 +556,7 @@ function githubRows(rows, briefing, html, meta) {
       }
     }
   }
+  const summaryPresent = ["tab-gh-summary", "gh-summary"].filter((id) => html.includes(`id="${id}"`));
   rows.push(row({
     ...meta,
     section: "github",
@@ -564,78 +565,32 @@ function githubRows(rows, briefing, html, meta) {
     sourceField: "github.meta",
     source: "",
     generated: "",
-    visible: "",
-    selector: "#gh-summary",
-    status: "N/A",
-    note: "summary subpanel has no per-item detail title",
+    visible: summaryPresent.join(", "),
+    selector: "#tab-gh-summary, #gh-summary",
+    status: summaryPresent.length ? "FAIL" : "PASS",
+    note: summaryPresent.length
+      ? "GitHub Summary sub-tab and panel must not render"
+      : "GitHub Summary sub-tab and panel are not rendered",
   }));
 }
 
 function appendixRows(rows, briefing, html, meta) {
-  if (briefing.week) {
-    rows.push(row({
-      ...meta,
-      section: "appendix",
-      variant: "appendix",
-      itemId: null,
-      sourceField: "",
-      source: "",
-      generated: "",
-      visible: "",
-      selector: "#panel-appendix",
-      status: "N/A",
-      note: "weekly template has Decisions instead of Appendix; no appendix detail cards were added",
-    }));
-    return;
-  }
-  const items = [...(briefing.news || []), ...(briefing.polfin || [])];
-  if (!items.length) {
-    rows.push(row({
-      ...meta,
-      section: "appendix",
-      variant: "appendix",
-      itemId: null,
-      sourceField: "news+polfin",
-      source: "",
-      generated: "",
-      visible: "",
-      selector: "#panel-appendix .cell-short.is-title",
-      status: "无样本",
-      note: "appendix table has no rows",
-    }));
-    return;
-  }
-  for (const item of items) {
-    const lane = (briefing.polfin || []).includes(item) ? "polfin" : "news";
-    rows.push(row({
-      ...meta,
-      section: "appendix",
-      variant: "appendix:table",
-      itemId: `${lane}:${item.id}`,
-      sourceField: `${lane}[id=${item.id}].title`,
-      source: norm(item.title),
-      generated: norm(displayTitle(item)),
-      visible: "",
-      selector: "#panel-appendix td.col-title .cell-short.is-title",
-      status: "N/A",
-      note: "appendix is table-only; short name stays .cell-short.is-title; no detail card invented",
-    }));
-  }
-  if (!html.includes('id="panel-appendix"')) {
-    rows.push(row({
-      ...meta,
-      section: "appendix",
-      variant: "appendix:missing",
-      itemId: null,
-      sourceField: "",
-      source: "",
-      generated: "",
-      visible: "",
-      selector: "#panel-appendix",
-      status: "FAIL",
-      note: "daily page is missing the appendix panel",
-    }));
-  }
+  const present = ["tab-appendix", "tab-appendix-end", "panel-appendix"].filter((id) => html.includes(`id="${id}"`));
+  rows.push(row({
+    ...meta,
+    section: "appendix",
+    variant: briefing.week ? "appendix:weekly" : "appendix:daily",
+    itemId: null,
+    sourceField: "render",
+    source: "",
+    generated: "",
+    visible: present.join(", "),
+    selector: "#tab-appendix, #tab-appendix-end, #panel-appendix",
+    status: present.length ? "FAIL" : "PASS",
+    note: present.length
+      ? "Appendix tab, footer tab, and day-total panel must not render"
+      : "Appendix tab, footer tab, and day-total panel are not rendered",
+  }));
 }
 
 function decisionRows(rows, briefing, html, meta) {
@@ -765,7 +720,7 @@ function cssInventory(css) {
       layer: "css",
       selector: ".cell-short.is-title",
       intentional: true,
-      appliesTo: "news, polfin, and appendix table title column",
+      appliesTo: "news and polfin table title column",
       evidence: block(".cell-short.is-title").includes("32ch") ? "max-width 32ch" : "MISSING",
     },
     {
@@ -956,7 +911,7 @@ export function auditDetailTitles(root) {
       githubRow: ".brf-row-title",
       githubDetail: "article.gh-detail h3 .detail-title",
       githubTable: "td.col-short .cell-short",
-      appendix: "#panel-appendix td.col-title .cell-short.is-title",
+      appendix: "absent: #tab-appendix, #tab-appendix-end, #panel-appendix",
       decision: "article.decision > h3",
       saStep: "p.brf-step-title",
     },

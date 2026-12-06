@@ -2219,13 +2219,11 @@ td .brf-status-row { margin: var(--s-1) 0 0; }
   line-height: var(--t6-lh);
 }
 
-.gh-summary-list,
 .final-judgment {
   margin: var(--s-4) 0 0;
   padding-left: 1.25em;
 }
 
-.gh-summary-list li,
 .final-judgment li {
   color: var(--ink);
   font-size: var(--t5-size);
@@ -2234,7 +2232,6 @@ td .brf-status-row { margin: var(--s-1) 0 0; }
   letter-spacing: var(--t5-track);
 }
 
-.gh-summary-list li + li,
 .final-judgment li + li { margin-top: var(--s-2); }
 
 .page-tabs.page-tabs-bottom {

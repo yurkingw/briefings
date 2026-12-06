@@ -65,6 +65,12 @@ test("a string decision renders the whole sentence and does not hit arr.join", (
   }
   assert.match(html, new RegExp(judgment));
   assert.match(html, new RegExp(domains));
+  assert.doesNotMatch(html, /Cost tradeoff/);
+  assert.match(html, /<dt>Facts<\/dt>/);
+  assert.match(html, /<dt>Judgment<\/dt>/);
+  assert.match(html, /<dt>Why it matters<\/dt>/);
+  assert.match(html, /<dt>Architecture impact<\/dt>/);
+  assert.match(html, /<dt>Control domains<\/dt>/);
   assert.match(html, /<step>P0\|整句动作不拆字<\/step>/);
   assert.equal(html.match(/<step>/g).length, 1);
   assert.match(html, /<judge>整句判断不拆字<\/judge>/);
@@ -84,6 +90,8 @@ test("array decision fields keep the existing separators", () => {
   });
   assert.match(html, /甲；乙/);
   assert.match(html, /域1、域2/);
+  assert.doesNotMatch(html, /Cost tradeoff/);
+  assert.match(html, /<dt>Architecture impact<\/dt>/);
   assert.match(html, /<step>P0\|动作甲<\/step>/);
   assert.match(html, /<step>P0\|动作乙<\/step>/);
   assert.match(html, /<step>P2\|动作丙<\/step>/);
@@ -102,6 +110,9 @@ test("public W46 decisions render as whole strings", () => {
     const html = render(card);
     assert.match(html, new RegExp(card.judgment.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")));
     assert.match(html, new RegExp(card.control_domains.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")));
+    assert.doesNotMatch(html, /Cost tradeoff/);
+    assert.match(html, /<dt>Facts<\/dt>/);
+    assert.match(html, /<dt>Architecture impact<\/dt>/);
     for (const key of ["actions_p0", "actions_p1", "actions_p2"]) {
       if (!card[key]) continue;
       assert.equal(typeof card[key], "string");

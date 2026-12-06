@@ -46,10 +46,8 @@
   <button type="button" role="tab" id="tab-papers{{ suffix }}" data-tab="papers" title="{{ labels.papers }}" aria-controls="panel-papers" aria-selected="false" tabindex="-1">{{ labels.papers }}</button>
   <span class="seg-gap" aria-hidden="true">·</span>
   <button type="button" role="tab" id="tab-github{{ suffix }}" data-tab="github" title="GitHub" aria-controls="panel-github" aria-selected="false" tabindex="-1">GitHub</button>
+  {% if not isDaily %}
   <span class="seg-gap" aria-hidden="true">·</span>
-  {% if isDaily %}
-  <button type="button" role="tab" id="tab-appendix{{ suffix }}" data-tab="appendix" title="{{ labels.appendix }}" aria-controls="panel-appendix" aria-selected="false" tabindex="-1">{{ labels.appendix }}</button>
-  {% else %}
   <button type="button" role="tab" id="tab-decisions{{ suffix }}" data-tab="findec" title="{{ labels.financialDecisions }}" aria-controls="panel-decisions" aria-selected="false" tabindex="-1">{{ labels.financialDecisions }}</button>
   {% endif %}
 </div>
