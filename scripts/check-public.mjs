@@ -20,6 +20,7 @@ import {
   saSteps,
   selectHot,
   weeklyPropertyRows,
+  weeklyNewsLead,
 } from "../lib/pages-parity.js";
 import { absoluteUrl } from "../lib/site.js";
 import { labels as uiLabels, metricsLine } from "../lib/ui-labels.js";
@@ -1533,6 +1534,23 @@ function assertConceptWeeks() {
     fail(`W49 metrics order ${shown.labels.join("|")}`);
   }
   if (String(shown.values[conceptAt]) !== "4") fail(`W49 Concepts metric is ${shown.values[conceptAt]}`);
+  const leadIds = weeklyNewsLead(w49json.news, 10).map((item) => item.id);
+  if (leadIds.length !== 11 || !leadIds.includes("n-20261206-01") || !leadIds.includes("n-20261128-02")) {
+    fail(`W49 featured news ${leadIds.join(",")}`);
+  }
+  for (const id of ["n-20261206-01", "n-20261128-02"]) {
+    if (!w49.includes(`<article class="detail-card" id="note-${id}"`)) fail(`W49 ${id} is not a detail card`);
+    if (w49.includes(`id="feature-${id}"`)) fail(`W49 ${id} was pushed into Other points`);
+  }
+  const securityAt = shown.labels.indexOf("AI security");
+  const otherAt = shown.labels.indexOf("Other security");
+  const weekAt = shown.labels.indexOf("This week");
+  if (String(shown.values[productsAt]) !== "2" || String(shown.values[securityAt]) !== "8" || String(shown.values[otherAt]) !== "0") {
+    fail(`W49 domain counts ${shown.values[productsAt]}/${shown.values[securityAt]}/${shown.values[otherAt]}`);
+  }
+  const domainSum = [productsAt, securityAt, otherAt].reduce((sum, index) => sum + Number(shown.values[index] || 0), 0);
+  const featuredCount = Number(String(shown.values[weekAt] || "").replace(/\s*\(sample\)\s*$/i, ""));
+  if (domainSum !== featuredCount) fail(`W49 domain counts ${domainSum} do not add up to This week ${shown.values[weekAt]}`);
   const w49line = metricsLineText(w49);
   if (!w49line.includes("Concepts 4") || w49line.indexOf("Concepts 4") < w49line.indexOf("Politics & Finance")) {
     fail(`W49 metrics line: ${w49line}`);

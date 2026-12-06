@@ -31,6 +31,8 @@ import {
   summaryView,
   takeFeatured,
   takeRest,
+  weeklyNewsLead,
+  weeklyNewsRest,
   waveItems,
 } from "../lib/pages-parity.js";
 import { absoluteUrl, site } from "../lib/site.js";
@@ -126,6 +128,8 @@ function environment(root) {
     hotFromItems,
     takeFeatured,
     takeRest,
+    weeklyNewsLead,
+    weeklyNewsRest,
     pagePropertyRows,
     propertyText,
     conceptTerms,

@@ -24,6 +24,8 @@ import {
   paperLinkList,
   takeFeatured,
   takeRest,
+  weeklyNewsLead,
+  weeklyNewsRest,
   ownerFace,
   ownerType,
   pagePropertyRows,
@@ -94,6 +96,8 @@ export default function (eleventyConfig) {
   eleventyConfig.addFilter("paperLinkList", (paper) => paperLinkList(paper));
   eleventyConfig.addFilter("takeFeatured", (items, cap) => takeFeatured(items, cap));
   eleventyConfig.addFilter("takeRest", (items, cap) => takeRest(items, cap));
+  eleventyConfig.addFilter("weeklyNewsLead", (items, cap) => weeklyNewsLead(items, cap));
+  eleventyConfig.addFilter("weeklyNewsRest", (items, cap) => weeklyNewsRest(items, cap));
   eleventyConfig.addFilter("ghWindowValue", (item, kind) => ghWindowValue(item, kind));
   eleventyConfig.addFilter("ghSeenValue", (item) => ghSeenValue(item));
   eleventyConfig.addFilter("githubSummary", (meta) => githubSummary(meta));

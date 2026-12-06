@@ -77,8 +77,8 @@
       {{ ui.callout(labels.thisWeek, briefing.news_digest, "info", "zh-Hans") }}
       {% endif %}
       {% if news.length %}
-      {% set newsLead = news | takeFeatured(10) %}
-      {% set newsRest = news | takeRest(10) %}
+      {% set newsLead = news | weeklyNewsLead(10) %}
+      {% set newsRest = news | weeklyNewsRest(10) %}
       <section class="block hot-picks" id="weekly-news-hot">
         <h2>{{ labels.thisWeek }}</h2>
         <ol class="hot hot-list">
