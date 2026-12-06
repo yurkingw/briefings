@@ -1695,7 +1695,7 @@ td a {
   .table-wrap td[data-label="Stars"]::before,
   .table-wrap td[data-label="finsec"]::before,
   .table-wrap td[data-label="First seen"]::before {
-    content: "·\00a0";
+    content: "\00a0·\00a0";
     display: inline;
     font-weight: 400;
     color: var(--meta);
