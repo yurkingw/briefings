@@ -1064,9 +1064,31 @@ tr[id] { scroll-margin-top: calc(var(--s-7) + var(--s-3)); }
   scroll-margin-top: calc(var(--s-7) + var(--s-3));
 }
 
+.concept {
+  margin: 0;
+  padding-inline: var(--inset-row);
+  padding: var(--inset-card);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md);
+  background: var(--surface-raised);
+  box-shadow: var(--shadow-card);
+  scroll-margin-top: calc(var(--s-7) + var(--s-3));
+}
+
 .decision + .decision { margin-top: var(--s-4); }
 
+.concept + .concept { margin-top: var(--s-4); }
+
 .decision h3 {
+  margin: 0 0 var(--s-4);
+  font-size: var(--t2-size);
+  font-weight: var(--t2-weight);
+  line-height: var(--t2-lh);
+  letter-spacing: var(--t2-track);
+  text-wrap: balance;
+}
+
+.concept h3 {
   margin: 0 0 var(--s-4);
   font-size: var(--t2-size);
   font-weight: var(--t2-weight);
@@ -1556,7 +1578,8 @@ td a {
   .paper-card .card-title,
   .gh-card .card-title,
   .gh-detail > h3,
-  .decision > h3 { font-size: 17px; }
+  .decision > h3,
+  .concept > h3 { font-size: 17px; }
 
   .is-briefing .root-link,
   .is-briefing .brand-lockup > .root-link + .brand-gap { display: none; }
@@ -1854,6 +1877,17 @@ td a {
 }
 
 .decision > h3 {
+  margin: 0 0 var(--s-3);
+  font-family: var(--font-sans);
+  font-size: var(--t2-size);
+  font-size: 20px;
+  font-weight: 500;
+  line-height: 1.35;
+  letter-spacing: -0.015em;
+  color: var(--ink);
+}
+
+.concept > h3 {
   margin: 0 0 var(--s-3);
   font-family: var(--font-sans);
   font-size: var(--t2-size);
@@ -2328,7 +2362,8 @@ td .brf-status-row { margin: var(--s-1) 0 0; }
   .paper-card .card-title,
   .gh-card .card-title,
   .gh-detail > h3,
-  .decision > h3 { font-size: 17px; }
+  .decision > h3,
+  .concept > h3 { font-size: 17px; }
 }
 
 @media (min-width: 641px) {

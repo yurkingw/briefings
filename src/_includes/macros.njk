@@ -42,6 +42,10 @@
   <button type="button" role="tab" id="tab-news{{ suffix }}" data-tab="news" title="{{ labels.news }}" aria-controls="panel-news" aria-selected="true" tabindex="0">{{ labels.news }}</button>
   <span class="seg-gap" aria-hidden="true">·</span>
   <button type="button" role="tab" id="tab-polfin{{ suffix }}" data-tab="polfin" title="{{ labels.polfin }}" aria-controls="panel-polfin" aria-selected="false" tabindex="-1">{{ labels.polfin }}</button>
+  {% if not isDaily %}
+  <span class="seg-gap" aria-hidden="true">·</span>
+  <button type="button" role="tab" id="tab-concepts{{ suffix }}" data-tab="concepts" title="{{ labels.concepts }}" aria-controls="panel-concepts" aria-selected="false" tabindex="-1">{{ labels.concepts }}</button>
+  {% endif %}
   <span class="seg-gap" aria-hidden="true">·</span>
   <button type="button" role="tab" id="tab-papers{{ suffix }}" data-tab="papers" title="{{ labels.papers }}" aria-controls="panel-papers" aria-selected="false" tabindex="-1">{{ labels.papers }}</button>
   <span class="seg-gap" aria-hidden="true">·</span>
@@ -51,6 +55,39 @@
   <button type="button" role="tab" id="tab-decisions{{ suffix }}" data-tab="findec" title="{{ labels.financialDecisions }}" aria-controls="panel-decisions" aria-selected="false" tabindex="-1">{{ labels.financialDecisions }}</button>
   {% endif %}
 </div>
+{% endmacro %}
+
+{% macro conceptCard(item) %}
+{% set term = item.term | propertyText %}
+{% if term %}
+<article class="concept"{% if item.id %} id="concept-{{ item.id }}"{% endif %}>
+  <h3{% if term | textLang %} lang="zh-Hans"{% endif %}>{{ term }}</h3>
+  {% set meaning = item.meaning | propertyText %}
+  {% set origin = item.origin | propertyText %}
+  {% set represents = item.represents | propertyText %}
+  {% set whyNow = item.why_hot | propertyText %}
+  {% set views = item.links | linkViews %}
+  {% if meaning or origin or represents or whyNow or (views and views.length) %}
+  <dl class="brf-properties">
+    {% if meaning %}
+    <div class="brf-properties-row"><dt>{{ labels.meaning }}</dt><dd{% if meaning | textLang %} lang="zh-Hans"{% endif %}>{{ meaning }}</dd></div>
+    {% endif %}
+    {% if origin %}
+    <div class="brf-properties-row"><dt>{{ labels.origin }}</dt><dd{% if origin | textLang %} lang="zh-Hans"{% endif %}>{{ origin }}</dd></div>
+    {% endif %}
+    {% if represents %}
+    <div class="brf-properties-row"><dt>{{ labels.represents }}</dt><dd{% if represents | textLang %} lang="zh-Hans"{% endif %}>{{ represents }}</dd></div>
+    {% endif %}
+    {% if whyNow %}
+    <div class="brf-properties-row"><dt>{{ labels.whyNow }}</dt><dd{% if whyNow | textLang %} lang="zh-Hans"{% endif %}>{{ whyNow }}</dd></div>
+    {% endif %}
+    {% if views and views.length %}
+    <div class="brf-properties-row"><dt>{{ labels.links }}</dt><dd>{{ linkList(item.links) }}</dd></div>
+    {% endif %}
+  </dl>
+  {% endif %}
+</article>
+{% endif %}
 {% endmacro %}
 
 {% macro linkCards(sources) %}

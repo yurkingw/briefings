@@ -28,6 +28,8 @@ import {
   ownerType,
   pagePropertyRows,
   papersWindow,
+  propertyText,
+  conceptTerms,
   rankLabel,
   remainderNews,
   saSteps,
@@ -96,6 +98,8 @@ export default function (eleventyConfig) {
   eleventyConfig.addFilter("ghSeenValue", (item) => ghSeenValue(item));
   eleventyConfig.addFilter("githubSummary", (meta) => githubSummary(meta));
   eleventyConfig.addFilter("pagePropertyRows", (briefing) => pagePropertyRows(briefing));
+  eleventyConfig.addFilter("propertyText", (value) => propertyText(value));
+  eleventyConfig.addFilter("conceptTerms", (briefing) => conceptTerms(briefing));
   eleventyConfig.addFilter("newsGroups", (items) => newsGroups(items));
   eleventyConfig.addFilter("papersWindow", (briefing) => papersWindow(briefing));
   eleventyConfig.addFilter("boardInsight", (rows, meta, kind) => boardInsight(rows, meta, kind));

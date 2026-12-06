@@ -204,6 +204,19 @@
     {% endif %}
   </section>
 
+  {% if not isDaily %}
+  <section class="page-panel" id="panel-concepts" role="tabpanel" aria-labelledby="tab-concepts" hidden inert>
+    {% set concepts = briefing | conceptTerms %}
+    {% if concepts.length %}
+    {% for item in concepts %}
+    {{ ui.conceptCard(item) }}
+    {% endfor %}
+    {% else %}
+    <p class="empty">{{ labels.noConcepts }}</p>
+    {% endif %}
+  </section>
+  {% endif %}
+
   <section class="page-panel" id="panel-papers" role="tabpanel" aria-labelledby="tab-papers" hidden inert>
     {% if showPapers %}
     {% if windowText %}{{ ui.callout(labels.today if isDaily else labels.thisWeek, windowText, "info") }}{% endif %}
