@@ -219,8 +219,10 @@
     <div class="paper-cards">
       {% for paper in paperLead %}
       {% set fields = paper | paperFields %}
+      {% set paperLinks = paper | paperLinkList %}
       <article class="paper-card" id="paper-{{ loop.index }}">
         <h3 class="card-title">#{{ loop.index }} · <span class="detail-title">{{ paper.short }}</span></h3>
+        {% if (fields.grabbed and fields.grabbed != "—") or (fields.points and fields.points != "—") or (fields.why and fields.why != "—") or paperLinks.length %}
         <dl class="brf-properties">
           {% if fields.grabbed and fields.grabbed != "—" %}
           <div class="brf-properties-row"><dt>{{ labels.what }}</dt><dd{% if fields.grabbed | textLang %} lang="zh-Hans"{% endif %}>{{ fields.grabbed }}</dd></div>
@@ -231,14 +233,15 @@
           {% if fields.why and fields.why != "—" %}
           <div class="brf-properties-row"><dt>{{ labels.whyRead }}</dt><dd{% if fields.why | textLang %} lang="zh-Hans"{% endif %}>{{ fields.why }}</dd></div>
           {% endif %}
-          {% if paper | paperLinkList | length %}
+          {% if paperLinks.length %}
           <div class="brf-properties-row"><dt>{{ labels.links }}</dt><dd>
-            {% for view in paper | paperLinkList %}
+            {% for view in paperLinks %}
             <a class="{{ "paper-dair" if view.label == "DAIR" else "paper-main" }}" href="{{ view.href }}" title="{{ view.title }}" target="_blank" rel="noopener noreferrer">{{ view.label }}</a>
             {% endfor %}
           </dd></div>
           {% endif %}
         </dl>
+        {% endif %}
       </article>
       {% endfor %}
     </div>

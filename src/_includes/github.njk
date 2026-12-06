@@ -44,6 +44,7 @@
       {% if status.break %}<span class="brf-status" data-tone="danger"{% if status.break | textLang %} lang="zh-Hans"{% endif %}>{{ status.break }}</span>{% endif %}
     </p>
     <h3>#{{ item.rank }} · <span class="detail-title">{{ item.repo }}</span></h3>
+    {% if item.what or item.slogan or item.why or (item | ghWindowValue(kind)) != "—" or item.stars != null or (item | ghSeenValue) != "—" or item.url %}
     <dl class="brf-properties">
       {% if item.what or item.slogan %}
       <div class="brf-properties-row"><dt>{{ labels.what }}</dt><dd{% if (item.what or item.slogan) | textLang %} lang="zh-Hans"{% endif %}>{% if item.what %}{{ item.what }}{% else %}{{ item.slogan }}{% endif %}</dd></div>
@@ -64,6 +65,7 @@
       <div class="brf-properties-row"><dt>{{ labels.links }}</dt><dd><a href="{{ item.url }}" title="{{ item.url }}" target="_blank" rel="noopener noreferrer">{{ item.url }}</a></dd></div>
       {% endif %}
     </dl>
+    {% endif %}
   </article>
   {% endfor %}
 </div>
