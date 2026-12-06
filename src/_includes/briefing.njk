@@ -36,7 +36,8 @@
   {% endif %}
 </div>
 
-<dl class="brf-properties" id="metrics">
+<p class="metrics-line">{{ props | metricsLine }}</p>
+<dl class="brf-metrics" id="metrics">
   {%- for row in props %}
   <div class="brf-properties-row">
     <dt>{{ row.label }}</dt>
@@ -112,9 +113,9 @@
                 <td data-label="#">{{ loop.index }}</td>
                 <td data-label="{{ labels.domain }}"{% if item.domain | textLang %} lang="zh-Hans"{% endif %}>{{ item.domain }}</td>
                 <td class="col-title" data-label="{{ labels.title }}"{% if item | displayTitle | textLang %} lang="zh-Hans"{% endif %}><span class="cell-short is-title">{{ item | displayTitle }}</span></td>
-                <td data-label="{{ labels.channel }}"{% if item.channel | textLang %} lang="zh-Hans"{% endif %}>{% if item.channel %}{{ item.channel }}{% else %}—{% endif %}</td>
-                <td data-label="{{ labels.firstSeen }}"{% if item.first_source_at | textLang %} lang="zh-Hans"{% endif %}>{% if item.first_source_at %}{{ item.first_source_at }}{% else %}—{% endif %}</td>
-                <td data-label="{{ labels.links }}">{{ ui.cellLinks(item.links) }}</td>
+                <td data-label="{{ labels.channel }}"{% if item.channel | textLang %} lang="zh-Hans"{% endif %}{% if not item.channel %} class="is-empty"{% endif %}>{% if item.channel %}{{ item.channel }}{% else %}—{% endif %}</td>
+                <td data-label="{{ labels.firstSeen }}"{% if item.first_source_at | textLang %} lang="zh-Hans"{% endif %}{% if not item.first_source_at %} class="is-empty"{% endif %}>{% if item.first_source_at %}{{ item.first_source_at }}{% else %}—{% endif %}</td>
+                <td data-label="{{ labels.links }}"{% if not item.links or not item.links.length %} class="is-empty"{% endif %}>{{ ui.cellLinks(item.links) }}</td>
               </tr>
               {% endfor %}
             </tbody>
@@ -188,9 +189,9 @@
               <td data-label="#">{{ item.id }}</td>
               <td data-label="{{ labels.angle }}"{% if item | itemKicker | textLang %} lang="zh-Hans"{% endif %}>{{ item | itemKicker }}</td>
               <td class="col-title" data-label="{{ labels.title }}"{% if item | displayTitle | textLang %} lang="zh-Hans"{% endif %}><span class="cell-short is-title">{{ item | displayTitle }}</span></td>
-              <td data-label="{{ labels.channel }}"{% if item.channel | textLang %} lang="zh-Hans"{% endif %}>{% if item.channel %}{{ item.channel }}{% else %}—{% endif %}</td>
-              <td data-label="{{ labels.firstSeen }}"{% if item.first_source_at | textLang %} lang="zh-Hans"{% endif %}>{% if item.first_source_at %}{{ item.first_source_at }}{% else %}—{% endif %}</td>
-              <td data-label="{{ labels.links }}">{{ ui.cellLinks(item.links) }}</td>
+              <td data-label="{{ labels.channel }}"{% if item.channel | textLang %} lang="zh-Hans"{% endif %}{% if not item.channel %} class="is-empty"{% endif %}>{% if item.channel %}{{ item.channel }}{% else %}—{% endif %}</td>
+              <td data-label="{{ labels.firstSeen }}"{% if item.first_source_at | textLang %} lang="zh-Hans"{% endif %}{% if not item.first_source_at %} class="is-empty"{% endif %}>{% if item.first_source_at %}{{ item.first_source_at }}{% else %}—{% endif %}</td>
+              <td data-label="{{ labels.links }}"{% if not item.links or not item.links.length %} class="is-empty"{% endif %}>{{ ui.cellLinks(item.links) }}</td>
             </tr>
             {% endfor %}
           </tbody>
@@ -218,18 +219,29 @@
     <div class="paper-cards">
       {% for paper in paperLead %}
       {% set fields = paper | paperFields %}
+      {% set paperLinks = paper | paperLinkList %}
       <article class="paper-card" id="paper-{{ loop.index }}">
         <h3 class="card-title">#{{ loop.index }} · <span class="detail-title">{{ paper.short }}</span></h3>
+        {% if (fields.grabbed and fields.grabbed != "—") or (fields.points and fields.points != "—") or (fields.why and fields.why != "—") or paperLinks.length %}
         <dl class="brf-properties">
+          {% if fields.grabbed and fields.grabbed != "—" %}
           <div class="brf-properties-row"><dt>{{ labels.what }}</dt><dd{% if fields.grabbed | textLang %} lang="zh-Hans"{% endif %}>{{ fields.grabbed }}</dd></div>
+          {% endif %}
+          {% if fields.points and fields.points != "—" %}
           <div class="brf-properties-row"><dt>{{ labels.points }}</dt><dd{% if fields.points | textLang %} lang="zh-Hans"{% endif %}>{{ fields.points }}</dd></div>
+          {% endif %}
+          {% if fields.why and fields.why != "—" %}
           <div class="brf-properties-row"><dt>{{ labels.whyRead }}</dt><dd{% if fields.why | textLang %} lang="zh-Hans"{% endif %}>{{ fields.why }}</dd></div>
+          {% endif %}
+          {% if paperLinks.length %}
           <div class="brf-properties-row"><dt>{{ labels.links }}</dt><dd>
-            {% for view in paper | paperLinkList %}
+            {% for view in paperLinks %}
             <a class="{{ "paper-dair" if view.label == "DAIR" else "paper-main" }}" href="{{ view.href }}" title="{{ view.title }}" target="_blank" rel="noopener noreferrer">{{ view.label }}</a>
             {% endfor %}
           </dd></div>
+          {% endif %}
         </dl>
+        {% endif %}
       </article>
       {% endfor %}
     </div>
@@ -253,9 +265,9 @@
             <tr>
               <td data-label="#">{{ loop.index }}</td>
               <td class="col-short" data-label="{{ labels.shortName }}"{% if paper.short | textLang %} lang="zh-Hans"{% endif %}><span class="cell-short" title="{{ paper.short }}">{{ paper.short }}</span></td>
-              <td data-label="{{ labels.what }}"{% if paper.what | textLang %} lang="zh-Hans"{% endif %}>{% if paper.what %}{{ paper.what }}{% else %}—{% endif %}</td>
-              <td data-label="{{ labels.whyRead }}"{% if paper.why | textLang %} lang="zh-Hans"{% endif %}>{% if paper.why %}{{ paper.why }}{% else %}—{% endif %}</td>
-              <td data-label="{{ labels.links }}">{{ ui.cellLinks(paper | paperLinkList) }}</td>
+              <td data-label="{{ labels.what }}"{% if paper.what | textLang %} lang="zh-Hans"{% endif %}{% if not paper.what %} class="is-empty"{% endif %}>{% if paper.what %}{{ paper.what }}{% else %}—{% endif %}</td>
+              <td data-label="{{ labels.whyRead }}"{% if paper.why | textLang %} lang="zh-Hans"{% endif %}{% if not paper.why %} class="is-empty"{% endif %}>{% if paper.why %}{{ paper.why }}{% else %}—{% endif %}</td>
+              <td data-label="{{ labels.links }}"{% if not paper.url and not paper.dair_url %} class="is-empty"{% endif %}>{{ ui.cellLinks(paper | paperLinkList) }}</td>
             </tr>
             {% endfor %}
           </tbody>
@@ -304,10 +316,10 @@
               <span class="cell-short is-title">{{ item | displayTitle }}</span>
               {% if item.hard_gate === true %}<span class="brf-status-row"><span class="brf-status" data-tone="danger">{{ labels.hardGate }}</span></span>{% endif %}
             </td>
-            <td data-label="{{ labels.wave }}"{% set waveLabel = item.wave | displayWave %}{% if waveLabel | textLang %} lang="zh-Hans"{% endif %}>{% if waveLabel %}{{ waveLabel }}{% else %}—{% endif %}</td>
-            <td data-label="{{ labels.channel }}"{% if item.channel | textLang %} lang="zh-Hans"{% endif %}>{% if item.channel %}{{ item.channel }}{% else %}—{% endif %}</td>
-            <td data-label="finsec">{% if item.finsec === true %}<span class="brf-status">finsec</span>{% else %}—{% endif %}</td>
-            <td data-label="{{ labels.links }}">{{ ui.cellLinks(item.links) }}</td>
+            <td data-label="{{ labels.wave }}"{% set waveLabel = item.wave | displayWave %}{% if waveLabel | textLang %} lang="zh-Hans"{% endif %}{% if not waveLabel %} class="is-empty"{% endif %}>{% if waveLabel %}{{ waveLabel }}{% else %}—{% endif %}</td>
+            <td data-label="{{ labels.channel }}"{% if item.channel | textLang %} lang="zh-Hans"{% endif %}{% if not item.channel %} class="is-empty"{% endif %}>{% if item.channel %}{{ item.channel }}{% else %}—{% endif %}</td>
+            <td data-label="finsec"{% if item.finsec !== true %} class="is-empty"{% endif %}>{% if item.finsec === true %}<span class="brf-status">finsec</span>{% else %}—{% endif %}</td>
+            <td data-label="{{ labels.links }}"{% if not item.links or not item.links.length %} class="is-empty"{% endif %}>{{ ui.cellLinks(item.links) }}</td>
           </tr>
           {% endfor %}
           {% for item in polfin %}
@@ -316,10 +328,10 @@
             <td data-label="{{ labels.section }}">{{ labels.polfin }}</td>
             <td data-label="{{ labels.domain }}"{% if item | itemKicker | textLang %} lang="zh-Hans"{% endif %}>{{ item | itemKicker }}</td>
             <td class="col-title" data-label="{{ labels.title }}"{% if item | displayTitle | textLang %} lang="zh-Hans"{% endif %}><span class="cell-short is-title">{{ item | displayTitle }}</span></td>
-            <td data-label="{{ labels.wave }}"{% set waveLabel = item.wave | displayWave %}{% if waveLabel | textLang %} lang="zh-Hans"{% endif %}>{% if waveLabel %}{{ waveLabel }}{% else %}—{% endif %}</td>
-            <td data-label="{{ labels.channel }}"{% if item.channel | textLang %} lang="zh-Hans"{% endif %}>{% if item.channel %}{{ item.channel }}{% else %}—{% endif %}</td>
-            <td data-label="finsec">{% if item.finsec === true or item.hard_gate === true %}<span class="brf-status">finsec</span>{% else %}—{% endif %}</td>
-            <td data-label="{{ labels.links }}">{{ ui.cellLinks(item.links) }}</td>
+            <td data-label="{{ labels.wave }}"{% set waveLabel = item.wave | displayWave %}{% if waveLabel | textLang %} lang="zh-Hans"{% endif %}{% if not waveLabel %} class="is-empty"{% endif %}>{% if waveLabel %}{{ waveLabel }}{% else %}—{% endif %}</td>
+            <td data-label="{{ labels.channel }}"{% if item.channel | textLang %} lang="zh-Hans"{% endif %}{% if not item.channel %} class="is-empty"{% endif %}>{% if item.channel %}{{ item.channel }}{% else %}—{% endif %}</td>
+            <td data-label="finsec"{% if item.finsec !== true and item.hard_gate !== true %} class="is-empty"{% endif %}>{% if item.finsec === true or item.hard_gate === true %}<span class="brf-status">finsec</span>{% else %}—{% endif %}</td>
+            <td data-label="{{ labels.links }}"{% if not item.links or not item.links.length %} class="is-empty"{% endif %}>{{ ui.cellLinks(item.links) }}</td>
           </tr>
           {% endfor %}
         </tbody>

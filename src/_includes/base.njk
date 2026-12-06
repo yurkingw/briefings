@@ -32,7 +32,7 @@
   {% else %}
   <meta name="description" content="Public mirror of daily and weekly briefings. The in-chat Canvas remains authoritative.">
   {% endif %}
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%230a0a0a'/%3E%3C/svg%3E">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%23242221'/%3E%3C/svg%3E">
   <link rel="stylesheet" href="/css/site.css">
 </head>
 <body class="{% if briefing %}is-briefing{% else %}is-home{% endif %}">
@@ -43,6 +43,13 @@
           <a class="root-link" href="{{ site.origin }}/">Home</a>
           <span class="brand-gap" aria-hidden="true">·</span>
           <a class="brand" href="/">{{ site.name }}</a>
+          {% if briefing and briefing.date %}
+          <span class="brand-gap" aria-hidden="true">·</span>
+          <span class="brand-current">{{ briefing.date }}</span>
+          {% elif briefing and briefing.week %}
+          <span class="brand-gap" aria-hidden="true">·</span>
+          <span class="brand-current">{{ briefing.week }}</span>
+          {% endif %}
         </div>
         <div class="seg theme-switch" role="group" aria-label="Color theme">
           <button type="button" data-theme-set="system" aria-pressed="true">Auto</button>

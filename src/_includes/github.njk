@@ -44,14 +44,28 @@
       {% if status.break %}<span class="brf-status" data-tone="danger"{% if status.break | textLang %} lang="zh-Hans"{% endif %}>{{ status.break }}</span>{% endif %}
     </p>
     <h3>#{{ item.rank }} · <span class="detail-title">{{ item.repo }}</span></h3>
+    {% if item.what or item.slogan or item.why or (item | ghWindowValue(kind)) != "—" or item.stars != null or (item | ghSeenValue) != "—" or item.url %}
     <dl class="brf-properties">
-      <div class="brf-properties-row"><dt>{{ labels.what }}</dt><dd{% if (item.what or item.slogan) | textLang %} lang="zh-Hans"{% endif %}>{% if item.what %}{{ item.what }}{% elif item.slogan %}{{ item.slogan }}{% else %}—{% endif %}</dd></div>
-      <div class="brf-properties-row"><dt>{{ labels.whyItRose }}</dt><dd{% if item.why | textLang %} lang="zh-Hans"{% endif %}>{% if item.why %}{{ item.why }}{% else %}—{% endif %}</dd></div>
+      {% if item.what or item.slogan %}
+      <div class="brf-properties-row"><dt>{{ labels.what }}</dt><dd{% if (item.what or item.slogan) | textLang %} lang="zh-Hans"{% endif %}>{% if item.what %}{{ item.what }}{% else %}{{ item.slogan }}{% endif %}</dd></div>
+      {% endif %}
+      {% if item.why %}
+      <div class="brf-properties-row"><dt>{{ labels.whyItRose }}</dt><dd{% if item.why | textLang %} lang="zh-Hans"{% endif %}>{{ item.why }}</dd></div>
+      {% endif %}
+      {% if (item | ghWindowValue(kind)) != "—" %}
       <div class="brf-properties-row"><dt>{{ labels.windowDelta }}</dt><dd>{{ item | ghWindowValue(kind) }}</dd></div>
-      <div class="brf-properties-row"><dt>{{ labels.stars }}</dt><dd>{% if item.stars == null %}—{% else %}{{ item.stars }}{% endif %}</dd></div>
+      {% endif %}
+      {% if item.stars != null %}
+      <div class="brf-properties-row"><dt>{{ labels.stars }}</dt><dd>{{ item.stars }}</dd></div>
+      {% endif %}
+      {% if (item | ghSeenValue) != "—" %}
       <div class="brf-properties-row"><dt>{{ labels.launched }}</dt><dd{% if item | ghSeenValue | textLang %} lang="zh-Hans"{% endif %}>{{ item | ghSeenValue }}</dd></div>
-      <div class="brf-properties-row"><dt>{{ labels.links }}</dt><dd>{% if item.url %}<a href="{{ item.url }}" title="{{ item.url }}" target="_blank" rel="noopener noreferrer">{{ item.url }}</a>{% else %}—{% endif %}</dd></div>
+      {% endif %}
+      {% if item.url %}
+      <div class="brf-properties-row"><dt>{{ labels.links }}</dt><dd><a href="{{ item.url }}" title="{{ item.url }}" target="_blank" rel="noopener noreferrer">{{ item.url }}</a></dd></div>
+      {% endif %}
     </dl>
+    {% endif %}
   </article>
   {% endfor %}
 </div>
@@ -78,10 +92,10 @@
         <tr>
           <td data-label="#">{{ item.rank }}</td>
           <td class="col-short" data-label="{{ labels.shortName }}"><span class="cell-short" title="{{ item.repo }}">{{ item.repo }}</span></td>
-          <td data-label="Slogan"{% if item.slogan | textLang %} lang="zh-Hans"{% endif %}>{% if item.slogan %}{{ item.slogan }}{% else %}—{% endif %}</td>
-          <td data-label="+N">{{ item | ghWindowValue(kind) }}</td>
-          <td data-label="{{ labels.stars }}">{% if item.stars == null %}—{% else %}{{ item.stars }}{% endif %}</td>
-          <td data-label="{{ labels.links }}">{% if item.url %}{{ ui.cellLinks([item.url]) }}{% else %}—{% endif %}</td>
+          <td data-label="Slogan"{% if item.slogan | textLang %} lang="zh-Hans"{% endif %}{% if not item.slogan %} class="is-empty"{% endif %}>{% if item.slogan %}{{ item.slogan }}{% else %}—{% endif %}</td>
+          <td data-label="+N"{% if (item | ghWindowValue(kind)) == "—" %} class="is-empty"{% endif %}>{{ item | ghWindowValue(kind) }}</td>
+          <td data-label="{{ labels.stars }}"{% if item.stars == null %} class="is-empty"{% endif %}>{% if item.stars == null %}—{% else %}{{ item.stars }}{% endif %}</td>
+          <td data-label="{{ labels.links }}"{% if not item.url %} class="is-empty"{% endif %}>{% if item.url %}{{ ui.cellLinks([item.url]) }}{% else %}—{% endif %}</td>
         </tr>
         {% endfor %}
       </tbody>

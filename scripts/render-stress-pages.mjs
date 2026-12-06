@@ -32,7 +32,7 @@ import {
   waveItems,
 } from "../lib/pages-parity.js";
 import { absoluteUrl, site } from "../lib/site.js";
-import { labels, textLang } from "../lib/ui-labels.js";
+import { labels, metricsLine, textLang } from "../lib/ui-labels.js";
 import { SYNTHETIC_LONG_TITLE, syntheticTitleStats } from "../test/fixtures/long-title.mjs";
 
 export function assertStressTitle(title = SYNTHETIC_LONG_TITLE) {
@@ -125,6 +125,7 @@ function environment(root) {
     takeFeatured,
     takeRest,
     pagePropertyRows,
+    metricsLine,
     papersWindow,
     paperFields,
     paperLinkList,
