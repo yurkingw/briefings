@@ -90,7 +90,7 @@ export default function (eleventyConfig) {
   eleventyConfig.addFilter("hasField", (rows, key) => hasField(rows, key));
   eleventyConfig.addFilter("ownerType", (value) => ownerType(value));
   eleventyConfig.addFilter("linkLabel", (value) => linkLabel(value));
-  eleventyConfig.addFilter("linkViews", (links) => linkViews(links));
+  eleventyConfig.addFilter("linkViews", (links, clip = true) => linkViews(links, clip));
   eleventyConfig.addFilter("itemKicker", (item) => itemKicker(item));
   eleventyConfig.addFilter("paperFields", (paper) => paperFields(paper));
   eleventyConfig.addFilter("paperLinkList", (paper) => paperLinkList(paper));

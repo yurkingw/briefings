@@ -21,6 +21,7 @@ import {
   selectHot,
   weeklyPropertyRows,
   weeklyNewsLead,
+  linkViews,
 } from "../lib/pages-parity.js";
 import { absoluteUrl } from "../lib/site.js";
 import { labels as uiLabels, metricsLine } from "../lib/ui-labels.js";
@@ -1520,6 +1521,56 @@ function assertConceptWeeks() {
   if (w49panel.includes("hotwords_meta") || w49panel.includes("现在收获、稍后解密") || w49panel.includes("49845") || w49panel.includes("login-walled")) {
     fail("W49 concepts rendered aliases, evidence, or hotwords_meta");
   }
+  const conceptAnchors = [...w49panel.matchAll(/<a\b[^>]*>([^<]*)<\/a>/g)].map((match) => decodeEntities(match[1].trim()));
+  const fullLinkLabels = [
+    "NIST 12-03 声明",
+    "OpenAI×Anthropic 联合声明",
+    "PANews 转述 CIRG",
+    "Cloudflare 中文博客",
+    "NIST FIPS 203",
+  ];
+  const clippedLinkLabels = [
+    "NIST 12-03 声",
+    "OpenAI×Anthr",
+    "PANews 转述 CI",
+    "Cloudflare 中",
+    "NIST FIPS 20",
+  ];
+  for (const label of fullLinkLabels) {
+    if (!conceptAnchors.includes(label)) fail(`W49 concepts link is missing the full label: ${label}`);
+  }
+  for (const label of clippedLinkLabels) {
+    if (conceptAnchors.includes(label)) fail(`W49 concepts link still uses the 12-character fragment: ${label}`);
+  }
+  const clippedCell = linkViews([{ label: "OpenAI×Anthropic 联合声明", url: "https://openai.com/index/joint-statement-recent-advances-cryptography/" }]);
+  if (clippedCell[0]?.label !== "OpenAI×Anthr" || [...clippedCell[0].label].length !== 12) {
+    fail(`cellLinks clip is no longer 12 characters: ${clippedCell[0]?.label}`);
+  }
+  const openList = linkViews([{ label: "OpenAI×Anthropic 联合声明", url: "https://openai.com/index/joint-statement-recent-advances-cryptography/" }], false);
+  if (openList[0]?.label !== "OpenAI×Anthropic 联合声明") {
+    fail(`property link list still clips: ${openList[0]?.label}`);
+  }
+  const macros = read("src/_includes/macros.njk");
+  const linkListMacro = macros.slice(macros.indexOf("{% macro linkList"), macros.indexOf("{% endmacro %}", macros.indexOf("{% macro linkList")));
+  const cellMacro = macros.slice(macros.indexOf("{% macro cellLinks"), macros.indexOf("{% endmacro %}", macros.indexOf("{% macro cellLinks")));
+  if (!linkListMacro.includes("linkViews(false)")) fail("linkList does not request the full label");
+  if (!cellMacro.includes("| linkViews %}") || cellMacro.includes("linkViews(false)")) {
+    fail("cellLinks must keep the 12-character clip");
+  }
+  const followupDay = JSON.parse(read("content/daily/2026-11-06.json") || "{}");
+  const remainder = sliceBetween(html["daily-2026-11-06"] || "", 'id="remainder"', 'id="panel-polfin"');
+  const cellTexts = [...remainder.matchAll(/<a class="cell-link"[^>]*>([^<]*)<\/a>/g)].map((match) => decodeEntities(match[1].trim()));
+  const longRemainder = [];
+  for (const item of remainderNews(followupDay.news || [])) {
+    for (const link of item.links || []) {
+      if (link && typeof link === "object" && [...String(link.label || "")].length > 12) longRemainder.push(link);
+    }
+  }
+  const provedCellClip = longRemainder.some((link) => {
+    const view = linkViews([link])[0];
+    return view && [...view.label].length === 12 && cellTexts.includes(view.label) && !cellTexts.includes(String(link.label).trim());
+  });
+  if (!provedCellClip) fail("rendered cellLinks no longer clips a label at 12 characters");
   if (w49panel.includes("<h2") || w49panel.includes('class="brf-callout"') || w49panel.includes('class="hot-jump"') || w49panel.includes('class="detail-card"')) {
     fail("W49 concepts panel has a heading, callout, or news card");
   }

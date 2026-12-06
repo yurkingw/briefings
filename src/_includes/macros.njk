@@ -1,5 +1,5 @@
 {% macro linkList(links) %}
-{% set views = links | linkViews %}
+{% set views = links | linkViews(false) %}
 <ul class="link-list">
   {%- for view in views %}
   <li><a href="{{ view.href }}" title="{{ view.title }}" target="_blank" rel="noopener noreferrer">{{ view.label }}</a></li>
