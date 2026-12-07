@@ -36,7 +36,7 @@ export function dailyObject(overrides = {}) {
         arch_impact: null,
         channel: "合成通道",
         first_source_at: "2026-11-10T01:00:00+08:00",
-        links: [],
+        links: [{ label: "源", url: "https://example.com/news" }],
         finsec: false,
         hard_gate: false,
         detail: false,
