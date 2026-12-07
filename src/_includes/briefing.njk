@@ -77,8 +77,8 @@
       {{ ui.callout(labels.thisWeek, briefing.news_digest, "info", "zh-Hans") }}
       {% endif %}
       {% if news.length %}
-      {% set newsLead = news | takeFeatured(10) %}
-      {% set newsRest = news | takeRest(10) %}
+      {% set newsLead = news | weeklyNewsLead(10) %}
+      {% set newsRest = news | weeklyNewsRest(10) %}
       <section class="block hot-picks" id="weekly-news-hot">
         <h2>{{ labels.thisWeek }}</h2>
         <ol class="hot hot-list">
@@ -203,6 +203,19 @@
     {{ ui.callout(labels.status, labels.noEntries, "info") }}
     {% endif %}
   </section>
+
+  {% if not isDaily %}
+  <section class="page-panel" id="panel-concepts" role="tabpanel" aria-labelledby="tab-concepts" hidden inert>
+    {% set concepts = briefing | conceptTerms %}
+    {% if concepts.length %}
+    {% for item in concepts %}
+    {{ ui.conceptCard(item) }}
+    {% endfor %}
+    {% else %}
+    <p class="empty">{{ labels.noConcepts }}</p>
+    {% endif %}
+  </section>
+  {% endif %}
 
   <section class="page-panel" id="panel-papers" role="tabpanel" aria-labelledby="tab-papers" hidden inert>
     {% if showPapers %}

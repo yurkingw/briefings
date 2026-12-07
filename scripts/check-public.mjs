@@ -20,8 +20,11 @@ import {
   saSteps,
   selectHot,
   weeklyPropertyRows,
+  weeklyNewsLead,
+  linkViews,
 } from "../lib/pages-parity.js";
 import { absoluteUrl } from "../lib/site.js";
+import { labels as uiLabels, metricsLine } from "../lib/ui-labels.js";
 import {
   annotateUnconfirmed,
   findForbidden,
@@ -778,9 +781,34 @@ const weeklyProps = weeklyPropertyRows(weeklyJson);
 if (dailyProps.map((row) => row.label).join("|") !== "Date|Updated|News|Day total|finsec|Papers|Home-related|GitHub") {
   fail("daily property key order drifted");
 }
-if (weeklyProps.map((row) => row.label).join("|") !== "Window|This week|Politics & Finance|AI products & tech|AI security|Other security|Shell") {
+if (weeklyProps.map((row) => row.label).join("|") !== "Window|This week|Politics & Finance|Concepts|AI products & tech|AI security|Other security|Shell") {
   fail("weekly property key order drifted");
 }
+const zeroConceptsLine = metricsLine([
+  { label: uiLabels.window, value: "2026-11-23 Mon → 2026-11-29 Sun (Asia/Shanghai)" },
+  { label: uiLabels.thisWeek, value: "10" },
+  { label: uiLabels.polfin, value: 10 },
+  { label: uiLabels.concepts, value: 0 },
+]);
+if (zeroConceptsLine !== "11-23–11-29 · News 10 · Politics & Finance 10 · Concepts 0") {
+  fail(`weekly metrics line dropped a zero Concepts count: ${zeroConceptsLine}`);
+}
+const fourConceptsLine = metricsLine([
+  { label: uiLabels.window, value: "2026-11-23 Mon → 2026-11-29 Sun (Asia/Shanghai)" },
+  { label: uiLabels.thisWeek, value: "10" },
+  { label: uiLabels.polfin, value: 10 },
+  { label: uiLabels.concepts, value: 4 },
+]);
+if (!fourConceptsLine.endsWith("Politics & Finance 10 · Concepts 4")) {
+  fail(`weekly metrics line Concepts count is out of order: ${fourConceptsLine}`);
+}
+const dailyMetricsLine = metricsLine([
+  { label: uiLabels.updated, value: "Afternoon" },
+  { label: uiLabels.news, value: 27 },
+  { label: uiLabels.polfin, value: 7 },
+  { label: uiLabels.papers, value: 8 },
+]);
+if (dailyMetricsLine.includes(uiLabels.concepts)) fail(`daily metrics line includes Concepts: ${dailyMetricsLine}`);
 const weeklySteps = saSteps(weeklyJson.decisions);
 if (!weeklySteps.length || weeklySteps[0].level !== "P0" || !weeklySteps.some((step) => step.level === "P2")) {
   fail("SA steps are not ordered P0 through P2");
@@ -984,9 +1012,9 @@ if (html.weekly) {
       fail(`weekly property ${row.label} is "${shown.values[index]}"`);
     }
   });
-  if (!shown.values.includes("Five columns · no TOC")) fail("C-W1 shell property missing");
+  if (!shown.values.includes("Six columns · no TOC")) fail("C-W1 shell property missing");
   const tabs = tabLabels(firstBlock(html.weekly, 'class="page-tabs', "</div>"));
-  if (tabs.join("|") !== "News|Politics & Finance|Papers|GitHub|Financial Decisions") fail(`S6 tabs ${tabs.join("|")}`);
+  if (tabs.join("|") !== "News|Politics & Finance|Concepts|Papers|GitHub|Financial Decisions") fail(`S6 tabs ${tabs.join("|")}`);
   if (tabs[tabs.length - 1] !== "Financial Decisions") fail("S6 Financial Decisions is not the last tab");
   const bar = firstBlock(html.weekly, 'class="page-tabs', "</div>");
   if (!/aria-controls="panel-news"[^>]*aria-selected="true"/.test(bar)) fail("S6 default tab is not 要闻");
@@ -1399,10 +1427,22 @@ function assertRetiredSurfaces(name, text) {
   const bars = [...text.matchAll(/<div class="page-tabs[\s\S]*?<\/div>/g)].map((match) => match[0]);
   if (bars.length) {
     const tabs = tabLabels(bars[0]);
-    const expected = text.includes('id="panel-decisions"')
-      ? "News|Politics & Finance|Papers|GitHub|Financial Decisions"
+    const weeklyPage = text.includes('id="panel-decisions"');
+    const expected = weeklyPage
+      ? "News|Politics & Finance|Concepts|Papers|GitHub|Financial Decisions"
       : "News|Politics & Finance|Papers|GitHub";
     if (tabs.join("|") !== expected) fail(`${name} tabs ${tabs.join("|")}`);
+    const conceptIds = ["tab-concepts", "tab-concepts-end", "panel-concepts"];
+    if (weeklyPage) {
+      for (const id of conceptIds) {
+        if (!text.includes(`id="${id}"`)) fail(`${name} missing #${id}`);
+      }
+      if (text.includes(">Hot Words<") || text.includes(">Hot words<")) fail(`${name} labels Concepts as Hot Words`);
+    } else if (text.includes('id="panel-news"')) {
+      for (const id of conceptIds) {
+        if (text.includes(`id="${id}"`)) fail(`${name} renders #${id}`);
+      }
+    }
     if (!/aria-controls="panel-news"[^>]*aria-selected="true"/.test(bars[0])) {
       fail(`${name} default tab is not News`);
     }
@@ -1433,6 +1473,141 @@ for (const file of walk(path.join(root, "_site"))) {
   if (!file.endsWith(".html")) continue;
   assertRetiredSurfaces(path.relative(root, file), fs.readFileSync(file, "utf8"));
 }
+
+function metricsLineText(pageHtml) {
+  return decodeEntities((pageHtml.match(/<p class="metrics-line">([^<]*)<\/p>/) || [])[1] || "");
+}
+
+function assertConceptWeeks() {
+  const w48 = read("_site/weekly/2026-W48/index.html");
+  const w49 = read("_site/weekly/2026-W49/index.html");
+  const w49json = JSON.parse(read("content/weekly/2026-W49.json") || "{}");
+  if (w49json.updated_at !== "2026-12-07T07:30:00+08:00") fail("W49 updated_at drifted");
+  if (!Array.isArray(w49json.hotwords) || w49json.hotwords.length !== 4) fail("W49 hotwords length drifted");
+  if (w49json.metrics?.hotwords !== 4) fail("W49 metrics.hotwords drifted");
+  if (!w49json.news?.some((item) => item.id === "n-20261206-01")) fail("W49 news is missing n-20261206-01");
+  if (!w48 || !w49) return;
+
+  const w48panel = sliceBetween(w48, 'id="panel-concepts"', 'id="panel-papers"');
+  if (!w48panel.includes("No qualifying concept terms this week.")) fail("W48 concepts empty state missing");
+  if (w48panel.includes('class="concept"')) fail("W48 concepts panel is padded with a term");
+  if (w48panel.includes("<h2") || w48panel.includes('class="brf-callout"')) fail("W48 concepts panel has a heading or callout");
+  if (!/Concepts<\/dt>\s*<dd[^>]*>0<\/dd>/.test(w48)) fail("W48 Concepts count is not 0");
+  const w48line = metricsLineText(w48);
+  if (!w48line.includes("Concepts 0") || w48line.indexOf("Concepts 0") < w48line.indexOf("Politics & Finance")) {
+    fail(`W48 metrics line: ${w48line}`);
+  }
+
+  const w49panel = sliceBetween(w49, 'id="panel-concepts"', 'id="panel-papers"');
+  const cards = w49panel.match(/<article class="concept"[\s\S]*?<\/article>/g) || [];
+  if (cards.length !== 4) fail(`W49 concept count ${cards.length}`);
+  const fields = ["Meaning", "Origin", "Represents", "Why now", "Links"];
+  w49json.hotwords.forEach((item, index) => {
+    const card = cards[index] || "";
+    const title = decodeEntities((card.match(/<h3[^>]*>([\s\S]*?)<\/h3>/) || [])[1] || "").replace(/\s+/g, " ").trim();
+    if (title !== item.term) fail(`W49 concept ${index + 1} title is ${title}`);
+    const rowLabels = [...card.matchAll(/<dt>([^<]+)<\/dt>/g)].map((match) => decodeEntities(match[1]));
+    if (rowLabels.join("|") !== fields.join("|")) fail(`W49 concept ${index + 1} fields ${rowLabels.join("|")}`);
+    const whyRow = card.slice(card.indexOf(">Why now<"));
+    const whyValue = (whyRow.match(/<dd[^>]*>([\s\S]*?)<\/dd>/) || [])[1] || "";
+    if (/<span\b/.test(whyValue)) fail(`W49 concept ${index + 1} chips Why now`);
+    if (!decodeEntities(whyValue).includes(String(item.why_hot).slice(0, 24))) {
+      fail(`W49 concept ${index + 1} dropped why_hot`);
+    }
+  });
+  if (w49panel.includes(">Why it matters<") || w49panel.includes(">Aliases<") || w49panel.includes(">Evidence<")) {
+    fail("W49 concepts rendered a hidden or renamed field");
+  }
+  if (w49panel.includes("hotwords_meta") || w49panel.includes("现在收获、稍后解密") || w49panel.includes("49845") || w49panel.includes("login-walled")) {
+    fail("W49 concepts rendered aliases, evidence, or hotwords_meta");
+  }
+  const conceptAnchors = [...w49panel.matchAll(/<a\b[^>]*>([^<]*)<\/a>/g)].map((match) => decodeEntities(match[1].trim()));
+  const fullLinkLabels = [
+    "NIST 12-03 声明",
+    "OpenAI×Anthropic 联合声明",
+    "PANews 转述 CIRG",
+    "Cloudflare 中文博客",
+    "NIST FIPS 203",
+  ];
+  const clippedLinkLabels = [
+    "NIST 12-03 声",
+    "OpenAI×Anthr",
+    "PANews 转述 CI",
+    "Cloudflare 中",
+    "NIST FIPS 20",
+  ];
+  for (const label of fullLinkLabels) {
+    if (!conceptAnchors.includes(label)) fail(`W49 concepts link is missing the full label: ${label}`);
+  }
+  for (const label of clippedLinkLabels) {
+    if (conceptAnchors.includes(label)) fail(`W49 concepts link still uses the 12-character fragment: ${label}`);
+  }
+  const clippedCell = linkViews([{ label: "OpenAI×Anthropic 联合声明", url: "https://openai.com/index/joint-statement-recent-advances-cryptography/" }]);
+  if (clippedCell[0]?.label !== "OpenAI×Anthr" || [...clippedCell[0].label].length !== 12) {
+    fail(`cellLinks clip is no longer 12 characters: ${clippedCell[0]?.label}`);
+  }
+  const openList = linkViews([{ label: "OpenAI×Anthropic 联合声明", url: "https://openai.com/index/joint-statement-recent-advances-cryptography/" }], false);
+  if (openList[0]?.label !== "OpenAI×Anthropic 联合声明") {
+    fail(`property link list still clips: ${openList[0]?.label}`);
+  }
+  const macros = read("src/_includes/macros.njk");
+  const linkListMacro = macros.slice(macros.indexOf("{% macro linkList"), macros.indexOf("{% endmacro %}", macros.indexOf("{% macro linkList")));
+  const cellMacro = macros.slice(macros.indexOf("{% macro cellLinks"), macros.indexOf("{% endmacro %}", macros.indexOf("{% macro cellLinks")));
+  if (!linkListMacro.includes("linkViews(false)")) fail("linkList does not request the full label");
+  if (!cellMacro.includes("| linkViews %}") || cellMacro.includes("linkViews(false)")) {
+    fail("cellLinks must keep the 12-character clip");
+  }
+  const followupDay = JSON.parse(read("content/daily/2026-11-06.json") || "{}");
+  const remainder = sliceBetween(html["daily-2026-11-06"] || "", 'id="remainder"', 'id="panel-polfin"');
+  const cellTexts = [...remainder.matchAll(/<a class="cell-link"[^>]*>([^<]*)<\/a>/g)].map((match) => decodeEntities(match[1].trim()));
+  const longRemainder = [];
+  for (const item of remainderNews(followupDay.news || [])) {
+    for (const link of item.links || []) {
+      if (link && typeof link === "object" && [...String(link.label || "")].length > 12) longRemainder.push(link);
+    }
+  }
+  const provedCellClip = longRemainder.some((link) => {
+    const view = linkViews([link])[0];
+    return view && [...view.label].length === 12 && cellTexts.includes(view.label) && !cellTexts.includes(String(link.label).trim());
+  });
+  if (!provedCellClip) fail("rendered cellLinks no longer clips a label at 12 characters");
+  if (w49panel.includes("<h2") || w49panel.includes('class="brf-callout"') || w49panel.includes('class="hot-jump"') || w49panel.includes('class="detail-card"')) {
+    fail("W49 concepts panel has a heading, callout, or news card");
+  }
+  if (!w49.includes('id="note-n-20261206-01"')) fail("W49 page dropped the Friday follow-up");
+  if (!w49.includes("Six columns · no TOC")) fail("W49 shell is not Six columns · no TOC");
+  if (w49.includes("Five columns · no TOC")) fail("W49 still says Five columns");
+  const shown = propertyPairs(w49);
+  const conceptAt = shown.labels.indexOf("Concepts");
+  const financeAt = shown.labels.indexOf("Politics & Finance");
+  const productsAt = shown.labels.indexOf("AI products & tech");
+  if (conceptAt < 0 || financeAt < 0 || productsAt < 0 || !(financeAt < conceptAt && conceptAt < productsAt)) {
+    fail(`W49 metrics order ${shown.labels.join("|")}`);
+  }
+  if (String(shown.values[conceptAt]) !== "4") fail(`W49 Concepts metric is ${shown.values[conceptAt]}`);
+  const leadIds = weeklyNewsLead(w49json.news, 10).map((item) => item.id);
+  if (leadIds.length !== 11 || !leadIds.includes("n-20261206-01") || !leadIds.includes("n-20261128-02")) {
+    fail(`W49 featured news ${leadIds.join(",")}`);
+  }
+  for (const id of ["n-20261206-01", "n-20261128-02"]) {
+    if (!w49.includes(`<article class="detail-card" id="note-${id}"`)) fail(`W49 ${id} is not a detail card`);
+    if (w49.includes(`id="feature-${id}"`)) fail(`W49 ${id} was pushed into Other points`);
+  }
+  const securityAt = shown.labels.indexOf("AI security");
+  const otherAt = shown.labels.indexOf("Other security");
+  const weekAt = shown.labels.indexOf("This week");
+  if (String(shown.values[productsAt]) !== "2" || String(shown.values[securityAt]) !== "8" || String(shown.values[otherAt]) !== "0") {
+    fail(`W49 domain counts ${shown.values[productsAt]}/${shown.values[securityAt]}/${shown.values[otherAt]}`);
+  }
+  const domainSum = [productsAt, securityAt, otherAt].reduce((sum, index) => sum + Number(shown.values[index] || 0), 0);
+  const featuredCount = Number(String(shown.values[weekAt] || "").replace(/\s*\(sample\)\s*$/i, ""));
+  if (domainSum !== featuredCount) fail(`W49 domain counts ${domainSum} do not add up to This week ${shown.values[weekAt]}`);
+  const w49line = metricsLineText(w49);
+  if (!w49line.includes("Concepts 4") || w49line.indexOf("Concepts 4") < w49line.indexOf("Politics & Finance")) {
+    fail(`W49 metrics line: ${w49line}`);
+  }
+}
+assertConceptWeeks();
 
 if (failures.length) {
   console.error(failures.map((item) => `- ${item}`).join("\n"));
