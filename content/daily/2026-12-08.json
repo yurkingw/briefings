@@ -1,0 +1,562 @@
+{
+  "date": "2026-12-08",
+  "github": {
+    "meta": {
+      "archive": "missing_no_gcp",
+      "gitstock_date": "2026-12-07",
+      "gitstock_ok": true,
+      "intersect": "GitStock∩Trending 16",
+      "newcomers_note": "查询 created:2026-12-07..2026-12-08 stars:>2，3 页；人工剔除同质横幅农场、镜像仓与游戏外挂/越狱包后保留 6 条，不凑满 10。",
+      "rising_newcomer_overlap": 0,
+      "trending_note": "GitStock 2026-12-08 日榜尚未发布（404），涨星以 GitStock date=2026-12-07 对照当日 live Trending；重合 16 仓。",
+      "trending_ok": true
+    },
+    "newcomers": [
+      {
+        "age_h": 17,
+        "break": null,
+        "lang": "Rust",
+        "license": null,
+        "owner": "sai2fast",
+        "owner_type": "个人",
+        "rank": 1,
+        "repo": "zword",
+        "seen": "首见",
+        "slogan": "给智能体用的反编译引擎",
+        "stars": 363,
+        "tags": [],
+        "url": "https://github.com/sai2fast/zword",
+        "what": "给 AI 智能体用的逆向工程引擎，宣称可反编译二进制。",
+        "why": "剔除农场后星数最高的新仓。"
+      },
+      {
+        "age_h": 10,
+        "break": null,
+        "lang": "C++",
+        "license": null,
+        "owner": "LoreanXavier",
+        "owner_type": "个人",
+        "rank": 2,
+        "repo": "WinCompositorGuard",
+        "seen": "首见",
+        "slogan": "稳住 Windows 合成器与输入",
+        "stars": 251,
+        "tags": [],
+        "url": "https://github.com/LoreanXavier/WinCompositorGuard",
+        "what": "Windows 合成器与输入稳定性守护进程。",
+        "why": "约 10 小时 251 星。"
+      },
+      {
+        "age_h": 11,
+        "break": null,
+        "lang": "Python",
+        "license": null,
+        "owner": "shengshu-ai",
+        "owner_type": "开源组织",
+        "rank": 3,
+        "repo": "Vidu-S3",
+        "seen": "首见",
+        "slogan": "实时交互、剪辑和代码驱动游戏",
+        "stars": 170,
+        "tags": [],
+        "url": "https://github.com/shengshu-ai/Vidu-S3",
+        "what": "生数科技的 Vidu S3 开源仓。",
+        "why": "组织主体可辨认。"
+      },
+      {
+        "age_h": 13,
+        "break": null,
+        "lang": "C",
+        "license": null,
+        "owner": "kaaleksandr",
+        "owner_type": "个人",
+        "rank": 4,
+        "repo": "tactikui",
+        "seen": "首见",
+        "slogan": "基于 SDL3 的 C/C++ 界面库",
+        "stars": 89,
+        "tags": [],
+        "url": "https://github.com/kaaleksandr/tactikui",
+        "what": "基于 SDL3 的 C/C++ UI kit。",
+        "why": "正常项目，非安装包农场。"
+      },
+      {
+        "age_h": 11,
+        "break": null,
+        "lang": "TypeScript",
+        "license": null,
+        "owner": "dmitrykurash",
+        "owner_type": "个人",
+        "rank": 5,
+        "repo": "vhs-productions",
+        "seen": "首见",
+        "slogan": "浏览器里的模拟录像带滤镜",
+        "stars": 77,
+        "tags": [],
+        "url": "https://github.com/dmitrykurash/vhs-productions",
+        "what": "浏览器模拟录像带、显像管等滤镜。",
+        "why": "正常项目。"
+      },
+      {
+        "age_h": 21,
+        "break": null,
+        "lang": "Python",
+        "license": null,
+        "owner": "muxinyu111",
+        "owner_type": "个人",
+        "rank": 6,
+        "repo": "kie-hvqa-audit",
+        "seen": "首见",
+        "slogan": "复核 OCR 幻觉基准的标注错误",
+        "stars": 56,
+        "tags": [],
+        "url": "https://github.com/muxinyu111/kie-hvqa-audit",
+        "what": "复核 KIE-HVQA 文字识别幻觉基准，称核出 49 处标注错误。",
+        "why": "评测复核，不是星农场。"
+      }
+    ],
+    "rising": [
+      {
+        "break": "破 55,000 星",
+        "gained": 2847,
+        "lang": "C++",
+        "license": null,
+        "owner": "Niko1221",
+        "owner_type": "个人",
+        "rank": 1,
+        "repo": "Strata",
+        "seen": "续见",
+        "slogan": "消费硬件上一键跑大模型",
+        "stars": 56110,
+        "tags": [
+          "gitstock",
+          "trending"
+        ],
+        "url": "https://github.com/Niko1221/Strata",
+        "what": "本地推理引擎，宣称一键安装并在消费级硬件上跑大模型。",
+        "why": "单日 +2,847，本榜最大增量。"
+      },
+      {
+        "break": "破 20,000 星",
+        "gained": 1306,
+        "lang": "TypeScript",
+        "license": null,
+        "owner": "thesysdev",
+        "owner_type": "开源组织",
+        "rank": 2,
+        "repo": "openui",
+        "seen": "续见",
+        "slogan": "生成式界面的开放标准",
+        "stars": 20513,
+        "tags": [
+          "gitstock",
+          "trending"
+        ],
+        "url": "https://github.com/thesysdev/openui",
+        "what": "生成式用户界面的开放标准。",
+        "why": "连续多日在榜，并跨过 20,000 星。"
+      },
+      {
+        "break": "破 8,000 星",
+        "gained": 1292,
+        "lang": "Python",
+        "license": null,
+        "owner": "RinDig",
+        "owner_type": "个人",
+        "rank": 3,
+        "repo": "icm-architect",
+        "seen": "续见",
+        "slogan": "把问题折成智能体工作区",
+        "stars": 8681,
+        "tags": [
+          "gitstock",
+          "trending"
+        ],
+        "url": "https://github.com/RinDig/icm-architect",
+        "what": "用文件夹结构当智能体架构的技能。",
+        "why": "昨日榜首，今日仍在前三。"
+      },
+      {
+        "break": null,
+        "gained": 1076,
+        "lang": null,
+        "license": null,
+        "owner": "lukasz-madon",
+        "owner_type": "个人",
+        "rank": 4,
+        "repo": "awesome-remote-job",
+        "seen": "首见",
+        "slogan": "远程工作资源清单",
+        "stars": 54160,
+        "tags": [
+          "gitstock",
+          "trending"
+        ],
+        "url": "https://github.com/lukasz-madon/awesome-remote-job",
+        "what": "远程工作与资源的精选清单。",
+        "why": "日增靠前，但不是技术突破。"
+      },
+      {
+        "break": null,
+        "gained": 1026,
+        "lang": "Rust",
+        "license": null,
+        "owner": "magnitudedev",
+        "owner_type": "开源组织",
+        "rank": 5,
+        "repo": "magnitude",
+        "seen": "首见",
+        "slogan": "把模型摊到显存、内存和固态盘",
+        "stars": 11675,
+        "tags": [
+          "gitstock",
+          "trending"
+        ],
+        "url": "https://github.com/magnitudedev/magnitude",
+        "what": "开源推理引擎，把模型分布到 GPU、内存和固态盘。",
+        "why": "本地推理新上榜。"
+      },
+      {
+        "break": null,
+        "gained": 751,
+        "lang": "Python",
+        "license": null,
+        "owner": "BitterSecurity",
+        "owner_type": "开源组织",
+        "rank": 6,
+        "repo": "Decepticon",
+        "seen": "首见",
+        "slogan": "给红队用的自主黑客智能体",
+        "stars": 8475,
+        "tags": [
+          "gitstock",
+          "trending"
+        ],
+        "url": "https://github.com/BitterSecurity/Decepticon",
+        "what": "自称面向红队的自主黑客智能体。",
+        "why": "只作榜单位置记录。"
+      },
+      {
+        "break": null,
+        "gained": 713,
+        "lang": "JavaScript",
+        "license": null,
+        "owner": "tt-a1i",
+        "owner_type": "个人",
+        "rank": 7,
+        "repo": "archify",
+        "seen": "首见",
+        "slogan": "把想法或代码变成交互图",
+        "stars": 105367,
+        "tags": [
+          "gitstock",
+          "trending"
+        ],
+        "url": "https://github.com/tt-a1i/archify",
+        "what": "把想法、计划或代码变成交互图。",
+        "why": "总星已过 10 万，日增仍有 713。"
+      },
+      {
+        "break": null,
+        "gained": 622,
+        "lang": "C++",
+        "license": null,
+        "owner": "jesdga95",
+        "owner_type": "个人",
+        "rank": 8,
+        "repo": "basalt",
+        "seen": "首见",
+        "slogan": "面向 Blackwell 的本地推理",
+        "stars": 3991,
+        "tags": [
+          "gitstock",
+          "trending"
+        ],
+        "url": "https://github.com/jesdga95/basalt",
+        "what": "面向 NVIDIA Blackwell 的本地推理引擎。",
+        "why": "本地推理线的新上榜仓。"
+      },
+      {
+        "break": null,
+        "gained": 582,
+        "lang": "TypeScript",
+        "license": null,
+        "owner": "Infisical",
+        "owner_type": "开源组织",
+        "rank": 9,
+        "repo": "infisical",
+        "seen": "续见",
+        "slogan": "密钥、证书和智能体权限",
+        "stars": 33041,
+        "tags": [
+          "gitstock",
+          "trending"
+        ],
+        "url": "https://github.com/Infisical/infisical",
+        "what": "开源密钥、证书与访问管理平台。",
+        "why": "昨日已在榜。"
+      },
+      {
+        "break": null,
+        "gained": 573,
+        "lang": "C++",
+        "license": null,
+        "owner": "bitcoin",
+        "owner_type": "开源组织",
+        "rank": 10,
+        "repo": "bitcoin",
+        "seen": "首见",
+        "slogan": "Bitcoin Core 集成树",
+        "stars": 92042,
+        "tags": [
+          "gitstock",
+          "trending"
+        ],
+        "url": "https://github.com/bitcoin/bitcoin",
+        "what": "Bitcoin Core 集成与暂存树。",
+        "why": "日增 +573 进入前十。"
+      }
+    ]
+  },
+  "metrics": {
+    "finsec": 1,
+    "gh_newcomers": 6,
+    "gh_rising": 10,
+    "hard_gate": 1,
+    "home_related": "2/7",
+    "news": 5,
+    "news_detail": 5,
+    "news_detail_morning": 5,
+    "news_detail_noon": 0,
+    "news_morning": 5,
+    "news_noon": 0,
+    "papers": 1,
+    "polfin": 2,
+    "polfin_detail": 2,
+    "polfin_detail_morning": 2,
+    "polfin_detail_noon": 0,
+    "polfin_morning": 2,
+    "polfin_noon": 0
+  },
+  "news": [
+    {
+      "arch_impact": null,
+      "background": "HashiCorp 的 Vault、Terraform 被大量企业用来管密钥和云资源。IBM 于 2025 年 2 月收购该公司。发布签名密钥一旦外泄，后续带合法签名的版本也不能自动当真。",
+      "channel": "公开信号",
+      "detail": true,
+      "domain": "其他安全",
+      "facts": "应用安全公司 Aikido 称，2026-12-05 两个 HashiCorp 机器人账号向 12 个 HashiCorp 仓库推送分支，其中的 GitHub Actions 工作流和 Go 测试会窃取持续集成密钥和云身份令牌，涉及 Vault、Packer，以及 AWS、Google、Azure 的 Terraform provider。Aikido 称至少从 6 个仓库拿走了生产与预发发布密钥、签名服务凭据、Artifactory 令牌、Terraform Registry 同步令牌和多个 GitHub 令牌。Aikido 未发现默认分支、发布分支、已发布软件或生产开发者网站被写入恶意代码。截至 BleepingComputer 发稿，HashiCorp 与 IBM 未公开声明。",
+      "finsec": false,
+      "first_source_at": "2026-12-08T02:25:00+08:00",
+      "hard_gate": false,
+      "id": "n-20261208-01",
+      "links": [
+        {
+          "label": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/"
+        },
+        {
+          "label": "X",
+          "url": "https://x.com/BleepinComputer/status/2130005849334575369"
+        }
+      ],
+      "title": "HashiCorp GitHub 入侵：发布签名凭据可能外泄",
+      "wave": "晨间",
+      "why": "供应链风险不在已经发出的安装包，而在签名钥匙可能还在别人手里。钉住现有版本、暂停自动升级，要等官方确认凭据已轮换。"
+    },
+    {
+      "arch_impact": "把 APIM 里配置的密钥、令牌和命名值按已泄露处理并轮换；关掉旧管理 API，并核对这些密钥能打开的下游系统有无异常。",
+      "background": "Azure API Management 是微软云上管理 API 入口的服务，里面常存着调用后端所需的密钥。KEV 是 CISA 的已知被利用漏洞目录。",
+      "channel": "公开信号",
+      "detail": true,
+      "domain": "其他安全",
+      "facts": "SecurityWeek 2026-12-07 06:03 ET（19:03 +08）：CISA 将 CVE-2026-139934（CVSS 9.8）列入 KEV。该漏洞是 Azure API Management Classic 层的授权不当，远程未授权请求可能执行管理操作，包括密钥管理。微软称平台侧已于 2026-11-19 修复，当时挪威多家机构被针对，包括 Equinor；CVE 编号到 12 月 3 日才公开。微软写明平台修复不会让此前已暴露的凭据失效。CISA 要求联邦机构在三天内落实缓解并排查入侵迹象。",
+      "finsec": false,
+      "first_source_at": "2026-12-07T19:03:00+08:00",
+      "hard_gate": false,
+      "id": "n-20261208-02",
+      "links": [
+        {
+          "label": "SecurityWeek",
+          "url": "https://www.securityweek.com/cisa-adds-exploited-azure-api-management-vulnerability-to-kev/"
+        },
+        {
+          "label": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/"
+        }
+      ],
+      "title": "CISA 把 Azure API Management 漏洞 CVE-2026-139934 列入已知被利用目录",
+      "wave": "晨间",
+      "why": "云厂商说已经修了平台，不等于客户侧密钥安全。管理入口若绕过统一身份和操作日志，事后很难判断哪些密钥被拿走。"
+    },
+    {
+      "arch_impact": null,
+      "background": "TeamViewer 是远程桌面与远程支持客户端。CVSS 10.0 是通用漏洞评分的最高档。",
+      "channel": "公开信号",
+      "detail": true,
+      "domain": "其他安全",
+      "facts": "TeamViewer 安全公告 TV-2026-1017：客户端存在漏洞链 CVE-2026-125690，成功利用可让攻击者经网络在受影响设备上执行代码。公告称通过漏洞赏金获知，发布时没有在野利用迹象，技术细节暂不公开。桌面端修复版本为 15.84.7。作为额外措施，未更新的设备只接受以前成功连过的对端；该措施不能替代安全更新。",
+      "finsec": false,
+      "first_source_at": "2026-12-07T00:00:00+08:00",
+      "hard_gate": false,
+      "id": "n-20261208-03",
+      "links": [
+        {
+          "label": "TeamViewer TV-2026-1017",
+          "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/"
+        },
+        {
+          "label": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html"
+        }
+      ],
+      "title": "TeamViewer 修补客户端漏洞链 CVE-2026-125690（CVSS 10.0），称尚无在野利用",
+      "wave": "晨间",
+      "why": "远程控制软件一旦可被未认证的网络请求执行代码，影响面是装了它的终端。官方同时限制新连接，说明他们把来不及马上更新也算进了缓解。"
+    },
+    {
+      "arch_impact": null,
+      "background": "Formbox 是 Google 用来托管简易网页表单的服务。研究者 2026-12-07 公开了此前已修复的问题。",
+      "channel": "关注流+公开信号",
+      "detail": true,
+      "domain": "其他安全",
+      "facts": "安全研究员 Simon Koeck 称，Formbox 会把提交的表单答案当作模板编译，由此可在经 google.com 可达的 Google 服务器上执行代码。The Register 2026-12-07 报道：他于 2026-08-31 报告，Google 于 9 月 28 日接受，10 月 15 日支付 7.5 万美元赏金，11 月 26 日标记为已修复。关注流 @IntCyberDigest 2026-12-08 07:40 +08 转述了这笔赏金。本条不复述利用步骤。",
+      "finsec": false,
+      "first_source_at": "2026-12-07T00:00:00+08:00",
+      "hard_gate": false,
+      "id": "n-20261208-04",
+      "links": [
+        {
+          "label": "Simon Koeck writeup",
+          "url": "https://simonkoeck.com/writeups/google-formbox-django-template-rce"
+        },
+        {
+          "label": "The Register",
+          "url": "https://www.theregister.com/security/2026/12/07/google-pays-75k-bounty-for-executing-code-in-feedback-forms/5315091"
+        },
+        {
+          "label": "X",
+          "url": "https://x.com/IntCyberDigest/status/2130084943539884491"
+        }
+      ],
+      "title": "Google Formbox 远程代码执行公开披露，赏金 7.5 万美元",
+      "wave": "晨间",
+      "why": "问题出在内部表单托管，而不是搜索主站本身，但落点仍在 Google 的服务器。公开日才是外部看见这条攻击面的时间。"
+    },
+    {
+      "arch_impact": "共用的海外付款工具要有独立的停机与恢复路径；在确认入侵范围前，不宜把系统已隔离当成下游机构的资金已安全。",
+      "background": "SHIFTS 是美国国务院用来向海外房东、学校和供应商付款的系统。多家联邦机构共用时，停摆会超出国务院自己的账。",
+      "channel": "公开信号",
+      "detail": true,
+      "domain": "其他安全",
+      "facts": "NBC News 2026-12-07 16:39 EST（12-08 05:39 +08），援引两名知情人士：这套向全球付款的国务院工具约两周前被入侵，目前仍关闭；入侵可能给同样依赖该系统的其他联邦机构造成重大问题。NBC 全文后半未打开，细节以该稿开头为限。",
+      "finsec": true,
+      "first_source_at": "2026-12-08T05:39:00+08:00",
+      "hard_gate": true,
+      "id": "n-20261208-05",
+      "links": [
+        {
+          "label": "NBC News",
+          "url": "https://www.nbcnews.com/politics/national-security/state-department-payment-tool-shuts-hack-sources-say-rcna613305"
+        },
+        {
+          "label": "X",
+          "url": "https://x.com/unusual_whales/status/2130065508049604620"
+        }
+      ],
+      "title": "【金融硬门槛】美国国务院海外支付工具 SHIFTS 遭入侵后仍关闭",
+      "wave": "晨间",
+      "why": "这是政府对外支付通道被打停。若多家机构共用同一付款工具，恢复顺序会变成跨部门问题。"
+    }
+  ],
+  "papers": [
+    {
+      "dair_url": "https://x.com/dair_ai/status/2129960631260639321",
+      "short": "CoEvo-RSI：模型和套件一起改",
+      "url": "https://arxiv.org/abs/2612.06756",
+      "what": "长周期同时更新模型及其 harness。帖文称 40 轮后在四个基准上比最强基线高 3.1 到 6.4 分。",
+      "why": "把自我改进从只改套件，推进到模型和套件是否同步。数字来自 @dair_ai 转述。"
+    }
+  ],
+  "polfin": [
+    {
+      "angle": "regulation",
+      "arch_impact": null,
+      "background": "昨日政治金融已报司法部长 Blanche 称尚无证据表明黄仁勋或英伟达犯罪，以及司法部调查 Alice Huang 是否充当外国代理人。今天新公开的是众议院对英伟达总法律顾问的询问笔录。",
+      "channel": "关注流+公开信号",
+      "detail": true,
+      "facts": "众议院外交委员会主席 Brian Mast 与美中战略竞争特设委员会主席 John Moolenaar 于 2026-12-07 发布新闻稿，公布 2026-12-02 对 NVIDIA 总法律顾问 Tim Teter 的宣誓询问笔录。两位主席称，笔录让他们对英伟达是否具备基本的出口管制合规体系、以及黄仁勋是否让公司为 Megaspeed 和 Alice Huang 采取不当行动，留下更多问题。Teter 称英伟达在 2025 年 10 月把 Megaspeed 列入禁售名单，且没有告知美国政府曾在 2025 年 6 月将其列入禁售；他是在 Megaspeed 拒绝英伟达人员进入其马来西亚设施做合规检查之后，指示列入禁售。主席五点稿还称，Teter 曾把美国商务部起草的 H200 对华销售安全条件给包括阿里巴巴、字节跳动在内的中国公司看。",
+      "first_source_at": "2026-12-07T00:00:00+08:00",
+      "hard_gate": false,
+      "id": "pf-20261208-01",
+      "links": [
+        {
+          "label": "众议院外交委员会",
+          "url": "https://foreignaffairs.house.gov/news/press-releases/chairmen-mast-and-moolenaar-release-complete-transcript-of-tim-teter-transcribed-interview"
+        },
+        {
+          "label": "五点要点",
+          "url": "https://foreignaffairs.house.gov/news/press-releases/top-five-takeaways-from-nvidia-general-counsel-tim-teter-s-transcribed-interview-with-the-house-foreign-affairs-committee"
+        },
+        {
+          "label": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-07/nvidia-s-teter-left-congress-with-questions-transcript-shows"
+        },
+        {
+          "label": "X",
+          "url": "https://x.com/business/status/2130084995159015586"
+        }
+      ],
+      "title": "【续报】众议院两委员会公布英伟达总法律顾问 Tim Teter 闭门询问笔录",
+      "wave": "晨间",
+      "why": "笔录把争议推进到公司有没有把内部禁售同步给政府和经销商。这是出口管制执行层面的新文本。"
+    },
+    {
+      "angle": "industrial_policy",
+      "arch_impact": null,
+      "background": "出口管制丑闻之后，英伟达的合规编制本身成了国会和招聘市场同时盯的对象。该公司此前没有单独的首席合规官。",
+      "channel": "公开信号",
+      "detail": true,
+      "facts": "Bloomberg 2026-12-07 报道：英伟达聘请高管猎头公司 Russell Reynolds Associates，物色其首位首席合规官。该职位于 2026-11-30 设立，作为出口合规调整的一部分，向首席执行官黄仁勋和董事会汇报；公司在看外部人选。Russell Reynolds 拒绝置评，英伟达未立即回应。治理猎头 Claudia Custura 说，部分候选人可能怀疑这个职位是否有实权。",
+      "first_source_at": "2026-12-08T01:06:00+08:00",
+      "hard_gate": false,
+      "id": "pf-20261208-02",
+      "links": [
+        {
+          "label": "Bloomberg Law",
+          "url": "https://news.bloomberglaw.com/artificial-intelligence/nvidia-taps-russell-reynolds-to-find-chief-compliance-officer"
+        },
+        {
+          "label": "The Next Web",
+          "url": "https://thenextweb.com/news/nvidia-russell-reynolds-chief-compliance-officer-search"
+        },
+        {
+          "label": "X",
+          "url": "https://x.com/KobeissiLetter/status/2129991279492673638"
+        }
+      ],
+      "title": "英伟达委托 Russell Reynolds 物色首位首席合规官",
+      "wave": "晨间",
+      "why": "设岗和找人说明公司承认合规要有单独的汇报线。职位能否独立于首席执行官，决定这是治理调整还是对外姿态。"
+    }
+  ],
+  "schema": "qianji.briefing.daily.v1",
+  "sources": [
+    "BleepingComputer",
+    "Aikido",
+    "SecurityWeek",
+    "TeamViewer TV-2026-1017",
+    "Simon Koeck",
+    "The Register",
+    "NBC News",
+    "众议院外交委员会",
+    "Bloomberg",
+    "DAIR.AI",
+    "GitStock",
+    "GitHub Trending"
+  ],
+  "summary": "晨间安全面是四条新信号，外加一条政府支付系统入侵。Aikido 称两个 HashiCorp 机器人账号被用来在 12 个仓库里窃取发布签名等凭据，HashiCorp 与 IBM 尚未公开回应。CISA 把 Azure API Management 的 CVE-2026-139934（CVSS 9.8）列入已知被利用漏洞目录；平台侧 11 月已修，已暴露的凭据仍要轮换。TeamViewer 公告修补客户端漏洞链 CVE-2026-125690（CVSS 10.0），称尚无在野利用。研究者 Simon Koeck 公开了 Google Formbox 的远程代码执行披露，Google 已支付 7.5 万美元赏金并在 11 月修复。NBC 援引知情人士：国务院用于全球付款的 SHIFTS 约两周前遭入侵，目前仍关闭。政经增量是众议院两委员会公布英伟达总法律顾问 Tim Teter 12 月 2 日闭门询问笔录，以及英伟达委托猎头物色首位首席合规官。",
+  "timezone": "Asia/Shanghai",
+  "updated_at": "2026-12-08T08:00:00+08:00",
+  "wave": "晨间"
+}
