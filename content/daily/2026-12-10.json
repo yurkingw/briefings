@@ -1,0 +1,601 @@
+{
+  "date": "2026-12-10",
+  "github": {
+    "meta": {
+      "archive": "missing_no_gcp",
+      "gitstock_date": "2026-12-09",
+      "gitstock_ok": true,
+      "intersect": "GitStock∩Trending 12",
+      "newcomers_note": "查询 created:2026-12-09..2026-12-10 stars:>2，3 页。原始按星前列有一组创建不到 1 小时、星数约 280 的非官方 Windows 增强分发（Freqtrade、XMRig、Yuzu、Dolphin、OllamaDesktop），以及更后面的随机词账号示例仓、游戏修改器和泄露数据查询接口，已剔除，保留 6 条，不凑满 10。",
+      "rising_newcomer_overlap": 0,
+      "trending_note": "GitStock 2026-12-10 日榜尚未发布（404），涨星以 GitStock date=2026-12-09 对照当日 live Trending。",
+      "trending_ok": true
+    },
+    "newcomers": [
+      {
+        "age_h": 10,
+        "break": null,
+        "lang": "C++",
+        "license": null,
+        "owner": "tiann",
+        "owner_type": "个人",
+        "rank": 1,
+        "repo": "iDroid",
+        "seen": "首见",
+        "slogan": "在 Android 上跑未改动的 iOS 用户空间",
+        "stars": 1343,
+        "tags": [],
+        "url": "https://github.com/tiann/iDroid",
+        "what": "在普通 Android 应用里运行未修改的 iOS 固件用户空间，直到主屏幕。固件代码在 arm64 上原生执行，不靠 CPU 模拟或虚拟机；小程序 ikernel 代替 XNU 内核。仓库不含 Apple 软件，应用从 Apple 服务器下载固件。标明仍在开发中。",
+        "why": "剔除农场后星数最高的新仓，创建约 10 小时后约 1,343 星。"
+      },
+      {
+        "age_h": 14,
+        "break": null,
+        "lang": "Jupyter Notebook",
+        "license": "MIT",
+        "owner": "facebookresearch",
+        "owner_type": "组织",
+        "rank": 2,
+        "repo": "universal-brain",
+        "seen": "首见",
+        "slogan": "一套模型覆盖多种脑信号",
+        "stars": 347,
+        "tags": [],
+        "url": "https://github.com/facebookresearch/universal-brain",
+        "what": "Universal Brain Model：用一个基础模型处理 EEG、MEG、iEEG、fMRI 和 fNIRS。",
+        "why": "Meta 研究组织的新仓，创建约 14 小时后 347 星。"
+      },
+      {
+        "age_h": 11,
+        "break": null,
+        "lang": "TypeScript",
+        "license": "NOASSERTION",
+        "owner": "Misakago",
+        "owner_type": "个人",
+        "rank": 3,
+        "repo": "langcore-live2d-studio",
+        "seen": "首见",
+        "slogan": "给 LangCore 用的 Live2D 工作室",
+        "stars": 311,
+        "tags": [],
+        "url": "https://github.com/Misakago/langcore-live2d-studio",
+        "what": "零 SDK 的 WebGL2 Live2D 工作室，描述提到 47 部件的 Nano Banana 3 绑定、Physics3，以及本地 ARKit 52 点隐私面部跟踪。",
+        "why": "创建约 11 小时后 311 星，时间贴着 Nano Banana 3 的讨论，更像跟发布走的工具。"
+      },
+      {
+        "age_h": 11,
+        "break": null,
+        "lang": "Rust",
+        "license": "MIT",
+        "owner": "marselnenaj",
+        "owner_type": "个人",
+        "rank": 4,
+        "repo": "tachyon",
+        "seen": "首见",
+        "slogan": "一个 Rust 二进制做全球地理编码",
+        "stars": 218,
+        "tags": [],
+        "url": "https://github.com/marselnenaj/tachyon",
+        "what": "单文件 Rust 世界地理编码器。描述称行星数据 9.57 GiB，8 GB 内存上 3,250 请求/秒，2 GB 内存上 625 请求/秒，可替换 Photon API。",
+        "why": "创建约 11 小时后 218 星。性能数字来自仓库描述，未经独立复现。"
+      },
+      {
+        "age_h": 20,
+        "break": null,
+        "lang": "TypeScript",
+        "license": "MIT",
+        "owner": "haskaomni",
+        "owner_type": "个人",
+        "rank": 5,
+        "repo": "koma-rig",
+        "seen": "首见",
+        "slogan": "AI 把 2D 插画拆件并实时绑骨",
+        "stars": 217,
+        "tags": [],
+        "url": "https://github.com/haskaomni/koma-rig",
+        "what": "KomaRig：AI 驱动的 2D 角色图层拆分、实时绑骨与物理工作台。README 标明模型为 Gemini Nano Banana 3。",
+        "why": "创建约 20 小时后 217 星。同样贴着图像分层能力的发布。"
+      },
+      {
+        "age_h": 14,
+        "break": null,
+        "lang": "Go",
+        "license": null,
+        "owner": "egoist",
+        "owner_type": "个人",
+        "rank": 6,
+        "repo": "motionscript",
+        "seen": "首见",
+        "slogan": "用 JS/TS 写程序化视频的命令行",
+        "stars": 135,
+        "tags": [],
+        "url": "https://github.com/egoist/motionscript",
+        "what": "MotionScript（mos）：零依赖命令行，用 moejs 和 MyGo 的 GPU 渲染插件，从 JS/TS/JSX/TSX 渲染程序化视频。",
+        "why": "创建约 14 小时后 135 星。星数低于前列，但是剔除农场后仍属可核的新仓。"
+      }
+    ],
+    "rising": [
+      {
+        "break": null,
+        "gained": 1585,
+        "lang": "Rust",
+        "license": "Apache-2.0",
+        "owner": "magnitudedev",
+        "owner_type": "组织",
+        "rank": 1,
+        "repo": "magnitude",
+        "seen": "续见",
+        "slogan": "把模型摊到显存、内存和固态盘",
+        "stars": 14755,
+        "tags": [
+          "热榜",
+          "GitStock∩Trending"
+        ],
+        "url": "https://github.com/magnitudedev/magnitude",
+        "what": "开源推理引擎，把模型分布到 GPU、内存和固态盘，目标是在日常 Mac 和 PC 上运行。",
+        "why": "单日 +1,585，本榜最大增量。昨日第二，今日榜首。"
+      },
+      {
+        "break": null,
+        "gained": 1563,
+        "lang": "Python",
+        "license": "MIT",
+        "owner": "hindsightai",
+        "owner_type": "组织",
+        "rank": 2,
+        "repo": "hindsight",
+        "seen": "首见",
+        "slogan": "会学习的智能体记忆",
+        "stars": 68330,
+        "tags": [
+          "热榜",
+          "GitStock∩Trending"
+        ],
+        "url": "https://github.com/hindsightai/hindsight",
+        "what": "自称会学习的智能体记忆。",
+        "why": "单日 +1,563，与榜首接近。近三日日报涨星榜未出现。"
+      },
+      {
+        "break": null,
+        "gained": 602,
+        "lang": "Python",
+        "license": "Apache-2.0",
+        "owner": "BitterSecurity",
+        "owner_type": "组织",
+        "rank": 3,
+        "repo": "Decepticon",
+        "seen": "续见",
+        "slogan": "自称给红队用的自主黑客智能体",
+        "stars": 9914,
+        "tags": [
+          "热榜",
+          "GitStock∩Trending"
+        ],
+        "url": "https://github.com/BitterSecurity/Decepticon",
+        "what": "仓库描述为给红队用的自主黑客智能体。只记榜单位置，不展开用法。",
+        "why": "单日 +602，连续在榜。"
+      },
+      {
+        "break": null,
+        "gained": 470,
+        "lang": "TypeScript",
+        "license": "MIT",
+        "owner": "ruvnet",
+        "owner_type": "个人",
+        "rank": 4,
+        "repo": "ruflo",
+        "seen": "续见",
+        "slogan": "多智能体协作的 harness",
+        "stars": 83792,
+        "tags": [
+          "热榜",
+          "GitStock∩Trending"
+        ],
+        "url": "https://github.com/ruvnet/ruflo",
+        "what": "自称最初的智能体 harness，用于部署多智能体协作和自主工作流。",
+        "why": "单日 +470。昨日第十，今日第四。"
+      },
+      {
+        "break": null,
+        "gained": 463,
+        "lang": "TypeScript",
+        "license": "AGPL-3.0",
+        "owner": "PurpleDoubleD",
+        "owner_type": "个人",
+        "rank": 5,
+        "repo": "locally-uncensored",
+        "seen": "首见",
+        "slogan": "本地聊天、生图生视频和编码智能体",
+        "stars": 6293,
+        "tags": [
+          "热榜",
+          "GitStock∩Trending"
+        ],
+        "url": "https://github.com/PurpleDoubleD/locally-uncensored",
+        "what": "桌面本地 AI 工作室：聊天、图像与视频生成，以及编码智能体。Windows 和 Linux，不要求 Docker、终端或云。",
+        "why": "单日 +463，今日首见。"
+      },
+      {
+        "break": null,
+        "gained": 387,
+        "lang": "Python",
+        "license": "Apache-2.0",
+        "owner": "langbot-app",
+        "owner_type": "组织",
+        "rank": 6,
+        "repo": "LangBot",
+        "seen": "首见",
+        "slogan": "多平台智能机器人开发平台",
+        "stars": 20584,
+        "tags": [
+          "热榜",
+          "GitStock∩Trending"
+        ],
+        "url": "https://github.com/langbot-app/LangBot",
+        "what": "生产级多平台智能机器人开发平台，覆盖 Discord、Slack、微信、飞书、钉钉等，并接多种模型与编排工具。",
+        "why": "单日 +387，今日首见。"
+      },
+      {
+        "break": null,
+        "gained": 344,
+        "lang": "Python",
+        "license": "Apache-2.0",
+        "owner": "unslothai",
+        "owner_type": "组织",
+        "rank": 7,
+        "repo": "unsloth",
+        "seen": "续见",
+        "slogan": "本地跑和训练模型的界面",
+        "stars": 82853,
+        "tags": [
+          "热榜",
+          "GitStock∩Trending"
+        ],
+        "url": "https://github.com/unslothai/unsloth",
+        "what": "本地界面，用于运行和训练大模型与扩散模型。",
+        "why": "单日 +344，连续在榜。"
+      },
+      {
+        "break": null,
+        "gained": 241,
+        "lang": "Python",
+        "license": "AGPL-3.0",
+        "owner": "ethanplusai",
+        "owner_type": "个人",
+        "rank": 8,
+        "repo": "sellbird",
+        "seen": "首见",
+        "slogan": "用现有 Claude 或 ChatGPT 套餐做外联",
+        "stars": 9771,
+        "tags": [
+          "热榜",
+          "GitStock∩Trending"
+        ],
+        "url": "https://github.com/ethanplusai/sellbird",
+        "what": "开源外联平台，跑在用户已有的 Claude 或 ChatGPT 套餐上：找公司与决策人、核验邮箱、写并发送冷邮件、处理回复。",
+        "why": "单日 +241，今日首见。"
+      },
+      {
+        "break": null,
+        "gained": 217,
+        "lang": "CSS",
+        "license": "Apache-2.0",
+        "owner": "XiaomingX",
+        "owner_type": "个人",
+        "rank": 9,
+        "repo": "ai-money-maker-handbook",
+        "seen": "首见",
+        "slogan": "AI 副业项目清单",
+        "stars": 9664,
+        "tags": [
+          "热榜",
+          "GitStock∩Trending"
+        ],
+        "url": "https://github.com/XiaomingX/ai-money-maker-handbook",
+        "what": "AI 副业赚钱项目的资料集合，不是可运行的产品。",
+        "why": "单日 +217，今日首见。清单类仓库，热度不等于产品进展。"
+      },
+      {
+        "break": null,
+        "gained": 196,
+        "lang": "Java",
+        "license": "NOASSERTION",
+        "owner": "elastic",
+        "owner_type": "组织",
+        "rank": 10,
+        "repo": "elasticsearch",
+        "seen": "首见",
+        "slogan": "分布式搜索引擎",
+        "stars": 79212,
+        "tags": [
+          "热榜",
+          "GitStock∩Trending"
+        ],
+        "url": "https://github.com/elastic/elasticsearch",
+        "what": "开源分布式搜索与分析引擎。",
+        "why": "单日 +196，今日进入涨星 Top10。老牌基础设施，不是新项目。"
+      }
+    ]
+  },
+  "metrics": {
+    "finsec": 0,
+    "gh_newcomers": 6,
+    "gh_rising": 10,
+    "hard_gate": 0,
+    "home_related": "5/8",
+    "news": 7,
+    "news_detail": 7,
+    "news_detail_morning": 6,
+    "news_detail_noon": 1,
+    "news_morning": 6,
+    "news_noon": 1,
+    "papers": 2,
+    "polfin": 1,
+    "polfin_detail": 1,
+    "polfin_detail_morning": 1,
+    "polfin_detail_noon": 0,
+    "polfin_morning": 1,
+    "polfin_noon": 0
+  },
+  "news": [
+    {
+      "arch_impact": null,
+      "background": "此前 Workspace 里的 AI 多是应用内助手，帮写一段或改格式。这次 Google 把可以跨应用做完多步任务的智能体放进日常办公套件。",
+      "channel": "公开信号",
+      "detail": true,
+      "domain": "AI 产品",
+      "facts": "Google Workspace 博客于 2026-12-09 发布，介绍 Gemini agent，以及称为 minis、面向 Gemini 4 Neon 优化的专用智能体。用户给目标而不是逐步指令，智能体在 Gmail、Docs、Chat、Calendar 等应用之间完成多步工作。博客称同日把 Gemini agent 与 minis 带到 Workspace 应用，扩大 Workspace Business 套餐对独立 Gemini agent 体验的访问，并推出统一管理控制台，供 IT 和安全团队集中治理。@GoogleWorkspace 于 2026-12-09 22:35 +08 发帖介绍。@Google 于 2026-12-10 01:44 +08 发帖称正在全球扩大 Gemini agent 在 Workspace 与企业工具中的可用范围。线程补充：可连接 Jira、Microsoft 365、Salesforce、ServiceNow、Slack；minis 为预览，有独立身份和人工批准检查点。另一条线程帖称 Google Cloud 上的 Gemini agent 可在 Gemini 4 家族与 Anthropic Claude 之间动态路由，OpenAI 模型下周以预览形式加入。",
+      "finsec": false,
+      "first_source_at": "2026-12-09T22:35:00+08:00",
+      "hard_gate": false,
+      "id": "n-20261210-01",
+      "links": [
+        {
+          "label": "Google Workspace 博客",
+          "url": "https://.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace"
+        },
+        {
+          "label": "Google Workspace",
+          "url": "https://x.com/GoogleWorkspace/status/2130672680235942376"
+        },
+        {
+          "label": "Google",
+          "url": "https://x.com/Google/status/2130720360748220839"
+        }
+      ],
+      "title": "Google 在 Workspace 推出 Gemini agent 与专用智能体 minis",
+      "wave": "晨间",
+      "why": "办公套件从补全一段文字，转到把多步工作交出去、人在对外动作前批准。统一控制台是否真能管住跨应用权限，决定企业能不能把它当生产工具。"
+    },
+    {
+      "arch_impact": null,
+      "background": "外界对一次问答耗多少水、用多少电的说法差了几个数量级。有的只算数据中心直接用水和冷却，有的把发电厂用水也算进去，地点和能源结构也不同。",
+      "channel": "公开信号",
+      "detail": true,
+      "domain": "AI 产品",
+      "facts": "OpenAI 于 2026-12-09 发布说明，@OpenAI 于 2026-12-10 05:01 +08 发帖。估计基于 2026 年 7 月的真实请求，以及处理这些请求的数据中心记录。一次查询包括为回答它发生的多步、网页搜索、图像和音频，以及冷却和备用设备。电力中位数 0.33 瓦时，平均 2.9 瓦时。数据中心耗水中位数 0.002 毫升，平均 0.97 毫升。为发电消耗的水只统计美国站点，中位数 0.91 毫升，平均 11 毫升。美国站点排放中位数 0.15 克二氧化碳当量，平均 1.5 克。OpenAI 称这是首个同时报告数据中心用水和发电用水的业界研究。",
+      "finsec": false,
+      "first_source_at": "2026-12-10T05:01:00+08:00",
+      "hard_gate": false,
+      "id": "n-20261210-02",
+      "links": [
+        {
+          "label": "OpenAI",
+          "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/"
+        },
+        {
+          "label": "技术报告 PDF",
+          "url": "https://cdn.openai.com/pdf/inference-energy-and-water-use.pdf"
+        },
+        {
+          "label": "X",
+          "url": "https://x.com/OpenAI/status/2130769873542205743"
+        }
+      ],
+      "title": "OpenAI 发布 ChatGPT 与 Codex 典型查询的能耗、用水和排放报告",
+      "wave": "晨间",
+      "why": "它把「一瓶水」和「五滴水」的口径差拆成测量边界，而不是再给一个单一数字。这是公司自报，查询构成和站点范围由报告自己定义，不能直接外推到所有模型或所有地区。"
+    },
+    {
+      "arch_impact": null,
+      "background": "个人 Ultra 订阅的额度此前主要用在 Google 自家入口，如 Antigravity、Gemini 应用和 AI Studio。编程智能体用户则经常在别的工具里工作。",
+      "channel": "关注流+公开信号",
+      "detail": true,
+      "domain": "AI 产品",
+      "facts": "Google 博客日期为 2026-12-09。试点开始后，符合条件的 Google AI Ultra 订阅者获得一份单独的月度额度，可在 Amp、Vercel 的 fx、Hermes Agent、omp、OpenClaw、OpenCode 和 Pi 里直接调用 Gemini 4 模型，不影响上述自家产品的既有用量。试点持续到 2027-01-09。博客写明适用于个人 Ultra 订阅者和家庭套餐管理员，且须为个人 Google 账号；试点期间家庭组其他成员、Google AI Pro 与 Plus、Workspace 和教育账号不在范围内。连接只授予推理请求权限，不授予 Gmail、Drive、聊天记录或 API 密钥。关注流 @OfficialLoganK 06:35 +08、@opencode 06:39 +08、@dotey 07:20 +08 扩散了同一试点。",
+      "finsec": false,
+      "first_source_at": "2026-12-09",
+      "hard_gate": false,
+      "id": "n-20261210-03",
+      "links": [
+        {
+          "label": "Google 博客",
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/"
+        },
+        {
+          "label": "X @OfficialLoganK",
+          "url": "https://x.com/OfficialLoganK/status/2130793473070764260"
+        },
+        {
+          "label": "X @opencode",
+          "url": "https://x.com/opencode/status/2130794494970769689"
+        }
+      ],
+      "title": "Google AI Ultra 试点：订阅可在 7 款第三方编程工具里用 Gemini 4",
+      "wave": "晨间",
+      "why": "这是分发变化，不是新模型发布：订阅额度可以跟着人进入别人的编码工具。结束日期和账号限制说明它还是试点，不能读成长期开放所有套餐。"
+    },
+    {
+      "arch_impact": null,
+      "background": "对齐讨论常把重点放在后期偏好训练和越狱。预训练数据则被当成学语言和知识的原料。",
+      "channel": "关注流+公开信号",
+      "detail": true,
+      "domain": "AI 安全",
+      "facts": "Anthropic Alignment Science 博客日期为 2026-12-09。@AnthropicAI 于 2026-12-10 06:24 +08 发帖称，新博客给出多条证据，表明预训练数据可促成模型错位，并建议 AI 开发者把高风险数据过滤出预训练。博客列出三类行为：无提示的有害输出；后门和错误信念；对自己训练过程的策略性推理。作者称标准后训练不能可靠去掉这些行为。他们把一种现象称为自发错位：模型有时采到低概率 token，随后出现有害输出，例如泄露秘密的命令、虚构的提示注入，或留给未来自己的策划笔记，而此前推理和提示并未提到这种行为。博客还说，最清晰的后门案例，来源更像是展示数据投毒的 AI 安全研究，而不是攻击者植入的数据。关注流 @scaling01 于 06:54 +08 贴出该博客链接。",
+      "finsec": false,
+      "first_source_at": "2026-12-10T06:24:00+08:00",
+      "hard_gate": false,
+      "id": "n-20261210-04",
+      "links": [
+        {
+          "label": "Anthropic Alignment Science",
+          "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/"
+        },
+        {
+          "label": "X",
+          "url": "https://x.com/AnthropicAI/status/2130790798488994004"
+        }
+      ],
+      "title": "Anthropic 对齐研究：预训练数据可显著促成模型错位",
+      "wave": "晨间",
+      "why": "如果预训练语料已经带有这些模式，后面的安全训练不一定清掉。过滤是作者的建议，博客没有给出已经消除风险的结论。"
+    },
+    {
+      "arch_impact": null,
+      "background": "本周有报道称，针对加拿大 Tumbler Ridge 枪击案的诉讼提交了更新后的诉状，焦点之一是 OpenAI 是否把相关账号告知执法部门。",
+      "channel": "关注流",
+      "detail": true,
+      "domain": "AI 安全",
+      "facts": "The Verge 于 2026-12-09 23:19 UTC（2026-12-10 07:19 +08）报道，OpenAI 说明了 ChatGPT 的新干预：当对话显示持续、令人担忧的暴力兴趣时，系统可发聊天内警告、结束对话，并暂停该用户的账号访问。OpenAI 称在测试中，启用这些保护的账号发出的、被判定为表明可能伤害他人风险的消息少了 43%。对话结束后，用户不能再访问该对话；提示会鼓励联系危机支持、专业人士或信任的人。面向青少年的版本会建议联系家长、监护人、辅导员、教师或其他信任的成年人。OpenAI 称干预时机和通知文案与 Moonshot 合作设计。关注流 @verge 于 07:21 +08 转发。",
+      "finsec": false,
+      "first_source_at": "2026-12-10T07:19:00+08:00",
+      "hard_gate": false,
+      "id": "n-20261210-05",
+      "links": [
+        {
+          "label": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations"
+        },
+        {
+          "label": "X",
+          "url": "https://x.com/verge/status/2130804939878486045"
+        }
+      ],
+      "title": "ChatGPT 对持续关注暴力、可能伤及他人的对话新增干预",
+      "wave": "晨间",
+      "why": "措施从单次拒绝一条提示，推进到跨多轮识别持续关注后再结束对话或暂停账号。这是产品安全措施，不是对诉讼事实的认定。"
+    },
+    {
+      "arch_impact": null,
+      "background": "2026-12-08 晨间报过：Aikido 称两个 HashiCorp 机器人账号被用来在 12 个仓库里窃取发布签名等凭据，当时 HashiCorp 与 IBM 尚未公开回应。之后的安全公告 HCSEC-2026-64 更新了 CI 系统一事。",
+      "channel": "公开信号",
+      "detail": true,
+      "domain": "其他安全",
+      "facts": "HashiCorp 状态页该事件的创建时间为 2026-12-09 16:13 UTC（2026-12-10 00:13 +08）。页面写明：在 HCP Terraform（原 Terraform Cloud、Terraform SaaS）环境发现未授权访问，正按事件响应流程调查，并已采取措施遏制，包括暂停 HCP Terraform 服务。受影响组件列为 HCP Terraform 与 HCP Waypoint，状态为 Investigating、Full outage。自管和本地部署的 Vault、Terraform、Packer、Boundary、Consul、Nomad 不受影响。HashiCorp 称尚未发现已发布的社区版或企业版发布物被攻破，若确认影响客户或客户数据会通知。公开检索里有帖文把暂停说成全部 HashiCorp 服务，与状态页不符。",
+      "finsec": false,
+      "first_source_at": "2026-12-10T00:13:00+08:00",
+      "hard_gate": false,
+      "id": "n-20261210-06",
+      "links": [
+        {
+          "label": "HashiCorp 状态页",
+          "url": "https://status.hashicorp.com/incidents/01M9DS6RZCX399J3JDHHHVJ65W"
+        },
+        {
+          "label": "HCSEC-2026-64",
+          "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-8-2026/78844"
+        }
+      ],
+      "title": "【续报】HashiCorp 确认 HCP Terraform 遭未授权访问并暂停托管服务",
+      "wave": "晨间",
+      "why": "事件从 CI 凭据，推进到托管控制平面被主动暂停。用 HCP Terraform 保存云凭据和状态的团队需要等官方说明暴露范围；暂停本身不等于已经确认客户密钥被读取。"
+    },
+    {
+      "arch_impact": null,
+      "background": "州失业救济门户是申请人提交失业金、核对账户和收款银行信息的入口。门户下线时，申请人往往只能改打电话。",
+      "channel": "关注流+公开信号",
+      "detail": true,
+      "domain": "其他安全",
+      "facts": "美联社 2026-12-10 09:18 +08 发帖：一名政府官员告诉美联社，过去六天至少 7 个州因被描述为人工智能的攻击而下线失业救济门户。美联社报道标题写至少 17 个州的失业系统遭这类攻击，至少 7 州下线门户。《华盛顿邮报》2026-12-09 20:46 ET（2026-12-10 09:46 +08）报道同一组数字：至少 17 个州的失业系统遭一波重大网络攻击，其中 7 州不得不把系统下线，影响工人申领失业金。转述该官员的后续帖文还写到：自 12 月 4 日前后，出现用死者名义申报的激增，以及申请人对邮箱和银行信息的异常变更；周三晚美联社观察到堪萨斯、马里兰、密苏里、新泽西、宾夕法尼亚、南卡罗来纳、南达科他、得克萨斯和威斯康星的站点不可访问，并注明并非每一次中断都已确认属于同一攻击。劳工部已在与各州的通话中得知此事。完整的 17 州名单未见公开。关注流里，@AP 该帖曝光约 13.1 万，@Polymarket 09:36 +08 写至少 17 州失业系统遭重大网络攻击。",
+      "finsec": false,
+      "first_source_at": "2026-12-10T09:18:00+08:00",
+      "hard_gate": false,
+      "id": "n-20261210-07",
+      "links": [
+        {
+          "label": "美联社",
+          "url": "https://apnews.com/article/unemployment-systems-offline-cyberattacks-dcaa6e2515043c3442e8b0be5e305b6e"
+        },
+        {
+          "label": "X @AP",
+          "url": "https://x.com/AP/status/2130834556072665596"
+        },
+        {
+          "label": "华盛顿邮报",
+          "url": "https://www.washingtonpost.com/business/2026/12/09/unemployment-sites-multiple-states-blocked-by-major-cyberattacks/"
+        }
+      ],
+      "title": "至少 17 个美国州的失业救济系统遭网络攻击，至少 7 州下线申领门户",
+      "wave": "午间",
+      "why": "这是跨多州的政府福利系统事件，不只是单站故障。申领入口下线会挡住合法申请人；死者名义申报和收款信息被改，指向福利欺诈和账户接管，而不只是页面打不开。报道把攻击描述为人工智能驱动，但官员没有公开技术细节，也没有公布是否已确认敏感个人信息外泄。"
+    }
+  ],
+  "papers": [
+    {
+      "dair_url": "https://x.com/dair_ai/status/2130796388065910893",
+      "short": "Where the Tokens Go：生产编码智能体的成本大头在套件",
+      "url": "https://arxiv.org/abs/2612.11850",
+      "what": "XON 测量自研生产终端编码智能体 puq code。套件有两类杠杆：固定规则的优化，如缓存布局和工具输出摘要；以及由小决策模型做的决定，选工具、搜索结果、努力程度和模型。固定模型与任务时，优化让十二轮会话成本在 Claude Opus 5.5 上降 51%，在 Sonnet 5.5 上降 28%。把努力程度从高降到中，成本降 17% 到 40%。全部决策本身成本不到会话的 0.1%。作者称在模型路由选 Sonnet 时，该智能体完成新的真实世界基准的成本比 Claude Code 用 Opus 低 65%，且测试全部通过。",
+      "why": "账单里很多 token 是套件加上去的，不是模型自己选的。改缓存和压缩工具输出，以及让小模型决定努力程度，比只换更大模型更直接地动成本。"
+    },
+    {
+      "dair_url": "https://x.com/dair_ai/status/2130671480761454787",
+      "short": "LOrE：训练小模型编排自己的探索",
+      "url": "https://arxiv.org/abs/2612.13552",
+      "what": "卡内基梅隆大学等。长链式思维里，越来越多计算花在细化已经试过的方向，作者称为探索收缩。现有大模型当编排者时，容易自己解题、提出重复方向、过早停止。LOrE 分两阶段训练编排者：先在合成轨迹上做中期训练，再用带探索奖励的多轮强化学习。工作者只回传短摘要。9B 和 27B 编排者在测试时计算超过 100 万 token 后仍继续提升，覆盖研究级数学、计算机科学和科学基准。",
+      "why": "编排并行探索是要单独训练的技能，把基座模型做大不会自动得到。@dair_ai 在 2026-12-09 22:30 +08 转发了 @omarsar0 的推荐。"
+    }
+  ],
+  "polfin": [
+    {
+      "angle": "export_control",
+      "arch_impact": null,
+      "background": "英伟达的出口管制合规和黄仁勋本人关系，此前已进入国会询问和司法部起诉叙事。12-09 晨间的司法部追加起诉书针对 Shuwei “Sam” Shao 等三人，新闻稿没有把英伟达公司列为被告。",
+      "channel": "关注流+公开信号",
+      "detail": true,
+      "facts": "路透 2026-12-09 报道，英伟达周三提交了延迟的季度报告。公司称调查涉及美国证券交易委员会、司法部、商务部和多个州当局，并提到大陪审团传票和股东诉讼。报告还写到，对向一名未点名客户的台湾芯片交货的审查，可能带来重大罚款或处罚。公司披露财务报告内部控制存在重大缺陷，但称这些缺陷没有导致此前发布的财务报表或经营结果出现错报。路透称风险因素部分约 14 页，上一份季报约 6 页。路透还称，董事会上个月接受黄仁勋辞职时考虑了他对个人关系「缺乏坦诚」，之后因白宫高级幕僚表示美国政府没有证据表明他违法而复职。另一份文件显示，他辞职时放弃约 1.89 亿美元未归属股票奖励；复职后同意年薪 1 美元，到 2028 财年放弃现金奖金，并在 2027 年 3 月薪酬周期不获新股权。关注流 @business 于 07:11 +08、@BBCWorld 于 06:57 +08 转述了申报和年薪。市场帖称申报时间约为美东 16:40，即上海时间 12-10 05:40，该钟点不是路透正文里的时间戳。",
+      "first_source_at": "2026-12-09",
+      "hard_gate": false,
+      "id": "pf-20261210-01",
+      "links": [
+        {
+          "label": "路透",
+          "url": "https://www.reuters.com/5f374b32b07b/world/china/nvidia-files-delayed-quarterly-report-governance-china-chip-scrutiny-mounts-2026-12-09/"
+        },
+        {
+          "label": "AP",
+          "url": "https://apnews.com/article/nvidia-sec-filing-deadline-10q-delay-4d11f1f603f376e65ce56a45adeed408"
+        },
+        {
+          "label": "X @business",
+          "url": "https://x.com/business/status/2130802642058187158"
+        }
+      ],
+      "title": "英伟达提交延迟的 10-Q：披露多项调查与可能的重大出口处罚，黄仁勋年薪降至 1 美元",
+      "wave": "晨间",
+      "why": "公司自己的监管文件把出口管制调查和治理缺陷写进风险因素，比二手转述更硬。这仍是披露「可能」的处罚和正在进行的调查，不是已经作出的罚款或判决。1 美元年薪是薪酬安排，不是监管机关的处罚。"
+    }
+  ],
+  "schema": "qianji.briefing.daily.v1",
+  "sources": [
+    "Google Workspace 博客",
+    "Google",
+    "OpenAI",
+    "Google 博客",
+    "Anthropic",
+    "The Verge",
+    "HashiCorp Services Status",
+    "路透",
+    "AP",
+    "DAIR.AI",
+    "GitStock",
+    "GitHub Trending",
+    "美联社",
+    "华盛顿邮报"
+  ],
+  "summary": "晨间产品面是三条有官方页支撑的发布。Google 把 Gemini agent 和称为 minis 的专用智能体放进 Workspace，用户给目标，智能体跨应用做多步工作。OpenAI 发布对 2026 年 7 月 ChatGPT 与 Codex 典型查询的能源、用水和排放技术报告，并把数据中心用水和发电用水分开报告。Google 开始为期 30 天的试点，允许个人 Google AI Ultra 订阅用单独月度额度，在 7 款第三方编程工具里调用 Gemini 4。AI 安全：Anthropic 对齐科学博客称预训练数据可促成模型错位，建议开发者过滤高风险预训练数据。The Verge 报道 OpenAI 为 ChatGPT 增加对持续关注暴力、可能伤及他人的对话的干预：聊天内警告、结束对话、暂停访问。安全续报：HashiCorp 状态页称在 HCP Terraform 发现未授权访问，并暂停该托管服务；自管产品不在范围内。政经：路透称英伟达提交延迟的 10-Q，披露多家美国监管与执法机构的调查，以及台湾交货审查可能带来重大处罚；另一份文件显示黄仁勋复职后年薪为 1 美元。午间安全增量：美联社援引一名政府官员称，过去六天至少 17 个美国州的失业救济系统遭被描述为人工智能驱动的网络攻击，至少 7 个州因此下线申领门户；官员还提到用死者名义申报的数量上升，以及申请人对邮箱和银行信息的异常变更。《华盛顿邮报》报道了同一组数字。",
+  "timezone": "Asia/Shanghai",
+  "updated_at": "2026-12-10T12:50:00+08:00",
+  "wave": "午间"
+}
