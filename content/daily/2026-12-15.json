@@ -1,0 +1,825 @@
+{
+  "date": "2026-12-15",
+  "github": {
+    "meta": {
+      "archive": "missing_no_gcp",
+      "gitstock_date": "2026-12-14",
+      "gitstock_ok": true,
+      "intersect": "GitStock∩Trending 13",
+      "newcomers_note": "查询 created:2026-12-14..2026-12-15 stars:>2，3 页。脚本跳过 24 个 warez 仓；另剔除 1 个无描述仓 vanwayplus/open_solved_jepa，按星顺延补入 octopus7/rustlab，保留 10 条。",
+      "note": "GH Archive 无 GCP，缺源跳过。",
+      "rising_newcomer_overlap": 0,
+      "trending_note": "GitStock 2026-12-15 日榜尚未发布（404），涨星以 GitStock 2026-12-14 日榜对照当日 GitHub Trending 日榜。",
+      "trending_ok": true
+    },
+    "newcomers": [
+      {
+        "age_h": 11,
+        "break": "破 1,000 星",
+        "lang": "TypeScript",
+        "license": null,
+        "owner": "philschmidd",
+        "owner_type": "个人",
+        "rank": 1,
+        "repo": "veyra-wallet",
+        "seen": "首见",
+        "slogan": "带后量子签名的加密货币钱包原型",
+        "stars": 1281,
+        "tags": [],
+        "url": "https://github.com/philschmidd/veyra-wallet",
+        "what": "加密货币钱包原型，仓库描述称采用后量子 ML-DSA-65 签名、AES-256 加密和注重隐私的架构。",
+        "why": "新建仓中星数最高，创建约 11 小时后 1,281 星，远高于第二名。"
+      },
+      {
+        "age_h": 6,
+        "break": null,
+        "lang": "TypeScript",
+        "license": "Apache-2.0",
+        "owner": "soflomart",
+        "owner_type": "个人",
+        "rank": 2,
+        "repo": "proof-of-humanity",
+        "seen": "首见",
+        "slogan": "只给真人用的互联网层",
+        "stars": 234,
+        "tags": [],
+        "url": "https://github.com/soflomart/proof-of-humanity",
+        "what": "仓库描述称提供人格证明、内容过程证明、抵御 AI 爬虫的 Agent Shield，以及 2022 年前人类网页的封存档案。",
+        "why": "创建约 6 小时后 234 星。"
+      },
+      {
+        "age_h": 21,
+        "break": null,
+        "lang": "C++",
+        "license": "MIT",
+        "owner": "ardov",
+        "owner_type": "个人",
+        "rank": 3,
+        "repo": "lumos-ar",
+        "seen": "首见",
+        "slogan": "在 Quest 3 上用手在灯之间移动光",
+        "stars": 189,
+        "tags": [],
+        "url": "https://github.com/ardov/lumos-ar",
+        "what": "Meta Quest 3 上的演示，用手在灯之间移动光，基于 OpenXR、C++ 和 Java，含模拟灯光和智能家居系统的接口。",
+        "why": "创建约 21 小时后 189 星。"
+      },
+      {
+        "age_h": 10,
+        "break": null,
+        "lang": "",
+        "license": null,
+        "owner": "BraDeep-AI",
+        "owner_type": "个人",
+        "rank": 4,
+        "repo": "AI-HotStuff",
+        "seen": "首见",
+        "slogan": "偏成人向的 AI 图片视频生成推广仓",
+        "stars": 188,
+        "tags": [],
+        "url": "https://github.com/BraDeep-AI/AI-HotStuff",
+        "what": "仓库描述称提供偏成人向的 AI 图片和视频生成，并附短链接引导领取免费额度，推广性质明显。",
+        "why": "创建约 10 小时后 188 星；脚本未将其判为 warez，按原样保留并标注推广性质。"
+      },
+      {
+        "age_h": 13,
+        "break": null,
+        "lang": "Python",
+        "license": "NOASSERTION",
+        "owner": "RitOnchain",
+        "owner_type": "个人",
+        "rank": 5,
+        "repo": "awesome-free-fable",
+        "seen": "首见",
+        "slogan": "本地跑免费编码 AI 的配置指南",
+        "stars": 146,
+        "tags": [],
+        "url": "https://github.com/RitOnchain/awesome-free-fable",
+        "what": "仓库描述称可在本地运行一个由编码轨迹蒸馏而来的免费编码 AI，给出 llama.cpp、VS Code 和 OpenCode 的分步配置，无需 API key。",
+        "why": "创建约 13 小时后 146 星。"
+      },
+      {
+        "age_h": 8,
+        "break": null,
+        "lang": "Rust",
+        "license": "Apache-2.0",
+        "owner": "sumjainceo",
+        "owner_type": "个人",
+        "rank": 6,
+        "repo": "bitcode",
+        "seen": "首见",
+        "slogan": "用比特币密钥加密的 Solana 代币",
+        "stars": 122,
+        "tags": [],
+        "url": "https://github.com/sumjainceo/bitcode",
+        "what": "仓库描述称把 Solana 代币加密到比特币密钥，含比特币签名发行、余额加密、以 BTC 计价的交易对和锚定比特币的记录，提供 Rust 核心、Anchor 程序和 TypeScript SDK。",
+        "why": "创建约 8 小时后 122 星。"
+      },
+      {
+        "age_h": 19,
+        "break": null,
+        "lang": "Python",
+        "license": "MIT",
+        "owner": "ds-kimi",
+        "owner_type": "个人",
+        "rank": 7,
+        "repo": "keytremor",
+        "seen": "首见",
+        "slogan": "用 MacBook 运动传感器读取击键",
+        "stars": 110,
+        "tags": [],
+        "url": "https://github.com/ds-kimi/keytremor",
+        "what": "读取 MacBook 内置加速度计和陀螺仪来推断击键，附浏览器游戏、完整评估和防御方法。",
+        "why": "创建约 19 小时后 110 星。"
+      },
+      {
+        "age_h": 12,
+        "break": null,
+        "lang": "Python",
+        "license": "MIT",
+        "owner": "DrHazemAli",
+        "owner_type": "个人",
+        "rank": 8,
+        "repo": "well-architected",
+        "seen": "首见",
+        "slogan": "关键任务软件的架构框架",
+        "stars": 91,
+        "tags": [],
+        "url": "https://github.com/DrHazemAli/well-architected",
+        "what": "面向关键任务软件的架构框架，仓库描述称包括原则、参考、决策记录、SLI 与错误预算、确定性检查、工具和防护栏。",
+        "why": "创建约 12 小时后 91 星。"
+      },
+      {
+        "age_h": 23,
+        "break": null,
+        "lang": "GLSL",
+        "license": null,
+        "owner": "gokayfem",
+        "owner_type": "个人",
+        "rank": 9,
+        "repo": "first-song",
+        "seen": "首见",
+        "slogan": "WebGL 2 实时渲染的 30 秒水下短片",
+        "stars": 65,
+        "tags": [],
+        "url": "https://github.com/gokayfem/first-song",
+        "what": "用 WebGL 2 和 GLSL 实时渲染的 30 秒水下短片。",
+        "why": "创建约 23 小时后 65 星。"
+      },
+      {
+        "age_h": 12,
+        "break": null,
+        "lang": "WGSL",
+        "license": "MIT",
+        "owner": "octopus7",
+        "owner_type": "个人",
+        "rank": 10,
+        "repo": "rustlab",
+        "seen": "首见",
+        "slogan": "基于 Rust 驱动的 AI 杂项研究",
+        "stars": 61,
+        "tags": [],
+        "url": "https://github.com/octopus7/rustlab",
+        "what": "仓库描述为韩文「러스트기반 구동 AI 잡다한 연구」，意为基于 Rust 驱动的 AI 杂项研究；具体内容未进一步核验。",
+        "why": "剔除无描述仓后按星顺延补入，创建约 12 小时后 61 星。"
+      }
+    ],
+    "rising": [
+      {
+        "break": null,
+        "gained": 3388,
+        "lang": "TypeScript",
+        "license": "AGPL-3.0",
+        "owner": "twobirdsfly",
+        "owner_type": "个人",
+        "rank": 1,
+        "repo": "Hentai-Park",
+        "seen": "续见",
+        "slogan": "跨平台成人内容聚合客户端",
+        "stars": 14863,
+        "tags": [
+          "热榜",
+          "GitStock∩Trending"
+        ],
+        "url": "https://github.com/twobirdsfly/Hentai-Park",
+        "what": "跨平台成人内容聚合客户端，支持聚合搜索、排行、阅读播放、订阅追更、离线下载和隐私保护。",
+        "why": "单日 +3,388，连续第二天上榜，比昨日 +1,651 翻倍，为本榜最大增量。"
+      },
+      {
+        "break": "破 100,000 星",
+        "gained": 1923,
+        "lang": "TypeScript",
+        "license": "Apache-2.0",
+        "owner": "heygen-com",
+        "owner_type": "组织",
+        "rank": 2,
+        "repo": "hyperframes",
+        "seen": "首见",
+        "slogan": "写 HTML 渲染 MP4 的 AI 视频编辑器",
+        "stars": 104016,
+        "tags": [
+          "热榜",
+          "GitStock∩Trending"
+        ],
+        "url": "https://github.com/heygen-com/hyperframes",
+        "what": "HeyGen 的开源 AI 视频编辑器，可编辑自有素材，也可用 Claude Code、Codex 或免费 Studio 应用制作和重做视频；写 HTML，渲染 MP4。",
+        "why": "单日 +1,923，今日首见，总星越过 100,000。"
+      },
+      {
+        "break": "破 40,000 星",
+        "gained": 1524,
+        "lang": "JavaScript",
+        "license": "NOASSERTION",
+        "owner": "mksglu",
+        "owner_type": "个人",
+        "rank": 3,
+        "repo": "context-mode",
+        "seen": "续见",
+        "slogan": "把工具输出挡在编码智能体上下文之外",
+        "stars": 40272,
+        "tags": [
+          "热榜",
+          "GitStock∩Trending"
+        ],
+        "url": "https://github.com/mksglu/context-mode",
+        "what": "本地插件，用沙箱和 SQLite 全文检索处理工具输出，减少进入编码智能体上下文的内容。",
+        "why": "单日 +1,524，昨日第 3，今日仍第 3，总星越过 40,000。"
+      },
+      {
+        "break": null,
+        "gained": 773,
+        "lang": "Go",
+        "license": "AGPL-3.0",
+        "owner": "abhinavxd",
+        "owner_type": "个人",
+        "rank": 4,
+        "repo": "libredesk",
+        "seen": "续见",
+        "slogan": "单文件自托管客服台",
+        "stars": 4920,
+        "tags": [
+          "热榜",
+          "GitStock∩Trending"
+        ],
+        "url": "https://github.com/abhinavxd/libredesk",
+        "what": "开源、自托管的客户支持台，单个二进制运行，定位为 Intercom、Zendesk、Chatwoot 的轻量替代。",
+        "why": "单日 +773，昨日第 7，今日升到第 4。"
+      },
+      {
+        "break": null,
+        "gained": 676,
+        "lang": "Python",
+        "license": "NOASSERTION",
+        "owner": "NousResearch",
+        "owner_type": "组织",
+        "rank": 5,
+        "repo": "hermes-agent",
+        "seen": "续见",
+        "slogan": "会跟着你一起长的智能体",
+        "stars": 272264,
+        "tags": [
+          "热榜",
+          "GitStock∩Trending"
+        ],
+        "url": "https://github.com/NousResearch/hermes-agent",
+        "what": "Nous Research 的智能体，仓库描述为会随使用者一起成长。",
+        "why": "单日 +676，连续在榜，总星已超过 27 万。"
+      },
+      {
+        "break": null,
+        "gained": 672,
+        "lang": "TypeScript",
+        "license": "AGPL-3.0",
+        "owner": "KeygraphHQ",
+        "owner_type": "组织",
+        "rank": 6,
+        "repo": "shannon",
+        "seen": "续见",
+        "slogan": "面向 Web 应用和 API 的 AI 渗透测试",
+        "stars": 54033,
+        "tags": [
+          "热榜",
+          "GitStock∩Trending"
+        ],
+        "url": "https://github.com/KeygraphHQ/shannon",
+        "what": "分析源代码、识别攻击路径并执行验证，用来在上线前证明漏洞存在。",
+        "why": "单日 +672，昨日第 9 为 +78，今日升到第 6，增量明显放大。"
+      },
+      {
+        "break": null,
+        "gained": 553,
+        "lang": "Rust",
+        "license": "MIT",
+        "owner": "AlexsJones",
+        "owner_type": "个人",
+        "rank": 7,
+        "repo": "llmfit",
+        "seen": "续见",
+        "slogan": "一条命令找出本机能跑的模型",
+        "stars": 40721,
+        "tags": [
+          "热榜",
+          "GitStock∩Trending"
+        ],
+        "url": "https://github.com/AlexsJones/llmfit",
+        "what": "覆盖数百个模型和供应商，一条命令找出能在本机硬件上运行的模型。",
+        "why": "单日 +553，昨日第 8，今日第 7。"
+      },
+      {
+        "break": null,
+        "gained": 500,
+        "lang": "Python",
+        "license": "NOASSERTION",
+        "owner": "Alishahryar1",
+        "owner_type": "个人",
+        "rank": 8,
+        "repo": "free-claude-code",
+        "seen": "首见",
+        "slogan": "免费额度跑多种编码智能体",
+        "stars": 79975,
+        "tags": [
+          "热榜",
+          "GitStock∩Trending"
+        ],
+        "url": "https://github.com/Alishahryar1/free-claude-code",
+        "what": "让用户在终端、应用、IDE、手机或浏览器中免费使用 Claude Code、Codex、Antigravity、VSCode、Pi、OpenCode 等多种编码工具，仓库描述称提供 13 亿以上免费 token。",
+        "why": "单日 +500，今日首见。"
+      },
+      {
+        "break": null,
+        "gained": 310,
+        "lang": "C",
+        "license": "Apache-2.0",
+        "owner": "Genymobile",
+        "owner_type": "组织",
+        "rank": 9,
+        "repo": "scrcpy",
+        "seen": "首见",
+        "slogan": "在电脑上显示并控制安卓设备",
+        "stars": 157748,
+        "tags": [
+          "热榜",
+          "GitStock∩Trending"
+        ],
+        "url": "https://github.com/Genymobile/scrcpy",
+        "what": "通过 USB 或网络在电脑上显示并控制安卓设备的老牌工具。",
+        "why": "单日 +310，今日首见；老牌工具单日增量进入前十的原因未在数据中体现。"
+      },
+      {
+        "break": null,
+        "gained": 185,
+        "lang": "Python",
+        "license": null,
+        "owner": "openai",
+        "owner_type": "组织",
+        "rank": 10,
+        "repo": "skills",
+        "seen": "首见",
+        "slogan": "Codex 的技能目录",
+        "stars": 29828,
+        "tags": [
+          "热榜",
+          "GitStock∩Trending"
+        ],
+        "url": "https://github.com/openai/skills",
+        "what": "OpenAI 为 Codex 维护的技能目录。",
+        "why": "单日 +185，今日首见。"
+      }
+    ]
+  },
+  "metrics": {
+    "finsec": 2,
+    "gh_newcomers": 10,
+    "gh_rising": 10,
+    "hard_gate": 2,
+    "home_related": "12/14",
+    "news": 11,
+    "news_detail": 11,
+    "news_detail_morning": 10,
+    "news_detail_noon": 1,
+    "news_morning": 10,
+    "news_noon": 1,
+    "papers": 2,
+    "polfin": 3,
+    "polfin_detail": 3,
+    "polfin_detail_morning": 3,
+    "polfin_detail_noon": 0,
+    "polfin_morning": 3,
+    "polfin_noon": 0
+  },
+  "news": [
+    {
+      "arch_impact": null,
+      "background": "ChatGPT 已有 computer use 能力，可以看屏幕并点击、输入。Skydive 是 OpenAI 在此基础上推出的新界面，强调实时速度和语音操作。",
+      "channel": "关注流+公开信号",
+      "detail": true,
+      "domain": "AI 产品",
+      "facts": "OpenAI 官网文章「Meet Skydive」日期为 2026 年 12 月 14 日（美国时间）。文章称 Skydive 把语言变成操作，用户可以说话或打字下达指令，速度比 ChatGPT 现有 computer use 能力快 10 倍以上；它能看到屏幕内容，在桌面应用中点击、输入和导航，也可以在屏幕上叠加图形说明正在做什么。文章称这得益于 GPT-6 模型系列在 computer use 速度、准确性和对齐上的进展。Skydive 当天在 ChatGPT macOS 桌面应用中向欧洲经济区、英国和瑞士以外的全部 Pro 用户以及全球全部 Business Premium 用户推出，Windows 版和上述地区的 Pro 用户「尽快」提供。关注流中 @viticci 2026-12-15 03:00 +08 发帖称上周看过 Skydive 演示，@danshipper 03:03 +08 称 OpenAI 刚发布 Skydive，@OpenAI 官方发布帖为 03:24 +08。",
+      "finsec": false,
+      "first_source_at": "2026-12-15T03:00:00+08:00",
+      "hard_gate": false,
+      "id": "n-20261215-01",
+      "links": [
+        {
+          "label": "OpenAI Meet Skydive",
+          "url": "https://openai.com/index/meet-skydive/"
+        },
+        {
+          "label": "X @OpenAI",
+          "url": "https://x.com/OpenAI/status/2132557293476823050"
+        }
+      ],
+      "title": "OpenAI 推出 Skydive：在 ChatGPT macOS 桌面应用中用语音或文字操作电脑，称比现有 computer use 快 10 倍以上",
+      "wave": "晨间",
+      "why": "语音实时操作电脑如果达到官方所说的速度，会把 computer use 从后台代办推向边说边看的交互方式。目前只在 macOS 桌面应用、部分付费档位开放，部分地区尚未提供，实际速度和稳定性还需用户验证。"
+    },
+    {
+      "arch_impact": null,
+      "background": "DeepSeek 的 V4.1 Flash 是面向日常和智能体任务的模型。12 月 14 日晚 DeepSeek 发布了带日期后缀的更新版本 V4.1-Flash-1214。",
+      "channel": "关注流+公开信号",
+      "detail": true,
+      "domain": "AI 产品",
+      "facts": "关注流 @Gorden_Sun 2026-12-14 19:49 +08 发帖称 DeepSeek-V4.1-Flash-1214 上线，@kimmonismus 19:51 +08 称智能体能力有明显提升。@deepseek_ai 20:28 +08 发布系列帖，称新版本已在网页、App 和 API 上线，智能体能力更强、完成任务更快，API 调用方式不变；并称「一如既往开源」，在 Hugging Face 和 ModelScope 发布。Hugging Face 模型页显示许可为 MIT。官方另一帖题为「Building towards recursive self-improvement」，称该版本强化了自身训练所需的能力，包括内核开发和框架设计，并为此建立了两个内部基准。",
+      "finsec": false,
+      "first_source_at": "2026-12-14T19:49:00+08:00",
+      "hard_gate": false,
+      "id": "n-20261215-02",
+      "links": [
+        {
+          "label": "Hugging Face 模型页",
+          "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
+        },
+        {
+          "label": "X @deepseek_ai",
+          "url": "https://x.com/deepseek_ai/status/2132452693746864478"
+        },
+        {
+          "label": "X @Gorden_Sun",
+          "url": "https://x.com/Gorden_Sun/status/2132442747911217503"
+        }
+      ],
+      "title": "DeepSeek 发布 DeepSeek-V4.1-Flash-1214，网页、App、API 上线并以 MIT 许可开源",
+      "wave": "晨间",
+      "why": "开源权重模型在智能体任务上的更新会直接影响开发者选型。官方关于递归自我改进的表述是内部基准结果，不是独立评测；第三方基准对比帖的说法也尚未独立核验。"
+    },
+    {
+      "arch_impact": null,
+      "background": "Gemini 应用此前已能代用户处理日常任务。Google 这次把智能体改成一段持续进行的对话，并加入主动提示。",
+      "channel": "关注流+公开信号",
+      "detail": true,
+      "domain": "AI 产品",
+      "facts": "Google 官方博客「Meet the new Gemini agent, built to stay steps ahead」日期为 2026 年 12 月 14 日（美国时间），作者为 Gemini 应用副总裁 Josh Woodward。博客称新的 Gemini 智能体在一段连续对话中处理任务，会主动提示收件箱里的更新、协调日程，并在后台处理杂事；用户可在 Gemini 应用中选择 Agent 标签页试用。新智能体先在美国、加拿大、澳大利亚和韩国推出，新的 Gemini Live 智能体能力在全球 70 多种语言中提供。关注流中 Gemini 应用负责人 @joshwoodward 2026-12-15 01:00 +08 发帖称当天发布，@GeminiApp 官方帖为 01:02 +08。",
+      "finsec": false,
+      "first_source_at": "2026-12-15T01:00:00+08:00",
+      "hard_gate": false,
+      "id": "n-20261215-03",
+      "links": [
+        {
+          "label": "Google 官方博客",
+          "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/"
+        },
+        {
+          "label": "X @GeminiApp",
+          "url": "https://x.com/GeminiApp/status/2132521556450701476"
+        }
+      ],
+      "title": "Google 推出新的 Gemini 智能体，任务集中在一段连续对话，先在美国、加拿大、澳大利亚和韩国上线",
+      "wave": "晨间",
+      "why": "把智能体放进持续对话，是助手类产品向主动代办靠拢的一步。首发范围不含中国大陆和多数亚洲市场，实际能力以用户体验为准。"
+    },
+    {
+      "arch_impact": null,
+      "background": "手机主屏小组件通常由应用开发者提供。Anthropic 这次让用户用自然语言描述想看的内容，由 Claude 生成小组件。",
+      "channel": "关注流+公开信号",
+      "detail": true,
+      "domain": "AI 产品",
+      "facts": "@claudeai 2026-12-15 01:52 +08 发帖称，可以用 Claude 制作主屏小组件：描述想看到的内容，例如下次会议的要点，Claude 会生成；小组件可以从已连接的应用取数据并保持更新，目前在 iOS 和 Android 上处于测试阶段。Anthropic 文章「Make your own phone widgets with Claude」日期为 2026 年 12 月 14 日，称小组件测试版面向 Pro、Max 和 Ultra 套餐，需要更新 Claude 应用；后续帖称支持 iOS 26.4 或更高版本以及 Android。",
+      "finsec": false,
+      "first_source_at": "2026-12-15T01:52:00+08:00",
+      "hard_gate": false,
+      "id": "n-20261215-04",
+      "links": [
+        {
+          "label": "Anthropic 文章",
+          "url": "https://claude.com/resources/articles/make-widgets"
+        },
+        {
+          "label": "X @claudeai",
+          "url": "https://x.com/claudeai/status/2132534213522149429"
+        }
+      ],
+      "title": "Anthropic 让用户用 Claude 制作手机主屏小组件，iOS 和 Android 测试版开放",
+      "wave": "晨间",
+      "why": "由用户自己生成界面，是把对话助手延伸到手机主屏的尝试。目前是付费档位的测试版，且对系统版本有要求。"
+    },
+    {
+      "arch_impact": null,
+      "background": "ChatGPT 中曾区分日常聊天和面向工作任务的 Work。此次合并把两者放进同一段对话。",
+      "channel": "关注流",
+      "detail": true,
+      "domain": "AI 产品",
+      "facts": "关注流中 @ChatGPT 2026-12-15 02:03 +08 发帖称，Chat 和 Work 现在是一个简化后的体验，用户可以在同一段对话里从简单提问转到建站、做幻灯片或在网页上完成任务。帖子称在 Instant 模式下，ChatGPT 可以对更复杂的任务自动使用更高推理强度，用户也可以用滑块选择思考深度，之后再切回 Instant；使用更高推理时，任何模型都可以使用 ChatGPT 内置浏览器并创建或编辑文件。OpenAI 员工 @thsottiaux 02:16 +08 称本周 Chat 和 Work 将合并。",
+      "finsec": false,
+      "first_source_at": "2026-12-15T02:03:00+08:00",
+      "hard_gate": false,
+      "id": "n-20261215-05",
+      "links": [
+        {
+          "label": "X @ChatGPT",
+          "url": "https://x.com/ChatGPT/status/2132537083780825269"
+        },
+        {
+          "label": "X @thsottiaux",
+          "url": "https://x.com/thsottiaux/status/2132540349994438860"
+        }
+      ],
+      "title": "ChatGPT 把 Chat 和 Work 合并为一个体验，复杂任务可自动使用更高推理强度",
+      "wave": "晨间",
+      "why": "入口合并会改变用户在聊天和执行任务之间切换的方式。帖子没有说明覆盖哪些套餐和地区，需以后续官方说明为准。"
+    },
+    {
+      "arch_impact": null,
+      "background": "Cloudflare 以全球网络和边缘计算服务为主。AI 智能体大量执行工作流时，对通用 CPU 算力的需求上升。",
+      "channel": "关注流+公开信号",
+      "detail": true,
+      "domain": "科技",
+      "facts": "Cloudflare 新闻稿日期为 2026 年 12 月 14 日，称公司与一家总部位于美国的领先 AI 公司达成七年期、金额超过 86 亿美元的协议。协议包括 79 亿美元的 CPU 计算基础设施合同，以及一份超过 7.5 亿美元云服务的资金池扩展承诺。新闻稿称 Cloudflare 估计未来五年网上的智能体数量将达到人类的 1000 倍，智能体工作流需要大量 CPU。客户名称未公布。关注流 @solidintel_x 2026-12-15 05:19 +08 转发该消息，@Cloudflare 官方帖为 05:23 +08。",
+      "finsec": false,
+      "first_source_at": "2026-12-15T05:19:00+08:00",
+      "hard_gate": false,
+      "id": "n-20261215-06",
+      "links": [
+        {
+          "label": "Cloudflare 新闻稿",
+          "url": "https://www.cloudflare.com/press/press-releases/2026/cloudflare-announces-86-billion-agreement-with-leading-ai-company/"
+        },
+        {
+          "label": "X @Cloudflare",
+          "url": "https://x.com/Cloudflare/status/2132587293529489645"
+        }
+      ],
+      "title": "Cloudflare 宣布与一家未具名的美国领先 AI 公司签订 86 亿美元以上、为期七年的协议",
+      "wave": "晨间",
+      "why": "这是云基础设施厂商与 AI 公司之间的大额长期算力合同，反映智能体工作流对 CPU 的需求。客户身份未披露，合同对 Cloudflare 收入的确认节奏要看后续财报。"
+    },
+    {
+      "arch_impact": null,
+      "background": "递归自我改进指 AI 系统改进自身或参与开发下一代模型。随着模型能力提高，外界一直关注实验室是否会把研发交给 AI 自主推进。",
+      "channel": "关注流+公开信号",
+      "detail": true,
+      "domain": "AI 安全",
+      "facts": "@OpenAI 2026-12-15 07:05 +08 发帖介绍文章「Preserving human understanding in the age of superintelligence」，作者署名为对齐负责人 Kai Chen 与 OpenAI，官网日期为 2026 年 12 月 14 日（美国时间）。文章列出三点做法：投入能保持和增强人类理解的研究方向；通过维持人类问责来激励理解；打算让递归自我改进处于人类指导下。文章写道「We are not pursuing full recursive self-improvement」，并称即使放慢进度、系统效率较低，只要能保住人类理解和塑造世界的能力，也是可以接受的。文章还提出，在把某种方法纳入大规模训练之前，应由一名人类研究负责人提交实验证据，并回答相关领域研究者的提问。",
+      "finsec": false,
+      "first_source_at": "2026-12-15T07:05:00+08:00",
+      "hard_gate": false,
+      "id": "n-20261215-07",
+      "links": [
+        {
+          "label": "OpenAI 文章",
+          "url": "https://openai.com/index/preserving-human-understanding/"
+        },
+        {
+          "label": "X @OpenAI",
+          "url": "https://x.com/OpenAI/status/2132612939320553826"
+        }
+      ],
+      "title": "OpenAI 发布文章称「我们不追求完全的递归自我改进」，主张把递归自我改进置于人类指导下",
+      "wave": "晨间",
+      "why": "这是头部实验室对递归自我改进边界的公开表态，与同期其他实验室强调模型参与自身训练形成对照。文章是立场说明，没有给出可核验的执行指标或时间表。"
+    },
+    {
+      "arch_impact": null,
+      "background": "FSB 第 16 中心此前被英国和欧盟指认为 2025 年 12 月针对波兰电网的网络行动的责任方。英国此次是首次公开把针对本国的攻击归因为俄罗斯国家行为。",
+      "channel": "关注流+公开信号",
+      "detail": true,
+      "domain": "其他安全",
+      "facts": "英国政府网站新闻稿「UK sanctions Russian spies behind cyber-attack on Britain」发布于 2026 年 12 月 14 日。新闻稿称，英国当天与波兰一起，把今年 6 月针对英国能源行业的攻击归因为俄罗斯 FSB 第 16 中心「几乎肯定」所为，称之为俄罗斯国家针对英国的首个已知进攻性网络攻击；同一单位被认为还对波兰电网实施过攻击。英国宣布制裁 FSB 第 16 中心。新闻稿称攻击影响有限，始终没有威胁英国能源供应，但敌对意图明显。关注流 @BBCWorld 2026-12-14 15:01 +08、@BBCBreaking 15:05 +08 报道英国首相的说法。",
+      "finsec": false,
+      "first_source_at": "2026-12-14T15:01:00+08:00",
+      "hard_gate": false,
+      "id": "n-20261215-08",
+      "links": [
+        {
+          "label": "GOV.UK 新闻稿",
+          "url": "https://www.gov.uk/government/news/uk-sanctions-russian-spies-behind-cyber-attack-on-britain"
+        },
+        {
+          "label": "X @BBCWorld",
+          "url": "https://x.com/BBCWorld/status/2132370448797073565"
+        },
+        {
+          "label": "X @BBCBreaking",
+          "url": "https://x.com/BBCBreaking/status/2132371290048614522"
+        }
+      ],
+      "title": "英国与波兰把今年 6 月针对英国能源行业的网络攻击归因为俄罗斯 FSB 第 16 中心，英国制裁该单位",
+      "wave": "晨间",
+      "why": "公开归因并配合制裁，是英国对国家级网络行动的外交回应。英方称实际影响有限，因此本条不写成能源供应受冲击；后续要看俄罗斯回应和盟友是否跟进制裁。"
+    },
+    {
+      "arch_impact": "金融架构：退休与保险机构的客户身份和账户数据是支付、年金发放和账户变更核验的基础。大量个人信息被访问后，冒用身份申请提款或变更账户的风险上升；Athene 称已对信息查询和系统访问请求加强核验，并称未发现资金损失。",
+      "background": "Athene 是 Apollo 旗下的保险和退休服务公司。Athene 在披露中称，近几个月金融服务业及服务商的网络事件增多。",
+      "channel": "关注流+公开信号",
+      "detail": true,
+      "domain": "其他安全",
+      "facts": "Athene Holding 向美国证券交易委员会提交的 8-K 报告日期为 2026 年 12 月 14 日。报告称，公司于 2026 年 12 月 9 日在部分信息技术系统中发现未授权活动，启动事件响应预案，并出于预防将部分系统下线；业务仍在正常运转，继续支付保单持有人和年金领取人的款项。公司称目前未发现事件导致公司或客户资金损失，认为未授权访问已被控制。报告称事件的完整范围和影响尚不清楚，但预计威胁行为者未经授权访问了涉及大量个人的个人信息，公司将按规定通知受影响个人和监管机构。公司首席执行官在报告中把攻击速度和规模与智能体 AI 联系起来。关注流 @business 2026-12-15 00:15 +08 报道此事，@Reuters 07:30 +08 跟进。",
+      "finsec": true,
+      "first_source_at": "2026-12-15T00:15:00+08:00",
+      "hard_gate": true,
+      "id": "n-20261215-09",
+      "links": [
+        {
+          "label": "SEC 8-K",
+          "url": "https://www.sec.gov/Archives/edgar/data/1527469/000152746926000095/ahl-20261214.htm"
+        },
+        {
+          "label": "X @business",
+          "url": "https://x.com/business/status/2132509698041528749"
+        },
+        {
+          "label": "X @Reuters",
+          "url": "https://x.com/Reuters/status/2132619177433145398"
+        }
+      ],
+      "title": "Apollo 旗下 Athene 向美国证监会披露网络事件，预计大量个人的个人信息被访问，称未发现资金损失",
+      "wave": "晨间",
+      "why": "退休和保险业务掌握大量个人财务与身份信息，事件波及人数尚未公布。公司称资金未受损失、运营未受重大影响，但个人信息被访问的范围仍在调查。"
+    },
+    {
+      "arch_impact": "金融架构：支付网关集中处理多家银行和商户的卡交易，一处失守会同时暴露多家发卡行的卡数据。手动输入卡号的线上交易依赖卡号、有效期和 CVV，这些数据泄露后，盗刷风险不只落在单一银行。",
+      "background": "Redsys 是西班牙主要的银行卡支付处理平台，大量银行和商户的线上刷卡交易经它处理。12 月 13 日前后已有安道尔银行方面指认 Redsys 与银行卡数据泄露有关，当时有帖子称 Redsys 否认。",
+      "channel": "公开信号",
+      "detail": true,
+      "domain": "其他安全",
+      "facts": "西班牙媒体 12 月 14 日晚（当地时间）报道 Redsys 确认遭网络攻击。El País 报道称，攻击影响了最多约 300 万张银行卡的数据；RTVE 报道称 Redsys 确认 11 月 30 日发生网络攻击，但称客户未受损失。报道称受影响数据包括完整卡号、有效期、CVV 和姓名，主要涉及在网上购物时手动输入卡信息的交易，时间集中在黑色星期五和网络星期一前后；Redsys 称可能受影响的卡约 50 万张，银行方面称可能达 200 万至 300 万张。Redsys 称尚未发现欺诈，并建议用户查看账户变动。X 新闻条目于 2026-12-15 07:25 +08 更新。本条未在关注流中见到。",
+      "finsec": true,
+      "first_source_at": "2026-12-15T04:38:00+08:00",
+      "hard_gate": true,
+      "id": "n-20261215-10",
+      "links": [
+        {
+          "label": "El País",
+          "url": "https://elpais.com/economia/2026-12-14/redsys-reconoce-un-ciberataque-que-habria-comprometido-los-datos-de-hasta-tres-millones-de-tarjetas-bancarias.html"
+        },
+        {
+          "label": "RTVE",
+          "url": "https://www.rtve.es/noticias/20261214/plataforma-pagos-redsys-reconoce-ciberataque-pasado-30-noviembre-pero-sin-danos-a-clientes/17357763.shtml"
+        }
+      ],
+      "title": "西班牙银行卡支付平台 Redsys 确认 11 月 30 日遭网络攻击，银行卡数据受影响，受影响卡数说法不一",
+      "wave": "晨间",
+      "why": "支付处理平台的银行卡数据泄露会影响多家银行的持卡人，卡号加 CVV 可用于线上盗刷。受影响规模存在两套说法，是否出现欺诈也只有 Redsys 的说法，需要银行后续通知来确认。"
+    },
+    {
+      "arch_impact": null,
+      "background": "韩国科学和信息通信技术部牵头一个公私合作项目「AI for All」，由 SK Telecom、KT、Kakao 牵头的三个联合体用韩国自研模型开发面向公众的 AI 智能体，定位为 ChatGPT 等外国 AI 服务的本土替代。12 月 14 日（周一）该部在首尔发布会上介绍了服务细节。",
+      "channel": "公开信号",
+      "detail": true,
+      "domain": "AI 产品",
+      "facts": "韩联社 2026 年 12 月 15 日 10:00 KST（09:00 +08）报道，三款 AI 智能体周二正式上线：SK Telecom 的 A.ll、KT 的 eeumcube（이음큐브）、Kakao 的 Dr.TalkTalk（톡톡박사）。A.ll 和 eeumcube 可以拨打或短信发送到专用号码使用，Dr.TalkTalk 直接在 KakaoTalk 里使用；部分服务也可经应用、网站或电视使用。除回答问题外，它们还能代办公共服务相关事务，例如查询和申请福利、预订 KTX 高铁票、开具公共证明。报道称，参与企业在前一天发布会上说，按内部评估，服务性能约为全球免费 AI 服务的 90%；路透（经 CNA 转载）12 月 14 日报道称，独立评测平台 Artificial Analysis 给这些底层模型的智能指数打分为 8 到 11，同期排名第一的 Anthropic 模型约为 65。政府计划明年投入 2500 亿韩元（约 1.89 亿美元），至少到 2030 年提供不限量的通用聊天和政府系统对接服务；12 月 15 日至 30 日进行 16 天公开试用，收集准确性、偏见和安全方面的反馈。项目官网 ai4all.go.kr 写明试用期为 2026 年 12 月 15 日至 12 月 30 日。X 上 @greenpark67 09:15 +08 发帖称服务当天 10 时上线；韩国科学和信息通信技术部账号 @msitmedia 10:03 +08 发帖介绍该服务；@Cointelegraph 11:19 +08 报道上线。本条未在关注流中见到。",
+      "finsec": false,
+      "first_source_at": "2026-12-15T09:00:00+08:00",
+      "hard_gate": false,
+      "id": "n-20261215-11",
+      "links": [
+        {
+          "label": "韩联社（英文）",
+          "url": "https://en.yna.co.kr/view/AEN20261215001300320"
+        },
+        {
+          "label": "모두의 AI 官网",
+          "url": "https://ai4all.go.kr/"
+        },
+        {
+          "label": "X @msitmedia",
+          "url": "https://x.com/msitmedia/status/2132657662856958335"
+        },
+        {
+          "label": "X @Cointelegraph",
+          "url": "https://x.com/Cointelegraph/status/2132677009394315715"
+        }
+      ],
+      "title": "韩国政府主导的「AI for All（모두의 AI）」上线，SK Telecom、KT、Kakao 三款基于国产模型的 AI 智能体向全民免费开放",
+      "wave": "午间",
+      "why": "这是政府出资、面向全民免费并接入公共服务的 AI 智能体，把 AI 当作类似公共基础设施的服务来推，也是韩国「AI 主权」产业政策的一部分。它的卖点在接入方式：不用装应用，打电话、发短信或在常用聊天软件里就能用，便于老年人和不熟悉应用的人使用。能力方面，官方的「约 90%」来自参与企业的内部评估，独立评测给出的分数明显更低，实际效果要看试用期的反馈。"
+    }
+  ],
+  "papers": [
+    {
+      "dair_url": "https://x.com/dair_ai/status/2132493320257675382",
+      "short": "BDRL：按测试时采样预算的分布来训练强化学习",
+      "url": "https://arxiv.org/abs/2612.18022",
+      "what": "@dair_ai 2026-12-14 23:10 +08 推荐，称来自 Microsoft。论文指出，可验证奖励强化学习（RLVR）通常优化单次成功率 pass@1，但实际系统常对同一提示采样多次，次数还随请求变化。BDRL 按指定的测试时采样预算分布，优化期望成功；预算越大，学习信号越偏向难题。摘要称，在数学推理的九组模型与基准组合中，GRPO 都提高了 pass@1，但在最大预算下解出的题比训练前更少；其中七组里至少有一个固定预算的 BDRL 策略在提高 pass@1 的同时没有损失覆盖。",
+      "why": "它说明只看首次回答成功率，可能掩盖多次采样时能解题范围缩小的问题。结果来自论文，尚未独立复核。"
+    },
+    {
+      "dair_url": "https://x.com/omarsar0/status/2132497850097643758",
+      "short": "MemCtrl：用户能否控制智能体的记忆",
+      "url": "https://arxiv.org/abs/2612.16892",
+      "what": "@omarsar0 2026-12-14 23:28 +08 介绍，@dair_ai 23:31 +08 转发。论文从真实用户与 ChatGPT 的对话中观察到，用户会明确要求删除或忽略某些信息，称为记忆控制指令；据此提出 MemCtrl 基准，评估三种情形：隐身（不存储新披露的信息）、遗忘（删除已存储的信息）、暂不使用（暂时忽略已存储的信息）。作者评测了六个记忆系统和 ChatGPT、Claude 两个产品，称没有系统能可靠执行全部三类指令，记忆效果好往往伴随控制能力弱。",
+      "why": "智能体记忆越强，用户要求它忘记时越难做到，这关系到个人数据能否按用户意愿删除。比例数字来自论文摘要和帖子转述。"
+    }
+  ],
+  "polfin": [
+    {
+      "angle": "trade",
+      "arch_impact": null,
+      "background": "美国与越南 2025 年 10 月发布互惠、公平和平衡贸易协定框架的联合声明。越南是美国的主要贸易伙伴之一，美国对越南商品的关税一直是双方谈判焦点。",
+      "channel": "关注流+公开信号",
+      "detail": true,
+      "facts": "白宫联合声明发布于 2026-12-14 20:56 UTC（2026-12-15 04:56 +08）。声明称，2026 年 12 月 14 日在佛罗里达州多拉尔，特朗普总统与越南党和国家领导人苏林确认，双方就《美利坚合众国与越南社会主义共和国互惠、公平和平衡贸易协定》的谈判达成实质结论；双方将开始各自必要的国内程序，为协定签署和生效做准备。声明末尾写明双方于 2026 年 12 月 14 日签署该联合声明。白宫事实清单称，协定一旦最终确定，越南将取消对几乎所有美国工业品和农产品出口的关税，包括乳制品以及部分车辆、医疗器械和化学品。关注流 @WhiteHouse 2026-12-15 04:29 +08 发布签署仪式帖。部分媒体称双方「签署贸易协定」，与白宫文本中「协定尚待签署生效」的表述不同。",
+      "first_source_at": "2026-12-15T04:29:00+08:00",
+      "hard_gate": false,
+      "id": "pf-20261215-01",
+      "links": [
+        {
+          "label": "白宫联合声明",
+          "url": "https://www.whitehouse.gov/briefings-statements/2026/12/joint-statement-on-an-agreement-between-the-united-states-of-america-and-the-socialist-republic-of-viet-nam-on-reciprocal-fair-and-balanced-trade/"
+        },
+        {
+          "label": "X @WhiteHouse 签署仪式",
+          "url": "https://x.com/WhiteHouse/status/2132573642374414486"
+        },
+        {
+          "label": "X @WhiteHouse 签署联合声明",
+          "url": "https://x.com/WhiteHouse/status/2132620779757916327"
+        }
+      ],
+      "title": "美国与越南在 G20 期间签署联合声明，宣布互惠贸易协定谈判达成实质结论",
+      "wave": "晨间",
+      "why": "越南对美国出口商品取消关税，会改变美国农产品和工业品进入越南市场的条件。目前签署的是宣布实质结论的联合声明，协定本身还要经过双方国内程序，具体条款以最终文本为准。"
+    },
+    {
+      "angle": "trade",
+      "arch_impact": null,
+      "background": "美国与印度自 2025 年起谈判双边贸易协定，期间美国对印度商品加征关税，谈判多次被报道接近完成。",
+      "channel": "关注流+公开信号",
+      "detail": true,
+      "facts": "美国贸易代表办公室 2026 年 12 月 14 日发布声明，称贸易代表格里尔就特朗普总统与莫迪总理宣布美印双边贸易协定达成实质结论发表声明。声明引述格里尔称，印度承诺取消或降低对所有美国工业品以及多种美国食品和农产品的关税，并承诺在未来 5 年采购 5000 亿美元的美国能源产品、飞机及零部件、科技产品和煤炭。关注流 @Polymarket 2026-12-15 03:55 +08 称特朗普宣布与印度达成贸易协议；@business 04:41 +08 引述 Bloomberg 称特朗普在 G20 告诉各国领导人他将签署与印度的贸易协定。部分媒体称双方贸易官员已签署协定，官方声明的措辞是「宣布达成实质结论」。",
+      "first_source_at": "2026-12-15T03:55:00+08:00",
+      "hard_gate": false,
+      "id": "pf-20261215-02",
+      "links": [
+        {
+          "label": "USTR 声明",
+          "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/ambassador-greer-issues-statement-us-india-bilateral-trade-agreement"
+        },
+        {
+          "label": "X @Polymarket",
+          "url": "https://x.com/Polymarket/status/2132565129946415506"
+        },
+        {
+          "label": "X @business",
+          "url": "https://x.com/business/status/2132576623966802431"
+        }
+      ],
+      "title": "美国贸易代表称美印双边贸易协定达成实质结论，印度承诺降低或取消关税并在五年内采购 5000 亿美元美国商品",
+      "wave": "晨间",
+      "why": "如果按官方声明落实，印度市场对美国工业品和农产品的准入会明显扩大，5000 亿美元采购承诺涉及能源、航空和科技产品。声明没有给出关税降幅和生效时间，签署和生效仍需看后续文本。"
+    },
+    {
+      "angle": "regulation",
+      "arch_impact": null,
+      "background": "第三方 AI 助手接入大型即时通讯平台，涉及平台是否对竞争者开放接口。英国竞争与市场管理局近期对 Meta 在 WhatsApp 上的做法展开调查。",
+      "channel": "关注流",
+      "detail": true,
+      "facts": "关注流 @business 2026-12-15 04:55 +08 引述 Bloomberg 报道称，英国反垄断监管机构在一项临时命令中表示，Meta 必须允许竞争对手的 AI 智能体使用其通讯平台 WhatsApp；该命令发布于监管机构开启滥用支配地位调查后不到一周。报道链接标题为「Meta ordered to allow AI rivals access to WhatsApp by UK」。本次采集未取得监管机构原文，命令的具体条件和期限以原文为准。",
+      "first_source_at": "2026-12-15T04:55:00+08:00",
+      "hard_gate": false,
+      "id": "pf-20261215-03",
+      "links": [
+        {
+          "label": "X @business",
+          "url": "https://x.com/business/status/2132580145441460618"
+        }
+      ],
+      "title": "英国竞争监管机构发布临时命令，要求 Meta 允许竞争对手的 AI 智能体使用 WhatsApp",
+      "wave": "晨间",
+      "why": "临时命令如果维持，会直接影响第三方 AI 助手能否在 WhatsApp 上提供服务，也会影响平台对 AI 入口的控制。这是临时措施，不是最终裁决。"
+    }
+  ],
+  "schema": "qianji.briefing.daily.v1",
+  "sources": [
+    "openai.com",
+    "x.com",
+    "huggingface.co",
+    "blog.google",
+    "claude.com",
+    "cloudflare.com",
+    "gov.uk",
+    "sec.gov",
+    "elpais.com",
+    "rtve.es",
+    "whitehouse.gov",
+    "ustr.gov",
+    "DAIR.AI",
+    "GitStock",
+    "GitHub Trending",
+    "en.yna.co.kr",
+    "ai4all.go.kr"
+  ],
+  "summary": "AI 产品：OpenAI 12 月 15 日凌晨推出 Skydive，在 ChatGPT macOS 桌面应用里用语音或文字操作电脑，称速度比现有 computer use 快 10 倍以上，先向欧洲经济区、英国、瑞士以外的 Pro 用户和全球 Business Premium 用户开放。DeepSeek 12 月 14 日晚发布 DeepSeek-V4.1-Flash-1214，已在网页、App 和 API 上线，并以 MIT 许可在 Hugging Face 和 ModelScope 开源，官方称智能体能力明显增强，同时发布了面向自身训练所需能力的内部评测。Google 推出新的 Gemini 智能体，把任务放进一段连续对话并主动提示，先在美国、加拿大、澳大利亚和韩国上线；Anthropic 让用户用 Claude 制作手机主屏小组件，处于测试阶段。AI 安全：OpenAI 12 月 15 日早发布文章，称「我们不追求完全的递归自我改进」，主张把递归自我改进置于人类指导下。安全：英国与波兰把今年 6 月针对英国能源行业的网络攻击归因为俄罗斯 FSB 第 16 中心并制裁该单位，英方称影响有限、未威胁能源供应；西班牙银行卡支付平台 Redsys 确认 11 月 30 日遭网络攻击，银行卡号、有效期和 CVV 等数据受影响，Redsys 称约 50 万张卡，银行方面称可达 200 万至 300 万张；Apollo 旗下退休服务公司 Athene 向美国证监会披露，12 月 9 日发现未授权活动，预计大量个人的个人信息被访问，称未发现公司或客户资金损失。政治金融：美国与越南在 G20 期间签署联合声明，宣布互惠贸易协定谈判达成实质结论，协定尚待双方完成国内程序后签署生效；美国贸易代表办公室称特朗普与莫迪宣布美印双边贸易协定达成实质结论，印度承诺降低或取消对所有美国工业品的关税，并在 5 年内采购 5000 亿美元美国商品。 午间增量：韩国政府主导的「AI for All（모두의 AI）」12 月 15 日 10:00 KST（09:00 +08）上线，SK Telecom、KT、Kakao 三款基于国产模型的 AI 智能体向全民免费开放，可经电话、短信、KakaoTalk 等使用，并代办福利申请、KTX 订票、公共证明开具等事务。政治金融午间本波无入选。",
+  "timezone": "Asia/Shanghai",
+  "updated_at": "2026-12-15T12:56:32+08:00",
+  "wave": "午间"
+}
