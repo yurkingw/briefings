@@ -1,0 +1,1093 @@
+{
+  "date": "2026-12-17",
+  "github": {
+    "meta": {
+      "archive": "missing_no_gcp",
+      "gitstock_date": "2026-12-16",
+      "gitstock_ok": true,
+      "intersect": "GitStock∩Trending 12",
+      "newcomers_note": "取 2026-12-16 至 2026-12-17 新建且星数大于 2 的仓，检索 3 页，过滤后 297 仓，脚本跳过 3 个垃圾或 warez 仓；保留 10 条。",
+      "note": "GH Archive 无 GCP，缺源跳过。",
+      "rising_newcomer_overlap": 0,
+      "trending_note": "GitStock 2026-12-17 日榜尚未发布（404），涨星以 GitStock 2026-12-16 日榜对照当日 GitHub Trending 日榜，按单日涨星数排序。",
+      "trending_ok": true
+    },
+    "newcomers": [
+      {
+        "age_h": 22,
+        "break": null,
+        "lang": "Python",
+        "license": "Apache-2.0",
+        "owner": "naklecha",
+        "owner_type": "个人",
+        "rank": 1,
+        "repo": "caramel-2",
+        "seen": "首见",
+        "slogan": "能在 MacBook 上离线运行的语音合成模型",
+        "stars": 440,
+        "tags": [],
+        "url": "https://github.com/naklecha/caramel-2",
+        "what": "Caramel-2 是 11 亿参数的文本转语音模型，README 称可在 Apple Silicon Mac 上离线运行，提供两个英语声音，可免费商用。",
+        "why": "新建仓中星数最高，创建约 22 小时后 440 星。"
+      },
+      {
+        "age_h": 10,
+        "break": null,
+        "lang": "Python",
+        "license": "MIT",
+        "owner": "TiElixir",
+        "owner_type": "个人",
+        "rank": 2,
+        "repo": "blender-anything",
+        "seen": "首见",
+        "slogan": "手机拍一段，按真实尺寸重建到 Blender",
+        "stars": 241,
+        "tags": [],
+        "url": "https://github.com/TiElixir/blender-anything",
+        "what": "智能体技能：给编码智能体一段手机拍摄的真实场所视频，它推算相机位置、测量场景并在 Blender 中按米重建，匹配光照，并标明哪些是测量、哪些是推测。",
+        "why": "创建约 10 小时后 241 星。"
+      },
+      {
+        "age_h": 14,
+        "break": null,
+        "lang": "Java",
+        "license": "MIT",
+        "owner": "huizhi-ai",
+        "owner_type": "组织",
+        "rank": 3,
+        "repo": "AI-IAM",
+        "seen": "首见",
+        "slogan": "面向人和 AI 智能体的企业身份与网关治理",
+        "stars": 229,
+        "tags": [],
+        "url": "https://github.com/huizhi-ai/AI-IAM",
+        "what": "面向人和 AI 智能体的企业身份、RBAC 与网关治理，仓库描述列出 OIDC/JWT、令牌交换、APISIX 与 MCP 网关等。",
+        "why": "创建约 14 小时后 229 星。"
+      },
+      {
+        "age_h": null,
+        "break": null,
+        "lang": "",
+        "license": null,
+        "owner": "Send-from-my-Claude",
+        "owner_type": "个人",
+        "rank": 4,
+        "repo": "AI-book",
+        "seen": "首见",
+        "slogan": "线性代数与高等数学自学教材 PDF 合集",
+        "stars": 169,
+        "tags": [],
+        "url": "https://github.com/Send-from-my-Claude/AI-book",
+        "what": "仓库无描述和 README；文件列表为多份中文 PDF，包括线性代数自学教材及其化学、机械、经济学专业版，以及高等数学上下册。",
+        "why": "新建后 169 星；补充信息受限流影响，创建时长未取得。"
+      },
+      {
+        "age_h": 5,
+        "break": null,
+        "lang": "",
+        "license": "MIT",
+        "owner": "DeadInternetStudios",
+        "owner_type": "个人",
+        "rank": 5,
+        "repo": "dead-internet-skills",
+        "seen": "首见",
+        "slogan": "Dead Internet Studios 的智能体技能索引",
+        "stars": 146,
+        "tags": [],
+        "url": "https://github.com/DeadInternetStudios/dead-internet-skills",
+        "what": "Dead Internet Studios 的技能索引仓库，README 列出 100x Engineer（把提示变成形式化验证的代码）和 Unslop Godot（查找 Godot 4 中损坏的脚本和场景连接）等技能。",
+        "why": "创建约 5 小时后 146 星。"
+      },
+      {
+        "age_h": null,
+        "break": null,
+        "lang": "HLSL",
+        "license": null,
+        "owner": "fablinoo",
+        "owner_type": "个人",
+        "rank": 6,
+        "repo": "kelvaroq",
+        "seen": "首见",
+        "slogan": "Kelvaroq 引擎与启动器源码",
+        "stars": 121,
+        "tags": [],
+        "url": "https://github.com/fablinoo/kelvaroq",
+        "what": "仓库描述为 Kelvaroq engine and launcher sources（0.3.1-test.46，GPL-3.0）。",
+        "why": "新建后 121 星；补充信息受限流影响，创建时长未取得。"
+      },
+      {
+        "age_h": 9,
+        "break": null,
+        "lang": "JavaScript",
+        "license": "MIT",
+        "owner": "SirilLM",
+        "owner_type": "组织",
+        "rank": 7,
+        "repo": "siri-llm",
+        "seen": "首见",
+        "slogan": "把 Siri 的问答和画图换成自己的大模型",
+        "stars": 116,
+        "tags": [],
+        "url": "https://github.com/SirilLM/siri-llm",
+        "what": "仓库描述为「Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型」。",
+        "why": "创建约 9 小时后 116 星。"
+      },
+      {
+        "age_h": 20,
+        "break": null,
+        "lang": "",
+        "license": null,
+        "owner": "deonmenezes",
+        "owner_type": "个人",
+        "rank": 8,
+        "repo": "hinge-skillAll",
+        "seen": "首见",
+        "slogan": "用自己口吻写 Hinge 评论和回复的技能",
+        "stars": 110,
+        "tags": [],
+        "url": "https://github.com/deonmenezes/hinge-skillAll",
+        "what": "面向 Claude Code 和 Codex 的 Hinge 写作技能，仓库描述称可用自己的口吻起草个性化评论和回复。",
+        "why": "创建约 20 小时后 110 星。"
+      },
+      {
+        "age_h": 13,
+        "break": null,
+        "lang": "Swift",
+        "license": "Apache-2.0",
+        "owner": "DanielOu1208",
+        "owner_type": "个人",
+        "rank": 9,
+        "repo": "stardive",
+        "seen": "首见",
+        "slogan": "在 iPhone 本机实时操作手机的语音智能体",
+        "stars": 104,
+        "tags": [],
+        "url": "https://github.com/DanielOu1208/stardive",
+        "what": "语音驱动、在手机上运行并实时操作 iPhone 的智能体。",
+        "why": "创建约 13 小时后 104 星。"
+      },
+      {
+        "age_h": 12,
+        "break": null,
+        "lang": "C++",
+        "license": "MIT",
+        "owner": "witnesstodark",
+        "owner_type": "个人",
+        "rank": 10,
+        "repo": "broken-sky",
+        "seen": "首见",
+        "slogan": "用 AI 智能体在虚幻引擎 5.9 中做的在线 MMO",
+        "stars": 102,
+        "tags": [],
+        "url": "https://github.com/witnesstodark/broken-sky",
+        "what": "World of Oldcraft: The Broken Sky，仓库描述称为在虚幻引擎 5.9 中用 AI 智能体构建的在线 MMO，可供游玩、拆解和扩展。",
+        "why": "创建约 12 小时后 102 星。"
+      }
+    ],
+    "rising": [
+      {
+        "break": null,
+        "gained": 2615,
+        "lang": "Python",
+        "license": "Apache-2.0",
+        "owner": "BitterSecurity",
+        "owner_type": "组织",
+        "rank": 1,
+        "repo": "Decepticon",
+        "seen": "续见",
+        "slogan": "红队用的自主黑客智能体",
+        "stars": 17840,
+        "tags": [
+          "热榜",
+          "GitStock∩Trending"
+        ],
+        "url": "https://github.com/BitterSecurity/Decepticon",
+        "what": "面向红队的自主黑客智能体，仓库描述为 Autonomous Hacking Agent for Red Team。",
+        "why": "单日 +2,615，为本榜最大增量，昨日第 3 为 +1,689，今日升到第 1。"
+      },
+      {
+        "break": null,
+        "gained": 2126,
+        "lang": "TypeScript",
+        "license": null,
+        "owner": "heygen-com",
+        "owner_type": "组织",
+        "rank": 2,
+        "repo": "hyperframes",
+        "seen": "续见",
+        "slogan": "写 HTML 渲染 MP4 的 AI 视频编辑器",
+        "stars": 108489,
+        "tags": [
+          "热榜",
+          "GitStock∩Trending"
+        ],
+        "url": "https://github.com/heygen-com/hyperframes",
+        "what": "HeyGen 的开源 AI 视频编辑器，可编辑自有素材，也可用 Claude Code、Codex 或免费 Studio 应用制作和重做视频；写 HTML，渲染 MP4。",
+        "why": "单日 +2,126，昨日榜首，今日第 2。"
+      },
+      {
+        "break": null,
+        "gained": 1313,
+        "lang": "Shell",
+        "license": "MIT",
+        "owner": "mattpocock",
+        "owner_type": "个人",
+        "rank": 3,
+        "repo": "skills",
+        "seen": "续见",
+        "slogan": "工程师自己的智能体技能集",
+        "stars": 349529,
+        "tags": [
+          "热榜",
+          "GitStock∩Trending"
+        ],
+        "url": "https://github.com/mattpocock/skills",
+        "what": "Matt Pocock 公开的智能体技能集，仓库描述为 Skills for Real Engineers，来自他的 .agents 目录。",
+        "why": "单日 +1,313，昨日第 5，今日第 3，总星接近 35 万。"
+      },
+      {
+        "break": null,
+        "gained": 1040,
+        "lang": "Rust",
+        "license": null,
+        "owner": "horizon-rust",
+        "owner_type": "组织",
+        "rank": 4,
+        "repo": "horizon",
+        "seen": "续见",
+        "slogan": "用 Rust 重写的 Minecraft 26.3",
+        "stars": 14788,
+        "tags": [
+          "热榜",
+          "GitStock∩Trending"
+        ],
+        "url": "https://github.com/horizon-rust/horizon",
+        "what": "仓库描述为用 Rust 重写的 Minecraft 26.3。",
+        "why": "单日 +1,040，连续在榜，昨日第 4。"
+      },
+      {
+        "break": null,
+        "gained": 899,
+        "lang": "HTML",
+        "license": "MIT",
+        "owner": "shanraisshan",
+        "owner_type": "个人",
+        "rank": 5,
+        "repo": "claude-code-best-practice",
+        "seen": "首见",
+        "slogan": "从氛围编程到智能体工程的 Claude Code 实践",
+        "stars": 71217,
+        "tags": [
+          "热榜",
+          "GitStock∩Trending"
+        ],
+        "url": "https://github.com/shanraisshan/claude-code-best-practice",
+        "what": "Claude Code 使用实践合集，仓库描述为 from vibe coding to agentic engineering - practice makes claude perfect。",
+        "why": "单日 +899，今日首见进入前十。"
+      },
+      {
+        "break": "破 2,000 星",
+        "gained": 830,
+        "lang": "Rust",
+        "license": "MIT",
+        "owner": "danieldaeschle",
+        "owner_type": "个人",
+        "rank": 6,
+        "repo": "rusty-teams",
+        "seen": "续见",
+        "slogan": "快速的原生 Microsoft Teams 聊天客户端",
+        "stars": 2569,
+        "tags": [
+          "热榜",
+          "GitStock∩Trending"
+        ],
+        "url": "https://github.com/danieldaeschle/rusty-teams",
+        "what": "用 Rust 编写的原生 Microsoft Teams 聊天客户端，仓库描述强调快速。",
+        "why": "单日 +830，连续在榜，昨日第 8，总星越过 2,000。"
+      },
+      {
+        "break": "破 10,000 星",
+        "gained": 621,
+        "lang": "JavaScript",
+        "license": null,
+        "owner": "openai",
+        "owner_type": "组织",
+        "rank": 7,
+        "repo": "plugins",
+        "seen": "续见",
+        "slogan": "OpenAI 插件目录",
+        "stars": 10033,
+        "tags": [
+          "热榜",
+          "GitStock∩Trending"
+        ],
+        "url": "https://github.com/openai/plugins",
+        "what": "OpenAI 的插件仓库，仓库描述为 OpenAI Plugins。",
+        "why": "单日 +621，连续在榜，昨日第 10，总星越过 10,000。"
+      },
+      {
+        "break": null,
+        "gained": 521,
+        "lang": "C#",
+        "license": "MIT",
+        "owner": "Zaneris",
+        "owner_type": "个人",
+        "rank": 8,
+        "repo": "passenger",
+        "seen": "首见",
+        "slogan": "用 Avalonia 构建的跨平台 C#/.NET 开源 IDE",
+        "stars": 1867,
+        "tags": [
+          "热榜",
+          "GitStock∩Trending"
+        ],
+        "url": "https://github.com/Zaneris/passenger",
+        "what": "面向 Windows、macOS 和 Linux 的开源 C# 与 .NET IDE，基于 Avalonia，含 Roslyn 编辑器、自带调试器和热重载、CPU 与内存分析器、Avalonia 与 WPF 的 XAML 工具，以及面向编码智能体的 MCP 服务器。",
+        "why": "单日 +521，今日首见进入前十。"
+      },
+      {
+        "break": null,
+        "gained": 170,
+        "lang": "Python",
+        "license": null,
+        "owner": "jamwithai",
+        "owner_type": "组织",
+        "rank": 9,
+        "repo": "production-agentic-rag-course",
+        "seen": "首见",
+        "slogan": "从零动手搭建生产级 RAG 系统的课程",
+        "stars": 10874,
+        "tags": [
+          "热榜",
+          "GitStock∩Trending"
+        ],
+        "url": "https://github.com/jamwithai/production-agentic-rag-course",
+        "what": "面向学习者的生产级 RAG（检索增强生成）课程，README 称第一阶段为 arXiv 论文检索助手，使用 FastAPI、OpenSearch 和 Docker。",
+        "why": "单日 +170，今日首见进入前十。"
+      },
+      {
+        "break": null,
+        "gained": 124,
+        "lang": "Go",
+        "license": null,
+        "owner": "gofiber",
+        "owner_type": "组织",
+        "rank": 10,
+        "repo": "fiber",
+        "seen": "首见",
+        "slogan": "受 Express 启发的 Go Web 框架",
+        "stars": 40651,
+        "tags": [
+          "热榜",
+          "GitStock∩Trending"
+        ],
+        "url": "https://github.com/gofiber/fiber",
+        "what": "用 Go 编写、受 Express 启发的 Web 框架。",
+        "why": "单日 +124，今日首见进入前十。"
+      }
+    ]
+  },
+  "metrics": {
+    "finsec": 1,
+    "gh_newcomers": 10,
+    "gh_rising": 10,
+    "hard_gate": 1,
+    "home_related": "22/22",
+    "news": 16,
+    "news_detail": 13,
+    "news_detail_morning": 10,
+    "news_detail_noon": 3,
+    "news_morning": 13,
+    "news_noon": 3,
+    "papers": 2,
+    "polfin": 6,
+    "polfin_detail": 6,
+    "polfin_detail_morning": 4,
+    "polfin_detail_noon": 2,
+    "polfin_morning": 4,
+    "polfin_noon": 2
+  },
+  "news": [
+    {
+      "arch_impact": null,
+      "background": "Gemini Live 是 Google 面向实时语音对话的模型和产品线。全双工指模型可以同时听和说，用户可以随时插话，不必等对方说完。",
+      "channel": "关注流+公开信号",
+      "detail": true,
+      "domain": "AI 产品",
+      "facts": "关注流中 @Google 2026-12-17 04:02 +08 发帖介绍 Gemini Live Duplex 1，称这是 Google 首个能同时看、听、说的全双工模型，与升级后的实时语音模型 Gemini Live 1（支持 70 多种语言）一同发布，两者在 Artificial Analysis 的语音对语音指数上分别排名第 1 和第 3。@sundarpichai 同刻发帖称，Gemini Live 1 面向生产环境语音智能体，语音更自然，多语言任务完成率更高（Tau-Bench 3.0 Voice 为 88%），并将进入 Gemini 应用的 Gemini Live，可在通话中处理任务、挂断后继续完成；Live Duplex 1 支持边想边说、自然打断，以及共享实时摄像头或屏幕。@GoogleDeepMind、@GoogleAIStudio、@OfficialLoganK 也在 04:02 +08 发布。",
+      "finsec": false,
+      "first_source_at": "2026-12-17T04:02:00+08:00",
+      "hard_gate": false,
+      "id": "n-20261217-01",
+      "links": [
+        {
+          "label": "X @Google",
+          "url": "https://x.com/Google/status/2133291707957416059"
+        },
+        {
+          "label": "X @sundarpichai",
+          "url": "https://x.com/sundarpichai/status/2133291624889458987"
+        },
+        {
+          "label": "X @GoogleDeepMind",
+          "url": "https://x.com/GoogleDeepMind/status/2133291643482599751"
+        }
+      ],
+      "title": "Google 发布 Gemini Live Duplex 1 全双工实时模型和 Gemini Live 1 语音模型，称两者在 Artificial Analysis 语音对语音指数上分列第 1 和第 3",
+      "wave": "晨间",
+      "why": "Google 在同一天推出面向实时语音的两个模型，并把全双工交互和摄像头、屏幕共享放进 Live 系列。排名来自 Google 引用的第三方指数，实际体验仍需独立评测。"
+    },
+    {
+      "arch_impact": null,
+      "background": "Muse 是 Meta 的 AI 创作产品。Meta 的 AI 负责人此前多次围绕 Muse 系列模型发布动态。",
+      "channel": "关注流+公开信号",
+      "detail": true,
+      "domain": "AI 产品",
+      "facts": "@finkd（Meta 首席执行官扎克伯格）2026-12-17 06:00 +08 发帖介绍 Muse Video 2 和 Muse Image 2，称在更长内容和多轮生成、编辑上有重大进步，当天开始在 Muse 和 Meta API 中推出；该帖在关注流中以 @Scobleizer 转推出现。关注流 @alexandr_wang 06:01 +08、@AIatMeta 06:08 +08 发布。@AIatMeta 称 Muse Video 2 支持多镜头生成、视频续写和用自然语言进行视频到视频编辑，并同步生成音频；Muse Image 2 提升文生图真实感、单图编辑和多轮身份保持。Meta 研究博客页面标注日期为 2026 年 12 月 16 日（美国时间）。",
+      "finsec": false,
+      "first_source_at": "2026-12-17T06:00:00+08:00",
+      "hard_gate": false,
+      "id": "n-20261217-02",
+      "links": [
+        {
+          "label": "Meta 研究博客",
+          "url": "https://research.meta.ai/blog/muse-video2-and-image2"
+        },
+        {
+          "label": "X @finkd",
+          "url": "https://x.com/finkd/status/2133321305361613137"
+        },
+        {
+          "label": "X @AIatMeta",
+          "url": "https://x.com/AIatMeta/status/2133323393197887676"
+        }
+      ],
+      "title": "Meta 发布 Muse Video 2 与 Muse Image 2，支持多镜头生成、视频续写和自然语言视频编辑，并同步生成音频",
+      "wave": "晨间",
+      "why": "Meta 把视频和图像模型一起升级，重点放在多镜头、续写和编辑这类连续创作流程，并面向 Muse 应用和 API 推出。模型的实际排名说法来自第三方平台和合作方帖子，需以独立评测为准。"
+    },
+    {
+      "arch_impact": null,
+      "background": "Claude for Microsoft 365 是 Anthropic 在 Office 应用中的 Claude 集成，此前已有 Excel、PowerPoint 和 Word 版本。",
+      "channel": "关注流+公开信号",
+      "detail": true,
+      "domain": "AI 产品",
+      "facts": "关注流 @claudeai 2026-12-17 01:14 +08 发帖称 Claude for Outlook 现已全面可用，与 Claude for Excel、PowerPoint 和 Word 一起面向所有付费方案；同时 Word 新增修订（redlining）能力，PowerPoint 做幻灯片更快。该帖约 106 万次曝光。Anthropic 文章《Advancing Claude for Microsoft 365》标注日期 2026 年 12 月 16 日，称在 Outlook 中可对不符合个人写作风格的草稿给出反馈并保存；Word 的修订改动会集中列出供接受或拒绝；PowerPoint 更擅长遵循公司模板并同时处理多张幻灯片。",
+      "finsec": false,
+      "first_source_at": "2026-12-17T01:14:00+08:00",
+      "hard_gate": false,
+      "id": "n-20261217-03",
+      "links": [
+        {
+          "label": "Anthropic 文章",
+          "url": "https://claude.com/resources/articles/claude-for-microsoft-365-enterprise"
+        },
+        {
+          "label": "X @claudeai",
+          "url": "https://x.com/claudeai/status/2133249367868092649"
+        }
+      ],
+      "title": "Anthropic 宣布 Claude for Outlook 全面可用，面向所有付费方案，同时改版 Word 修订和 PowerPoint 做幻灯片",
+      "wave": "晨间",
+      "why": "Claude 在 Microsoft 365 中的覆盖从文档、表格和幻灯片扩展到邮件，面向企业办公场景。属于产品功能发布，影响取决于企业实际采用。"
+    },
+    {
+      "arch_impact": null,
+      "background": "Google 的 Fairwind Program 是面向可信合作方的网络防御计划。AI 网络安全模型既能帮助防守方找漏洞，也可能被攻击者利用，属于两用能力。",
+      "channel": "关注流+公开信号",
+      "detail": true,
+      "domain": "AI 安全",
+      "facts": "关注流中 @sundarpichai、@Google、@GoogleDeepMind 2026-12-17 00:01 +08 发布 Gemini Titanium，称其为 Google 新的前沿网络安全模型。@sundarpichai 称它覆盖漏洞发现、利用、渗透测试、修补、恶意软件逆向、安全运营和 AI 红队七类能力，在 ExploitBench PLUS 上为 63.5%，在 CWE-bench v2 修补漏洞上 pass@1 为 77.1%。Google 博客称，Titanium 通过新的 Fairwind Beacon 层级向经批准的合作方开放，该层级需要额外审核并采用最严格的安全控制，面向关键基础设施运营方、盟友政府和经授权的红队与安全研究机构；早期测试中，五家安全研究机构在 48 小时内用 Titanium 发现并报告了互联网关键系统上 100 多个零日漏洞，均在走负责任披露流程。博客标注发布时间为 2026-12-16 16:00 UTC（2026-12-17 00:00 +08）。",
+      "finsec": false,
+      "first_source_at": "2026-12-17T00:00:00+08:00",
+      "hard_gate": false,
+      "id": "n-20261217-04",
+      "links": [
+        {
+          "label": "Google 博客",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+        },
+        {
+          "label": "X @Google",
+          "url": "https://x.com/Google/status/2133231118652473750"
+        },
+        {
+          "label": "X @sundarpichai",
+          "url": "https://x.com/sundarpichai/status/2133230996388827377"
+        }
+      ],
+      "title": "Google 发布前沿网络安全模型 Gemini Titanium，仅向通过额外审核的 Fairwind Beacon 合作方开放，称早期测试者用它发现并报告了 100 多个零日漏洞",
+      "wave": "晨间",
+      "why": "Google 把网络安全专用前沿模型放在更严格审核的合作方层级中开放，说明前沿实验室在两用网络能力上选择限制访问。零日数量和基准成绩来自 Google 与测试者，尚未独立核验。"
+    },
+    {
+      "arch_impact": null,
+      "background": "美国联邦层面对前沿 AI 的统一监管有限，州检察长可以通过诉讼推动安全要求。",
+      "channel": "关注流+公开信号",
+      "detail": true,
+      "domain": "AI 安全",
+      "facts": "公开信号中 @axios 2026-12-16 20:06 +08 报道多州起诉 OpenAI、Anthropic 等实验室，要求停止前沿 AI 开发；关注流 @Polymarket 21:12 +08、@AP 21:34 +08 跟进。罗得岛总检察长办公室新闻稿（标注 2026 年 12 月 16 日发布）称，罗得岛、肯塔基、新墨西哥和新罕布什尔四州总检察长在罗得岛联邦地区法院提起联邦诉讼，要求独立安全监督，并在企业证明系统足够安全之前停止继续训练和发布新的高风险 AI；被告包括 Alphabet、Anthropic、Google、OpenAI、Meta、SpaceX 相关实体，以及中国公司阿里巴巴、DeepSeek、月之暗面和 Z.ai。CBS 报道（发布 11:11 EST，即 2026-12-17 00:11 +08）称 OpenAI 和 Anthropic 已回应，Anthropic 表示认同需要强有力的政府监督和独立评估，但不同意诉状中的说法。",
+      "finsec": false,
+      "first_source_at": "2026-12-16T20:06:00+08:00",
+      "hard_gate": false,
+      "id": "n-20261217-05",
+      "links": [
+        {
+          "label": "罗得岛总检察长新闻稿",
+          "url": "https://riag.ri.gov/press-releases/attorney-general-neronha-bipartisan-coalition-sue-ai-companies-seeking-independent"
+        },
+        {
+          "label": "CBS News",
+          "url": "https://www.cbsnews.com/news/states-sue-ai-companies-high-risk-ai-openai-anthropic-google/"
+        },
+        {
+          "label": "X @axios",
+          "url": "https://x.com/axios/status/2133171835596337372"
+        },
+        {
+          "label": "X @AP",
+          "url": "https://x.com/AP/status/2133193967655154138"
+        }
+      ],
+      "title": "罗得岛、肯塔基、新墨西哥、新罕布什尔四州总检察长起诉 OpenAI、Anthropic、Google、Meta、SpaceX 及多家中国 AI 公司，要求暂停高风险 AI 的训练和发布直至建立独立安全监督",
+      "wave": "晨间",
+      "why": "这是州级执法机构直接要求法院限制高风险 AI 训练和发布的诉讼，并同时起诉美国和中国公司。诉讼能否获得禁令、以及是否会影响模型发布节奏，要看法院后续审理。"
+    },
+    {
+      "arch_impact": null,
+      "background": "美国《儿童在线隐私保护法》（COPPA）要求面向儿童收集个人信息前取得家长同意。Google 上月宣布，关闭 K-12 学生账号 AI 功能的学校将无法继续使用 Google 搜索，引发反对。",
+      "channel": "关注流+公开信号",
+      "detail": true,
+      "domain": "AI 安全",
+      "facts": "关注流 @solidintel_x 2026-12-17 00:01 +08 转述，FTC 官员称 Google 将支付 10 亿美元，和解涉及 AI 和儿童数据，并让学校可以选择不带 AI 模式的搜索。关注流 @nytimes 01:48 +08、@AP 01:46 +08、@WhiteHouse 02:05 +08、@TheRundownAI 02:14 +08 跟进。The Verge（发布 2026-12-16 18:20 UTC，即 2026-12-17 02:20 +08）报道，Google 教育业务负责人在博客中表示，将很快允许学校管理员选择没有 AI Overviews、AI Mode 或 Lens 的搜索版本，家长也可为孩子的账号获得类似选项；据路透社援引一名未具名 FTC 官员，和解金额为 10 亿美元，涉及 COPPA 违规和在未经家长同意的情况下向未成年人推出 AI 的指控，FTC 在博客中确认了金额。",
+      "finsec": false,
+      "first_source_at": "2026-12-17T00:01:00+08:00",
+      "hard_gate": false,
+      "id": "n-20261217-06",
+      "links": [
+        {
+          "label": "The Verge",
+          "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc"
+        },
+        {
+          "label": "X @nytimes",
+          "url": "https://x.com/nytimes/status/2133258067508646242"
+        },
+        {
+          "label": "X @WhiteHouse",
+          "url": "https://x.com/WhiteHouse/status/2133262367945540086"
+        }
+      ],
+      "title": "Google 与美国联邦贸易委员会就儿童隐私和向未成年人推出 AI 功能达成和解，将支付 10 亿美元，并允许学校和家长选择不带 AI 功能的搜索",
+      "wave": "晨间",
+      "why": "这被称为迄今最大的 COPPA 和解，且和解直接改变了学校场景中 AI 功能与搜索的绑定方式。对其他面向未成年人的 AI 产品，这笔和解提供了监管参照。"
+    },
+    {
+      "arch_impact": null,
+      "background": "Cisco Secure Firewall ASA 和 FTD 是企业常用的防火墙和 VPN 设备。CISA 的已知被利用漏洞（KEV）目录列出已被在野利用、需优先修补的漏洞。",
+      "channel": "关注流+公开信号",
+      "detail": true,
+      "domain": "其他安全",
+      "facts": "关注流 @TheHackersNews 2026-12-17 02:52 +08 报道，黑客正在利用 Cisco ASA 和 FTD 防火墙中最高危（CVSS 10.0）的 VPN 漏洞，无需登录即可远程以 root 执行代码。The Hacker News 称该漏洞位于开启远程访问 VPN 时运行的 VPN Web 服务器，Cisco 表示 11 月已知晓攻击；修复自 9 月 16 日的定期加固版本起已存在，但直到前一日才获得独立 CVE 和公开公告；同日还披露了另外四个 VPN 漏洞。公开信号中 @BleepinComputer 03:04 +08 跟进。CISA KEV 目录版本 2026.12.16（发布时间 2026-12-16 20:17:57 UTC，即 2026-12-17 04:17 +08）新增 22 个 CVE，其中包括 CVE-2026-131524 和 Fortinet FortiWeb CVE-2026-142383，CVE-2026-131524 的处置期限为 2026-12-19。",
+      "finsec": false,
+      "first_source_at": "2026-12-17T02:52:00+08:00",
+      "hard_gate": false,
+      "id": "n-20261217-07",
+      "links": [
+        {
+          "label": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html"
+        },
+        {
+          "label": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/"
+        },
+        {
+          "label": "CISA KEV 目录",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+        },
+        {
+          "label": "X @TheHackersNews",
+          "url": "https://x.com/TheHackersNews/status/2133274154493489300"
+        }
+      ],
+      "title": "Cisco 披露 ASA/FTD 防火墙 VPN 组件最高危漏洞 CVE-2026-131524（CVSS 10.0）已被在野利用，CISA 将其加入已知被利用漏洞目录",
+      "wave": "晨间",
+      "why": "这是无需认证即可远程执行代码的边界设备漏洞，且已被利用。9 月已打加固补丁的设备仍可能需要更新以修复同批披露的其他漏洞，管理员需要逐项核对版本。"
+    },
+    {
+      "arch_impact": null,
+      "background": "本地提权漏洞需要攻击者先能在机器上运行代码，再把权限提升到 root。容器宿主机上的提权可能影响同一宿主机上的其他容器。",
+      "channel": "关注流+公开信号",
+      "detail": true,
+      "domain": "其他安全",
+      "facts": "关注流 @TheHackersNews 2026-12-17 03:28 +08 报道，新的 Linux 漏洞利用让无权限本地用户在包括 Ubuntu、Debian、RHEL 和 Fedora 在内的 6 个主流发行版家族上取得 root。The Hacker News 称该漏洞位于内核处理 TLS 加密的 kTLS 代码，Linux 内核项目于前一日发布 CVE，受支持的稳定内核本周早些时候已收到修复，公开利用代码现已可用；研究者称在特定条件下可从 Docker 容器逃逸到宿主机；发布时公开来源中未见利用该漏洞的攻击报告。",
+      "finsec": false,
+      "first_source_at": "2026-12-17T03:28:00+08:00",
+      "hard_gate": false,
+      "id": "n-20261217-08",
+      "links": [
+        {
+          "label": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html"
+        },
+        {
+          "label": "X @TheHackersNews",
+          "url": "https://x.com/TheHackersNews/status/2133283262596542894"
+        }
+      ],
+      "title": "Linux 内核本地提权漏洞「Dirty Wrap」（CVE-2026-145930）公开利用代码，可让无权限本地用户在多个主流发行版上取得 root，特定条件下可逃逸 Docker 容器",
+      "wave": "晨间",
+      "why": "利用代码已公开，受影响范围覆盖多个主流发行版，对共享服务器、构建机和容器宿主机风险较高。它不是远程攻击，但可与其他入侵手段组合使用。"
+    },
+    {
+      "arch_impact": null,
+      "background": "Redis 是广泛使用的开源内存数据库。供应链攻击指攻击者通过开发、构建或分发环节植入恶意代码或窃取凭据。",
+      "channel": "关注流+公开信号",
+      "detail": true,
+      "domain": "其他安全",
+      "facts": "关注流 @TheHackersNews 2026-12-16 20:56 +08 报道，两名 Redis 工程师的 GitHub 账号被劫持，用于向 Redis 的 9 个代码仓库部署窃取机密的工作流，目标包括 Redis Linux 软件包签名密钥。The Hacker News 称 Redis 于 12 月 16 日确认攻击，并在声明中表示恶意工作流暴露了内部仓库中的凭据，攻击者另行取走了 26 个客户数据库的备份数据；Redis 称目前未发现软件包或容器镜像被篡改，发布审查仍在继续；Redis 把入侵追溯到 12 月 13 日。关注流 @TheHackersNews 2026-12-17 03:08 +08 更新称，被盗备份数据为 8.4 MB，208 个仓库的 GitHub Actions 被停用。",
+      "finsec": false,
+      "first_source_at": "2026-12-16T20:56:00+08:00",
+      "hard_gate": false,
+      "id": "n-20261217-09",
+      "links": [
+        {
+          "label": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html"
+        },
+        {
+          "label": "X @TheHackersNews",
+          "url": "https://x.com/TheHackersNews/status/2133184452633514146"
+        },
+        {
+          "label": "X @TheHackersNews 更新",
+          "url": "https://x.com/TheHackersNews/status/2133278056085377447"
+        }
+      ],
+      "title": "Redis 确认 GitHub 供应链攻击暴露内部凭据，攻击者另取走 26 个客户数据库的备份数据，Redis 称目前未发现软件包或容器镜像被篡改",
+      "wave": "晨间",
+      "why": "攻击触及软件包签名相关环节，并波及客户数据库备份。签名密钥是否泄露、客户数据影响范围，要看 Redis 后续披露。"
+    },
+    {
+      "arch_impact": null,
+      "background": "NemesIIS 是微软 IIS 服务器的严重漏洞，此前已有利用 ARTEX 等 AI 攻击工具的攻击波及美国政府服务器的报道；12-13 台账曾报借助 ARTEX 的攻击者在 81 台美国政府服务器上植入 NemesIIS web shell。",
+      "channel": "关注流+公开信号",
+      "detail": true,
+      "domain": "其他安全",
+      "facts": "公开信号 @KobeissiLetter 2026-12-17 01:04 +08 援引 Forbes 称，美国司法部遭利用微软软件「重大漏洞」的 AI 驱动网络攻击，黑客据报访问了一个包含联邦执法人员电话号码和短信通信的紧急通信系统；司法部发言人称正「继续评估」该微软漏洞的影响并立即采取措施修复。@DeItaone 01:15 +08 转述称，研究人员识别出 56 个国家 532 台服务器遭攻击，NASA、能源部和专利商标局也在被报告的目标中，数据泄露程度尚未确认。关注流 @solidintel_x 01:21 +08、@Polymarket 02:03 +08 跟进。Forbes 原文页面本次抓取返回 403，内容按 X 上的转述核对。",
+      "finsec": false,
+      "first_source_at": "2026-12-17T01:04:00+08:00",
+      "hard_gate": false,
+      "id": "n-20261217-10",
+      "links": [
+        {
+          "label": "X @KobeissiLetter",
+          "url": "https://x.com/KobeissiLetter/status/2133246790933606487"
+        },
+        {
+          "label": "X @DeItaone",
+          "url": "https://x.com/DeItaone/status/2133249574126985547"
+        },
+        {
+          "label": "X @Polymarket",
+          "url": "https://x.com/Polymarket/status/2133261638891413757"
+        }
+      ],
+      "title": "续报/仍热：Forbes 报道美国司法部紧急警报系统遭利用微软 IIS 漏洞（NemesIIS）的 AI 辅助攻击波及，可能暴露联邦执法人员数据",
+      "wave": "晨间",
+      "why": "这是 NemesIIS 与 AI 攻击工具相关攻击波的延续，新披露的受害方是美国司法部的紧急警报系统。司法部尚未确认数据是否被盗，影响程度仍待官方说明。"
+    },
+    {
+      "arch_impact": null,
+      "background": "Mercor 为 OpenAI、Google、Anthropic 等提供 AI 训练数据。12-16 午间台账曾评估该报道，当时 Mercor 未公开评论、细节有限，未入选。",
+      "channel": "关注流+公开信号",
+      "detail": false,
+      "domain": "其他安全",
+      "facts": "公开信号 @Forbes 2026-12-17 01:02 +08 称，估值 200 亿美元的数据标注公司 Mercor 据多名消息人士于上月末遭重大黑客攻击，可能影响 OpenAI 和 Google 等客户。关注流 @IntCyberDigest 2026-12-16 23:15 +08 称这是 Mercor 今年第二次被黑，Forbes 援引五名消息人士，被盗内容仍不清楚，Mercor 和 Google 均未确认。关注流 @Polymarket 04:42 +08 再次传播。",
+      "finsec": false,
+      "first_source_at": "2026-12-16T23:15:00+08:00",
+      "hard_gate": false,
+      "id": "n-20261217-11",
+      "links": [
+        {
+          "label": "X @Forbes",
+          "url": "https://x.com/Forbes/status/2133246318479122617"
+        },
+        {
+          "label": "X @IntCyberDigest",
+          "url": "https://x.com/IntCyberDigest/status/2133219348877660602"
+        },
+        {
+          "label": "Forbes 原文",
+          "url": "https://www.forbes.com/sites/richardnieva/2026/12/15/mercor-hack-google-openai/"
+        }
+      ],
+      "title": "Forbes 报道 AI 训练数据公司 Mercor 上月末遭重大黑客攻击，可能影响 OpenAI 和 Google 等客户；Mercor 与 Google 尚未公开确认",
+      "wave": "晨间",
+      "why": "Mercor 连接多家前沿实验室的训练数据供应链，事件若属实可能涉及客户数据。目前主要依据媒体援引的消息人士，当事方未确认。"
+    },
+    {
+      "arch_impact": null,
+      "background": "艾伯塔省是加拿大西部省份。两天前，省技术部长曾表示没有证据显示发生数据泄露。",
+      "channel": "关注流+公开信号",
+      "detail": false,
+      "domain": "其他安全",
+      "facts": "公开检索显示，多家加拿大地方媒体 2026-12-17 05:23 +08 起报道艾伯塔省政府正在应对一起涉及其 IT 系统的网络安全事件。关注流 @AndrewCurran_ 06:20 +08 援引省技术部长 Nate Glubish 在 X 上的说法，称政府正在调查泄露范围，并「得知不幸有部分艾伯塔省居民的个人信息被访问」。",
+      "finsec": false,
+      "first_source_at": "2026-12-17T05:23:00+08:00",
+      "hard_gate": false,
+      "id": "n-20261217-12",
+      "links": [
+        {
+          "label": "X @AndrewCurran_",
+          "url": "https://x.com/AndrewCurran_/status/2133326471703970044"
+        },
+        {
+          "label": "X @NarcityCanada",
+          "url": "https://x.com/NarcityCanada/status/2133312114681057640"
+        }
+      ],
+      "title": "加拿大艾伯塔省政府确认网络安全事件，省技术部长称部分居民个人信息被访问，影响范围仍在调查",
+      "wave": "晨间",
+      "why": "省级政府确认居民个人信息被访问，且与此前「没有证据显示泄露」的说法不同。受影响人数和数据种类尚未公布。"
+    },
+    {
+      "arch_impact": "金融架构：账户聚合应用集中保存用户在多家银行的账户与交易数据，单点被入侵即可能暴露跨机构的财务信息；Linxo 称银行登录凭据未泄露、未发生未经授权的银行操作。",
+      "background": "Linxo 是法国金融科技公司，提供账户聚合和预算管理应用，法国农业信贷银行（Crédit Agricole）集团持有其多数股权。",
+      "channel": "关注流+公开信号",
+      "detail": false,
+      "domain": "其他安全",
+      "facts": "关注流 @IntCyberDigest 2026-12-17 06:41 +08 报道，黑客窃取了 Linxo 用户的 IBAN、账户余额和交易记录。FrenchBreaches（发布 2026 年 12 月 16 日 17:51 +01:00，即 2026-12-17 00:51 +08）称，Linxo 在 12 月 16 日发给用户的邮件中确认遭入侵，第三方非法查阅并收集了个人和银行数据，攻击发生于 12 月 14 日；Linxo 称聚合在应用中的银行账户登录名和密码未受影响，事件自 12 月 15 日起已被控制。@IntCyberDigest 称该行告诉法新社约 40 万人可能受影响。",
+      "finsec": true,
+      "first_source_at": "2026-12-17T00:51:00+08:00",
+      "hard_gate": true,
+      "id": "n-20261217-13",
+      "links": [
+        {
+          "label": "FrenchBreaches",
+          "url": "https://frenchbreaches.com/blog/linxo-credit-agricole-cyberattaque-fuite-donnees-bancaires"
+        },
+        {
+          "label": "X @IntCyberDigest",
+          "url": "https://x.com/IntCyberDigest/status/2133331586477367517"
+        }
+      ],
+      "title": "法国农业信贷银行旗下理财应用 Linxo 确认遭入侵，用户 IBAN、账户余额和交易记录被窃，称银行登录凭据未受影响",
+      "wave": "晨间",
+      "why": "被窃数据包括银行账户标识和交易记录，可用于后续诈骗。这是面向消费者的账户聚合服务，涉及多家银行账户的信息集中存放。"
+    },
+    {
+      "arch_impact": null,
+      "background": "今日晨报要闻 n-20261217-05 报道罗得岛、肯塔基、新墨西哥、新罕布什尔四州总检察长起诉多家 AI 公司，要求暂停高风险 AI 的训练和发布。ASL-3（AI Safety Level 3）是 Anthropic 负责任扩展政策中的一级安全标准，其中的安全要求用于防范模型权重（模型的核心参数）被盗。",
+      "channel": "关注流+公开信号",
+      "detail": true,
+      "domain": "AI 安全",
+      "facts": "Anthropic 前安全防护研究（Safeguards Research）团队负责人 Mrinank Sharma 2026-12-17 01:02 +08 在 X 发帖称，他曾在 Anthropic 工作两年多（2023 年 7 月至 2026 年 2 月），负责防范 AI 辅助生物恐怖主义的防御研究；他认为 Anthropic「不足以被信任」掌握其现有的力量。他称 11 月因一起针对 Anthropic 的诉讼被要求作出宣誓声明，声明包含他此前无法公开的信息。该帖目前约 74 万次曝光、4,305 个赞。声明全文为罗得岛联邦地区法院案件 1:26-cv-00944 的附件 14（Document 4-14），标注 2026 年 12 月 16 日提交，共 24 页，是他应肯塔基州总检察长办公室 2026 年 11 月 4 日发出的民事调查令所作。声明称，Claude Opus 4 发布前约八天，防范模型权重被内部人员窃取的 ASL-3 安全要求发生了变化，防护水平在他看来被削弱：要求从防范「大多数内部人员风险」改为只防范「基本」内部人员风险。声明引用 Anthropic 首席执行官 Dario Amodei 在一份内部文件中的说法：「即使是 ASL-3 安全也是靠发卡和胶带勉强维持……我们勉强达到了 ASL-3 安全，采用的是把 ASL-3 标准中若干模糊之处往更容易满足的方向解释的做法」。声明还称，领导层决定现有防护「足够安全」、符合 ASL-3 标准，从而在未修复已发现漏洞的情况下发布模型，并计划发布后再改进；他觉得这一决定是凭「感觉」作出的。晨间关注流中已出现该帖及 @kimmonismus 03:16 +08 等转述，但晨报入选和未入选清单均未记录；午间关注流 @superalesha 10:14 +08 再次转述，公开检索中 10:00–12:00 +08 仍有多条讨论。OfficeChai 报道称，这些说法是一名前员工的陈述，尚未经法庭检验，截至撰稿时 Anthropic 未公开回应。",
+      "finsec": false,
+      "first_source_at": "2026-12-17T01:02:00+08:00",
+      "hard_gate": false,
+      "id": "n-20261217-14",
+      "links": [
+        {
+          "label": "X @MrinankSharma",
+          "url": "https://x.com/MrinankSharma/status/2133246386179097063"
+        },
+        {
+          "label": "宣誓声明全文（Sharma 本人链接的 PDF）",
+          "url": "https://drive.google.com/file/d/1b-O9Wbji4uiwxH68V0woWW9sTXy1SUee/view?usp=drive_link"
+        },
+        {
+          "label": "Sharma 的 Substack",
+          "url": "https://mrinank.substack.com/p/why-i-believe-anthropic-is-not-trustworthy"
+        }
+      ],
+      "title": "续报：Anthropic 前安全防护研究负责人 Mrinank Sharma 公开其宣誓声明，称 Anthropic 在发布 Claude Opus 4 约八天前放宽了防范内部人员窃取模型权重的安全要求，并引用 Dario Amodei 内部说法称相关安全措施「靠发卡和胶带勉强维持」",
+      "wave": "午间",
+      "why": "这是四州诉讼的实质新进展：一名曾负责 Anthropic 安全防护研究的前员工以宣誓声明形式，具体指出发布前安全标准被放宽和发布决定依据不清，并已被作为法庭附件提交。声明内容是当事人的陈述和观点，尚未经法庭审理认定，Anthropic 也尚未公开回应。它与诉讼要求的独立安全监督直接相关，后续影响取决于案件审理和 Anthropic 的回应。"
+    },
+    {
+      "arch_impact": null,
+      "background": "今日晨报要闻 n-20261217-10 报道 Forbes 称美国司法部紧急警报系统遭利用微软 IIS 漏洞 NemesIIS 的 AI 辅助攻击波及，当时司法部尚未确认数据是否被盗。",
+      "channel": "关注流+公开信号",
+      "detail": true,
+      "domain": "其他安全",
+      "facts": "关注流 @business 2026-12-17 07:45 +08 报道，美国司法部称其一个「旧」（legacy）系统在近期网络安全事件中受到影响，但没有重大服务中断。BleepingComputer（发布 2026-12-16 20:34:34 EST，即 2026-12-17 09:34 +08）称，司法部在周三给路透社的声明中确认，事件影响的是一个本已在淘汰过程中的旧系统，并援引司法部发言人的话：「它已被下线。此事正在调查中，目前没有重大服务中断可报告。」BleepingComputer 同时复述，该系统用于在紧急情况下通知司法部人员，攻击者日志显示其访问了据信存有政府雇员电话号码和短信通信的数据库；一名知情人士告诉 Forbes，有证据表明黑客窃取了联邦执法人员的数据。公开检索 @BleepinComputer 09:34 +08、关注流 @Dinosn 11:22 +08 转述。",
+      "finsec": false,
+      "first_source_at": "2026-12-17T07:45:00+08:00",
+      "hard_gate": false,
+      "id": "n-20261217-15",
+      "links": [
+        {
+          "label": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/"
+        },
+        {
+          "label": "X @business",
+          "url": "https://x.com/business/status/2133347707255185537"
+        },
+        {
+          "label": "X @BleepinComputer",
+          "url": "https://x.com/BleepinComputer/status/2133375342161051826"
+        }
+      ],
+      "title": "续报：美国司法部确认其一个正被淘汰的旧系统在网络安全事件中受影响，称该系统已下线、事件正在调查，目前没有重大服务中断",
+      "wave": "午间",
+      "why": "司法部从晨报时的「继续评估」变为正式确认事件，并说明受影响的是正被淘汰的旧系统、已经下线。司法部声明没有说明是否有数据被盗，数据泄露程度仍待调查结果。这是 NemesIIS 相关攻击波中首个由受害联邦部门正式确认的事件。"
+    },
+    {
+      "arch_impact": null,
+      "background": "Magecart 是一类在电商结账页植入恶意脚本、窃取顾客银行卡信息的攻击。CDN（内容分发网络）是网站用来分发脚本等静态文件的缓存网络。",
+      "channel": "关注流+公开信号",
+      "detail": true,
+      "domain": "其他安全",
+      "facts": "Report URI 创始人 @Scott_Helme 2026-12-16 22:39 +08 发帖称，他们发现针对财富 100 强公司 Lowe's 的 Magecart 攻击，攻击者修改了一个第一方 JavaScript 文件，并用加密的 WebRTC 数据通道窃取银行卡信息。Report URI 博客文章（标注 2026 年 12 月 16 日）称，12 月 15 日 Lowe's 自有 CDN 上的 react@18.3.1.js 被修改，用于在 lowes.com 加载银行卡窃取脚本；被篡改的文件流通约 9.5 小时后被恢复，部分 CDN 边缘节点在之后数小时仍提供被篡改版本。窃取脚本针对卡号、有效期和 CVV，以及顾客姓名、地址、电话和邮箱；研究人员用测试卡在 Lowe's 线上结账页验证了信息会被窃取，但目前不知道有多少顾客受影响。文章称攻击者如何修改该文件尚不清楚。截至本次采集，未见 Lowe's 公开确认。午间关注流 @IntCyberDigest 10:41 +08 报道此事，约 1.4 万次曝光。晨间关注流和公开检索未见相关帖，晨报未覆盖。",
+      "finsec": false,
+      "first_source_at": "2026-12-16T22:32:00+08:00",
+      "hard_gate": false,
+      "id": "n-20261217-16",
+      "links": [
+        {
+          "label": "Report URI 博客",
+          "url": "https://blog.report-uri.com/magecart-hits-the-fortune-100-lowes-infected-with-a-payment-card-skimmer/"
+        },
+        {
+          "label": "X @Scott_Helme",
+          "url": "https://x.com/Scott_Helme/status/2133210508874436806"
+        },
+        {
+          "label": "X @IntCyberDigest",
+          "url": "https://x.com/IntCyberDigest/status/2133391984337514707"
+        }
+      ],
+      "title": "安全公司 Report URI 披露美国零售商 Lowe's 官网结账页遭银行卡窃取脚本攻击，恶意代码植入 Lowe's 自有 CDN 上的 JavaScript 文件，约持续 9.5 小时",
+      "wave": "午间",
+      "why": "这是针对大型零售商结账页的支付卡窃取事件，而且恶意代码被写入受害方自己托管的脚本文件，不是常见的第三方依赖被攻破。Report URI 称同一攻击者关联了 80 多个一次性加载域名，Lowe's 是其中最大的、攻击者修改了公司自有文件的网站。受影响顾客数量和 Lowe's 的回应仍未公开。"
+    }
+  ],
+  "papers": [
+    {
+      "dair_url": "https://x.com/omarsar0/status/2133230986125332589",
+      "short": "AnchorOpt：在智能体运行框架中做结构化的运行时优化",
+      "url": "https://arxiv.org/abs/2612.25069",
+      "what": "@omarsar0 2026-12-17 00:01 +08 介绍，称来自 IBM Research 和 MIT，@dair_ai 00:13 +08 转发。论文针对智能体运行框架（harness）中的工具调用、持久状态修改和错误恢复等运行时决策，提出 AnchorOpt：先从残留失败反向定位关键决策点，再在该处可用信号下搜索局部策略，搜索停滞时扩展信号；通过的控制器逐个安装，每次安装后重新挖掘失败，并以任务成功率评判候选。介绍帖称在 BFCL 上配合 MiniMax 把严格测试成功率从 42.7% 提高到 46.7%，在 AppWorld 上配合 Granite 4.1-30B 提高 3.3 个百分点的任务完成率。",
+      "why": "它提供一种不必手工反复修改运行框架的优化方式，针对生产智能体中反复出现的错误工具调用、过期记忆写入和错误恢复不足。结果来自论文与介绍帖，尚未独立复核。"
+    },
+    {
+      "dair_url": "https://x.com/dair_ai/status/2133238732358860810",
+      "short": "智能体越多、回声越多：多大智能体系统为何忽略只有一个智能体知道的信息",
+      "url": "https://arxiv.org/abs/2612.24280",
+      "what": "@dair_ai 2026-12-17 00:32 +08 介绍。论文研究一种情形：支持正确答案的事实分散在不同智能体手中，而所有智能体共有的事实指向别处，此时多大智能体系统会跟随共有事实，增加智能体反而更糟；作者把原因归结为「回声」，即智能体反复传递接收方已经掌握的共有事实。提出的修复办法是先让每个智能体发送所持事实的简短标记，再只传递其他智能体缺少的事实，无需训练。介绍帖称修复后 Gemma 的准确率从 30.0% 升到 93.8%，Qwen3.6-Plus 从 20.7% 升到 96.6%，且使用的 token 更少。",
+      "why": "它指出多智能体讨论中的一种系统性失败，并给出简单的通信改法，对设计多智能体协作流程有直接参考意义。结果来自论文与介绍帖。"
+    }
+  ],
+  "polfin": [
+    {
+      "angle": "sanctions",
+      "arch_impact": null,
+      "background": "美国对华先进芯片出口管制是中美经贸关系的核心议题之一。12-16 晨报政治金融曾报路透社称英伟达通知中国客户暂停发运多款符合出口管制的 AI 芯片；12-16 午间台账记录特朗普与习近平晚宴结束，当时未见公布结果。",
+      "channel": "关注流+公开信号",
+      "detail": true,
+      "facts": "关注流 @SCMPNews 2026-12-16 12:47 +08 援引新华社称，特朗普在迈阿密晚宴上告诉习近平，美国「愿意」向中国出口更多芯片。SCMP 直播稿称，两人在 G20 结束后于迈阿密进行了两个半小时的私人晚宴，据新华社，特朗普表示美国愿意向中国出口更多芯片，并重申华盛顿的台湾政策不变。关注流 @CNN 22:30 +08 援引中国外交部说法报道同一内容，并称已就中方会谈纪要联系白宫置评。ABC（发布 2026-12-16 17:15 UTC，即 2026-12-17 01:15 +08）称白宫尚未发布自己的会谈纪要。关注流 @ABC 03:41 +08 跟进。",
+      "first_source_at": "2026-12-16T12:47:00+08:00",
+      "hard_gate": false,
+      "id": "pf-20261217-01",
+      "links": [
+        {
+          "label": "SCMP",
+          "url": "https://www.scmp.com/news/us/diplomacy/article/3378215/xi-and-trump-take-centre-stage-final-day-g20-miami-summit"
+        },
+        {
+          "label": "ABC News",
+          "url": "https://abcnews.com/Politics/trump-tells-xi-us-export-chips-china-chinese/story?id=138974735"
+        },
+        {
+          "label": "X @SCMPNews",
+          "url": "https://x.com/SCMPNews/status/2133061423932854669"
+        },
+        {
+          "label": "X @CNN",
+          "url": "https://x.com/CNN/status/2133208063020569021"
+        }
+      ],
+      "title": "中国官方通报称特朗普在迈阿密晚宴上对习近平表示美国愿意向中国出口更多芯片，白宫尚未发布自己的会谈纪要",
+      "wave": "晨间",
+      "why": "这是中方公布的美方表态，涉及对华芯片出口这一敏感议题，且出现在英伟达暂停发运部分对华芯片之后。美方尚未发布纪要，是否会转化为实际出口政策仍不确定；美国商务部长卢特尼克定于 12 月 17 日出席参议院听证。"
+    },
+    {
+      "angle": "regulation",
+      "arch_impact": null,
+      "background": "英伟达及其首席执行官近期因芯片流向中国受到美国两党审视。纽约州总检察长对在纽约有业务的公司拥有较宽的公司治理和投资者保护执法权限。",
+      "channel": "关注流+公开信号",
+      "detail": true,
+      "facts": "关注流 @ABC 2026-12-16 23:49 +08 援引知情人士称，纽约州总检察长詹乐霞（Letitia James）正在对英伟达了解其首席执行官黄仁勋与一名被怀疑为中国情报资产的人士之间关系的情况展开初步调查。关注流 @Polymarket 23:54 +08、@nytimes 2026-12-17 00:22 +08 跟进。ABC 报道（发布 2026-12-16 15:34 UTC，即 23:34 +08）称，总检察长办公室 11 月向英伟达发出民事传票，广泛索取董事会对该关系以及她此前公司 Megaspeed 相关往来的知情信息；联邦检察官曾称 Megaspeed 参与向中国走私英伟达 AI 芯片；知情人士称调查为民事而非刑事。",
+      "first_source_at": "2026-12-16T23:34:00+08:00",
+      "hard_gate": false,
+      "id": "pf-20261217-02",
+      "links": [
+        {
+          "label": "ABC News",
+          "url": "https://abcnews.com/US/new-york-attorney-general-investigating-nvidias-jensen-huang/story?id=138972119"
+        },
+        {
+          "label": "X @ABC",
+          "url": "https://x.com/ABC/status/2133228005510033785"
+        },
+        {
+          "label": "X @nytimes",
+          "url": "https://x.com/nytimes/status/2133236441186463875"
+        }
+      ],
+      "title": "纽约州总检察长据报调查英伟达董事会对首席执行官黄仁勋相关关系的知情情况，ABC 称调查为民事而非刑事",
+      "wave": "晨间",
+      "why": "州级执法机构介入英伟达公司治理和对华芯片走私相关问题，与联邦层面的对华芯片出口争论叠加。调查处于早期阶段，英伟达方面回应本次未采集到。"
+    },
+    {
+      "angle": "industrial_policy",
+      "arch_impact": null,
+      "background": "美国政府推动先进芯片在美国本土制造，并把海外芯片企业的在美投资作为产业政策成果。",
+      "channel": "关注流+公开信号",
+      "detail": true,
+      "facts": "关注流中 @CommerceGov 2026-12-17 00:51 +08 发帖称，三星把得州半导体投资从 370 亿美元提高到 1330 亿美元，共建 5 座先进芯片厂。关注流 @Polymarket 03:46 +08、@business 03:50 +08 跟进；@business 称三星计划在美国芯片制造业务上投入最高 1330 亿美元，此前承诺超过 370 亿美元。商务部新闻稿页面本次抓取返回 403，内容按商务部帖子和媒体转述核对。",
+      "first_source_at": "2026-12-17T00:51:00+08:00",
+      "hard_gate": false,
+      "id": "pf-20261217-03",
+      "links": [
+        {
+          "label": "X @CommerceGov",
+          "url": "https://x.com/CommerceGov/status/2133243586023968782"
+        },
+        {
+          "label": "X @business",
+          "url": "https://x.com/business/status/2133288565073154364"
+        },
+        {
+          "label": "美国商务部新闻稿",
+          "url": "https://www.commerce.gov/news/press-releases/2026/12/trump-administration-secures-additional-96-billion-us-semiconductor"
+        }
+      ],
+      "title": "美国商务部称三星把得州半导体投资从 370 亿美元提高到 1330 亿美元，共建 5 座先进芯片厂",
+      "wave": "晨间",
+      "why": "这是美国半导体产业政策下的大额投资承诺，关系到先进芯片产能布局。投资的时间表和对应的政策安排本次未核实。"
+    },
+    {
+      "angle": "geo_finance",
+      "arch_impact": null,
+      "background": "12-16 晨报台账记录印度与欧盟当时未达成投资协定。",
+      "channel": "关注流",
+      "detail": true,
+      "facts": "关注流 @business 2026-12-17 03:00 +08 报道，印度和欧盟周三签署了今年早些时候达成的贸易协定，在全球贸易不确定性上升之际巩固双方经济伙伴关系；03:09 +08 的另一条称，特朗普的关税战和中国限制关键矿产出口推动双方寻求多元化。彭博原文页面本次抓取被拦截，内容按 @business 帖子核对。",
+      "first_source_at": "2026-12-17T03:00:00+08:00",
+      "hard_gate": false,
+      "id": "pf-20261217-04",
+      "links": [
+        {
+          "label": "X @business",
+          "url": "https://x.com/business/status/2133276152760283499"
+        },
+        {
+          "label": "X @business（之二）",
+          "url": "https://x.com/business/status/2133278426328903906"
+        },
+        {
+          "label": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-16/eu-and-india-sign-trade-agreement-in-shift-away-from-trump"
+        }
+      ],
+      "title": "印度与欧盟签署今年早些时候达成的贸易协定，双方在全球贸易不确定性上升之际寻求多元化合作",
+      "wave": "晨间",
+      "why": "签署是此前达成协定之后的落地步骤，反映主要经济体在美国关税政策背景下调整贸易伙伴。协定具体条款本次未核实。"
+    },
+    {
+      "angle": "sanctions",
+      "arch_impact": null,
+      "background": "今日晨报政治金融 pf-20261217-01 报道，中国官方通报称特朗普在迈阿密晚宴上对习近平表示美国愿意向中国出口更多芯片，当时白宫尚未发布自己的会谈纪要。",
+      "channel": "关注流+公开信号",
+      "detail": true,
+      "facts": "Bloomberg（Bloomberg Law 页面标注 2026-12-17 00:54 UTC，即 08:54 +08）援引一名美国官员称，在中国对特朗普与习近平会晤的通报引发重大转变的猜测后，美国没有改变半导体出口政策或台湾现状相关政策。ABC 更新后的报道（修改时间 2026-12-17 04:11 UTC，即 12:11 +08；晨间抓取的版本称白宫未回应 ABC 的置评请求）称，一名美国官员周三告诉 ABC，美国芯片和半导体出口政策不变：「我们的芯片或半导体出口政策没有变化」，该官员拒绝进一步介绍两位领导人的讨论。CNBC 更新稿（修改时间 2026-12-16 23:48 UTC，即 2026-12-17 07:48 +08）援引美国官员称「我们的台湾政策没有变化。我们不支持任何单方面改变现状」。公开检索 @cameron_arcand 08:34 +08 转述了同样的表述；关注流 @business 12:25 +08 报道，约 1.4 万次曝光。白宫仍未发布自己的会谈纪要。",
+      "first_source_at": "2026-12-17T07:48:00+08:00",
+      "hard_gate": false,
+      "id": "pf-20261217-05",
+      "links": [
+        {
+          "label": "ABC News",
+          "url": "https://abcnews.com/Politics/trump-tells-xi-us-export-chips-china-chinese/story?id=138974735"
+        },
+        {
+          "label": "Bloomberg Law",
+          "url": "https://news.bloomberglaw.com/international-trade/us-policy-on-chip-exports-taiwan-unchanged-official-says"
+        },
+        {
+          "label": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/16/us-export-more-chips-china.html"
+        },
+        {
+          "label": "X @business",
+          "url": "https://x.com/business/status/2133418164172001469"
+        }
+      ],
+      "title": "续报：美国官员称美国对华芯片出口政策和台湾政策均未改变，回应中国对特朗普与习近平晚宴的通报",
+      "wave": "午间",
+      "why": "这是美方首次就中方通报作出公开回应，明确表示芯片出口和台湾政策没有改变，降低了市场对中国通报所暗示的政策转向的解读空间。美方没有说明晚宴上具体谈了哪些芯片，也没有发布纪要；美国商务部长卢特尼克定于美国时间周四出席参议院听证，届时可能被问及出口管制执行。"
+    },
+    {
+      "angle": "industrial_policy",
+      "arch_impact": null,
+      "background": "美国两党议员近年推动限制中国联网汽车和中国产汽车进入美国市场，理由包括国家安全和产业竞争。",
+      "channel": "关注流+公开信号",
+      "detail": true,
+      "facts": "SCMP（发布 2026-12-17 07:32:43 +08）报道，美国参议院周三一致通过立法，禁止中国汽车在美国销售至少到 2042 年，称这是几十年来最重要的汽车立法；法案在修改了中国投资者少数持股触发法律适用的门槛后通过。SCMP 援引密歇根州民主党参议员 Elissa Slotkin 称，如果中国汽车以人为补贴的方式进入美国，「将是这个行业的灭绝级事件」。SCMP 称众议院最早可能在周三晚些时候（美国时间）对该法案投票。关注流 @SCMPNews 07:36 +08 报道此事，处于晨间采集截止约 07:41 +08 前后，晨报入选和未入选清单均未记录；午间关注流 @business 10:10 +08 报道参议院通过中国汽车禁令，约 2 万次曝光。X 新闻检索摘要称，该法案为《2026 年联网汽车安全法》，商务部可无限期延长限制，法案需回到众议院。",
+      "first_source_at": "2026-12-17T07:32:43+08:00",
+      "hard_gate": false,
+      "id": "pf-20261217-06",
+      "links": [
+        {
+          "label": "SCMP",
+          "url": "https://www.scmp.com/news/china/diplomacy/article/3378388/us-senate-passes-chinese-car-ban-through-least-2042"
+        },
+        {
+          "label": "X @business",
+          "url": "https://x.com/business/status/2133384198253576585"
+        },
+        {
+          "label": "X @SCMPNews",
+          "url": "https://x.com/SCMPNews/status/2133345507892429168"
+        }
+      ],
+      "title": "美国参议院一致通过法案，禁止中国相关汽车在美国销售，禁令至少持续到 2042 年，法案将回到众议院",
+      "wave": "午间",
+      "why": "这是美国国会对华产业政策的立法进展，参议院一致通过说明两党在限制中国汽车上立场一致。法案尚未成为法律，仍需众议院通过并由总统签署；若通过，将长期限制中国车企进入美国市场。"
+    }
+  ],
+  "schema": "qianji.briefing.daily.v1",
+  "sources": [
+    "x.com",
+    "research.meta.ai",
+    "claude.com",
+    "blog.google",
+    "riag.ri.gov",
+    "cbsnews.com",
+    "theverge.com",
+    "thehackernews.com",
+    "bleepingcomputer.com",
+    "cisa.gov",
+    "forbes.com",
+    "frenchbreaches.com",
+    "scmp.com",
+    "abcnews.com",
+    "commerce.gov",
+    "bloomberg.com",
+    "DAIR.AI",
+    "GitStock",
+    "GitHub Trending",
+    "drive.google.com",
+    "mrinank.substack.com",
+    "blog.report-uri.com",
+    "news.bloomberglaw.com",
+    "cnbc.com"
+  ],
+  "summary": "AI 产品：Google 发布 Gemini Live Duplex 1 全双工实时模型与 Gemini Live 1 语音模型，称两者在 Artificial Analysis 语音对语音指数上分列第 1 和第 3；Meta 发布 Muse Video 2 与 Muse Image 2，支持多镜头生成、视频续写与编辑；Anthropic 宣布 Claude for Outlook 全面可用。AI 安全：Google 发布前沿网络安全模型 Gemini Titanium，仅向通过额外审核的 Fairwind Beacon 合作方开放；罗得岛、肯塔基、新墨西哥、新罕布什尔四州总检察长起诉 OpenAI、Anthropic、Google、Meta、SpaceX 及多家中国 AI 公司，要求暂停高风险 AI 的训练与发布直至通过独立安全审查；Google 与美国联邦贸易委员会就儿童隐私和向未成年人推出 AI 功能达成和解，将支付 10 亿美元，并允许学校和家长选择不带 AI 功能的搜索。安全：Cisco 披露 ASA/FTD 防火墙 VPN 组件 CVSS 10.0 的 CVE-2026-131524 已被在野利用；Linux 内核「Dirty Wrap」（CVE-2026-145930）公开利用代码，可让本地普通用户取得 root；Redis 确认 GitHub 供应链攻击暴露内部凭据，攻击者另取走 26 个客户数据库的备份数据；Forbes 报道美国司法部紧急警报系统遭利用微软 IIS 漏洞（NemesIIS）的 AI 辅助攻击波及。政治金融：中国官方通报称特朗普在迈阿密晚宴上对习近平表示美国愿意向中国出口更多芯片；纽约州总检察长据报调查英伟达董事会对首席执行官黄仁勋相关关系的知情情况；美国商务部称三星把得州芯片投资从 370 亿美元提高到 1330 亿美元；印度与欧盟签署今年早些时候达成的贸易协定。 午间增量：AI 安全方面，续报四州诉讼：Anthropic 前安全防护研究负责人 Mrinank Sharma 公开其宣誓声明，称 Anthropic 在发布 Claude Opus 4 约八天前放宽了防范内部人员窃取模型权重的安全要求。安全方面，续报美国司法部事件：司法部确认一个正被淘汰的旧系统受网络安全事件影响，称该系统已下线、目前没有重大服务中断；安全公司 Report URI 披露 Lowe's 官网结账页遭银行卡窃取脚本攻击。政治金融：续报特朗普与习近平晚宴，美国官员称美国对华芯片出口政策和台湾政策均未改变；美国参议院一致通过法案，禁止中国相关汽车在美国销售至少到 2042 年。",
+  "timezone": "Asia/Shanghai",
+  "updated_at": "2026-12-17T12:57:43+08:00",
+  "wave": "午间"
+}
