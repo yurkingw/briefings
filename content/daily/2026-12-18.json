@@ -1,0 +1,1098 @@
+{
+  "date": "2026-12-18",
+  "github": {
+    "meta": {
+      "archive": "missing_no_gcp",
+      "gitstock_date": "2026-12-17",
+      "gitstock_ok": true,
+      "intersect": "GitStock∩Trending 11",
+      "newcomers_note": "取 2026-12-17 至 2026-12-18 新建且星数大于 2 的仓，检索 3 页，过滤后 296 仓，跳过 4 仓；保留 10 条。",
+      "note": "GH Archive 无 GCP，缺源跳过。",
+      "rising_newcomer_overlap": 0,
+      "trending_note": "GitStock 2026-12-18 日榜尚未发布（404），涨星以 GitStock 2026-12-17 日榜对照当日 GitHub Trending 日榜，按单日涨星数排序。",
+      "trending_ok": true
+    },
+    "newcomers": [
+      {
+        "break": true,
+        "gained": 302,
+        "lang": "Go",
+        "license": "非商用许可",
+        "owner": "challmy",
+        "owner_type": "个人",
+        "rank": 1,
+        "repo": "challmy/Sharkode",
+        "seen": "2026-12-17 创建",
+        "slogan": "用手机远程接管电脑上的 Codex 与 Cursor 编程会话",
+        "stars": 302,
+        "tags": [
+          "新锐榜"
+        ],
+        "url": "https://github.com/challmy/Sharkode",
+        "what": "支持在手机或平板端实时查看桌面 Codex/Cursor 进度、语音回复并远程操控编程会话。",
+        "why": "精准踩中长会话 AI 编程「离座看进度、手机批复」高频刚需，首日即破 300 星。"
+      },
+      {
+        "break": false,
+        "gained": 177,
+        "lang": "Swift/macOS",
+        "license": "未标明",
+        "owner": "ozgurdesign",
+        "owner_type": "个人",
+        "rank": 2,
+        "repo": "ozgurdesign/irogasane",
+        "seen": "2026-12-17 创建",
+        "slogan": "从单一主色生成完整色板的原生 macOS 设计工具",
+        "stars": 177,
+        "tags": [
+          "新锐榜"
+        ],
+        "url": "https://github.com/ozgurdesign/irogasane",
+        "what": "专注配色工作流的原生 Mac 应用，可根据单个基准色快速推导协调的完整色阶与色板。",
+        "why": "小而美的原生桌面设计工具在设计师与独立开发者圈层传播迅速。"
+      },
+      {
+        "break": false,
+        "gained": 170,
+        "lang": "Go",
+        "license": "未标明",
+        "owner": "web-casa",
+        "owner_type": "组织",
+        "rank": 3,
+        "repo": "web-casa/divemakeup",
+        "seen": "2026-12-17 创建",
+        "slogan": "纯 Go + 原生 GPU 驱动的开源实时视觉桌面导师与 AI 控屏工具",
+        "stars": 170,
+        "tags": [
+          "新锐榜"
+        ],
+        "url": "https://github.com/web-casa/divemakeup",
+        "what": "定位为开源跨平台 Skydive 替代品，结合实时视觉桌面指引与可控 AI 计算机操控能力。",
+        "why": "轻量 Go 原生实现契合本地 Computer-Use Agent 热潮。"
+      },
+      {
+        "break": false,
+        "gained": 112,
+        "lang": "Python",
+        "license": "未标明",
+        "owner": "nanomena",
+        "owner_type": "个人",
+        "rank": 4,
+        "repo": "nanomena/miai-riichi-viewer",
+        "seen": "2026-12-17 创建",
+        "slogan": "立直麻将 AI 复盘查看器",
+        "stars": 112,
+        "tags": [
+          "新锐榜"
+        ],
+        "url": "https://github.com/nanomena/miai-riichi-viewer",
+        "what": "面向日本立直麻将玩家的牌谱与 AI 分析可视化查看工具。",
+        "why": "垂直竞技棋牌社区需求明确，首日获百余星。"
+      },
+      {
+        "break": false,
+        "gained": 109,
+        "lang": "JavaScript",
+        "license": "开源",
+        "owner": "jd-opensource",
+        "owner_type": "组织",
+        "rank": 5,
+        "repo": "jd-opensource/AnyDive",
+        "seen": "2026-12-17 创建",
+        "slogan": "京东开源实时可打断语音操控电脑与手机的通用 Agent 框架",
+        "stars": 109,
+        "tags": [
+          "新锐榜"
+        ],
+        "url": "https://github.com/jd-opensource/AnyDive",
+        "what": "Joy Future Academy 推出的 Anything-Use Agent（AUA）统一框架，支持用实时、可随时打断的语音跨端操作电脑与手机。",
+        "why": "大厂开源 + 实时语音打断 + 跨端 GUI 控制三大热点叠加。"
+      },
+      {
+        "break": false,
+        "gained": 96,
+        "lang": "PowerShell",
+        "license": "未标明",
+        "owner": "a3974892-cmd",
+        "owner_type": "个人",
+        "rank": 6,
+        "repo": "a3974892-cmd/Antigravity-ZH",
+        "seen": "2026-12-17 创建",
+        "slogan": "一键切换 Windows 版 Antigravity 客户端至官方简体中文",
+        "stars": 96,
+        "tags": [
+          "新锐榜"
+        ],
+        "url": "https://github.com/a3974892-cmd/Antigravity-ZH",
+        "what": "利用客户端内置官方中文语言包将 Windows 版 Antigravity 桌面界面切换为简体中文的脚本工具。",
+        "why": "直击中文开发者本地化痛点，转发传播快。"
+      },
+      {
+        "break": false,
+        "gained": 95,
+        "lang": "Python",
+        "license": "未标明",
+        "owner": "bigai-nlco",
+        "owner_type": "组织",
+        "rank": 7,
+        "repo": "bigai-nlco/Doppio",
+        "seen": "2026-12-17 创建",
+        "slogan": "北京通用人工智能研究院（BIGAI）团队新开源 Python 项目",
+        "stars": 95,
+        "tags": [
+          "新锐榜"
+        ],
+        "url": "https://github.com/bigai-nlco/Doppio",
+        "what": "BIGAI NLCO 实验室新发布的 Python 开源代码仓（仓库简介待补全）。",
+        "why": "知名 AI 科研机构背书，上线首日吸引研究者关注。"
+      },
+      {
+        "break": false,
+        "gained": 94,
+        "lang": "Python",
+        "license": "未标明",
+        "owner": "AlibabaResearch",
+        "owner_type": "组织",
+        "rank": 8,
+        "repo": "AlibabaResearch/SparkDiffusion",
+        "seen": "2026-12-17 创建",
+        "slogan": "阿里研究院新开源扩散模型项目 SparkDiffusion",
+        "stars": 94,
+        "tags": [
+          "新锐榜"
+        ],
+        "url": "https://github.com/AlibabaResearch/SparkDiffusion",
+        "what": "阿里巴巴研究院发布的 Python 扩散生成相关开源仓库（仓库简介待补全）。",
+        "why": "阿里研究院品牌效应带动生成式 AI 社区快速跟进。"
+      },
+      {
+        "break": false,
+        "gained": 83,
+        "lang": "Python",
+        "license": "未标明",
+        "owner": "ycwdjb599-hub",
+        "owner_type": "个人",
+        "rank": 9,
+        "repo": "ycwdjb599-hub/anime-character-studio",
+        "seen": "2026-12-17 创建",
+        "slogan": "从原画到可编辑 Blender 角色的 Codex Skill",
+        "stars": 83,
+        "tags": [
+          "新锐榜"
+        ],
+        "url": "https://github.com/ycwdjb599-hub/anime-character-studio",
+        "what": "将原画与三视图自动转为可编辑 Blender 3D 角色的 Codex 技能，支持多角度检查、转面与表情测试。",
+        "why": "将 Coding Agent Skill 延伸至 3D 美术生产管线，创意场景亮眼。"
+      },
+      {
+        "break": false,
+        "gained": 81,
+        "lang": "JavaScript",
+        "license": "未标明",
+        "owner": "duyhuathuy2-cell",
+        "owner_type": "个人",
+        "rank": 10,
+        "repo": "duyhuathuy2-cell/screen-ripper",
+        "seen": "2026-12-17 创建",
+        "slogan": "Windows 语音与文字桌面助手「屏幕撕裂者」",
+        "stars": 81,
+        "tags": [
+          "新锐榜"
+        ],
+        "url": "https://github.com/duyhuathuy2-cell/screen-ripper",
+        "what": "面向 Windows 桌面的轻量语音与文字交互助手工具。",
+        "why": "桌面端语音 Agent 持续受个人用户欢迎。"
+      }
+    ],
+    "rising": [
+      {
+        "break": true,
+        "gained": 1432,
+        "lang": "Python",
+        "license": "Apache-2.0",
+        "owner": "BitterSecurity",
+        "owner_type": "组织",
+        "rank": 1,
+        "repo": "BitterSecurity/Decepticon",
+        "seen": "近 24h",
+        "slogan": "面向红队的自主渗透测试 AI Agent",
+        "stars": 19136,
+        "tags": [
+          "热榜",
+          "双榜重合"
+        ],
+        "url": "https://github.com/BitterSecurity/Decepticon",
+        "what": "面向红队演练的自主攻击代理框架，可自动化执行侦察、漏洞验证与攻击链编排。",
+        "why": "AI 自主攻防话题持续升温，叠加近期多起 AI 辅助入侵案例，引发安全从业者集中收藏。"
+      },
+      {
+        "break": true,
+        "gained": 1341,
+        "lang": "Shell",
+        "license": "MIT",
+        "owner": "mattpocock",
+        "owner_type": "个人",
+        "rank": 2,
+        "repo": "mattpocock/skills",
+        "seen": "近 24h",
+        "slogan": "TypeScript 专家开源的实战型 Agent Skills 合集",
+        "stars": 350817,
+        "tags": [
+          "热榜",
+          "双榜重合"
+        ],
+        "url": "https://github.com/mattpocock/skills",
+        "what": "直接从作者日常 .agents 目录整理出的工程化 Agent Skills 集合，覆盖 TDD、重构与代码审查。",
+        "why": "Skill 复用生态成为编程 Agent 提效核心抓手，高频更新带动持续破千日增。"
+      },
+      {
+        "break": true,
+        "gained": 1270,
+        "lang": "HTML",
+        "license": "MIT",
+        "owner": "shanraisshan",
+        "owner_type": "个人",
+        "rank": 3,
+        "repo": "shanraisshan/claude-code-best-practice",
+        "seen": "近 24h",
+        "slogan": "从 Vibe Coding 到 Agentic Engineering 的 Claude Code 实战手册",
+        "stars": 72470,
+        "tags": [
+          "热榜",
+          "双榜重合"
+        ],
+        "url": "https://github.com/shanraisshan/claude-code-best-practice",
+        "what": "汇总 Claude Code 仓库结构、提示模板、子代理编排与长会话最佳实践的开源知识库。",
+        "why": "与今日 Anthropic 官方发布 Claude Code 长会话最佳实践指南形成共振，热度继续走高。"
+      },
+      {
+        "break": true,
+        "gained": 1238,
+        "lang": "JavaScript",
+        "license": "未标明",
+        "owner": "openai",
+        "owner_type": "组织",
+        "rank": 4,
+        "repo": "openai/plugins",
+        "seen": "近 24h",
+        "slogan": "OpenAI 官方插件与扩展生态仓库",
+        "stars": 11205,
+        "tags": [
+          "热榜",
+          "双榜重合"
+        ],
+        "url": "https://github.com/openai/plugins",
+        "what": "OpenAI 官方维护的插件集合与工具扩展规范仓库。",
+        "why": "官方背书加上工具生态更新吸引大量开发者集中 Star 跟进。"
+      },
+      {
+        "break": false,
+        "gained": 669,
+        "lang": "Rust",
+        "license": "MIT",
+        "owner": "danieldaeschle",
+        "owner_type": "个人",
+        "rank": 5,
+        "repo": "danieldaeschle/rusty-teams",
+        "seen": "近 24h",
+        "slogan": "用 Rust 写的极速原生 Microsoft Teams 桌面客户端",
+        "stars": 3048,
+        "tags": [
+          "热榜",
+          "双榜重合"
+        ],
+        "url": "https://github.com/danieldaeschle/rusty-teams",
+        "what": "摆脱 Electron 内存占用的原生 Rust Microsoft Teams 聊天客户端。",
+        "why": "精准击中企业用户对官方 Teams 客户端臃肿卡顿的痛点，引发社区自发传播。"
+      },
+      {
+        "break": false,
+        "gained": 576,
+        "lang": "Shell",
+        "license": "MIT",
+        "owner": "obra",
+        "owner_type": "个人",
+        "rank": 6,
+        "repo": "obra/superpowers",
+        "seen": "近 24h",
+        "slogan": "可落地的 Agentic Skills 框架与软件研发方法论",
+        "stars": 339768,
+        "tags": [
+          "热榜",
+          "双榜重合"
+        ],
+        "url": "https://github.com/obra/superpowers",
+        "what": "面向 AI 编程代理的系统化技能框架与工程开发流程规范。",
+        "why": "作为社区头部 Agent 方法论仓库，随长会话编码普及保持稳定高涨星。"
+      },
+      {
+        "break": false,
+        "gained": 388,
+        "lang": "Go",
+        "license": "MIT",
+        "owner": "gofiber",
+        "owner_type": "组织",
+        "rank": 7,
+        "repo": "gofiber/fiber",
+        "seen": "近 24h",
+        "slogan": "灵感源自 Express 的高性能 Go Web 框架",
+        "stars": 40960,
+        "tags": [
+          "热榜",
+          "双榜重合"
+        ],
+        "url": "https://github.com/gofiber/fiber",
+        "what": "基于 Fasthttp 构建、API 风格贴近 Express.js 的轻量高性能 Go Web 框架。",
+        "why": "高并发后端与 AI 网关服务选型中 Go 生态热度回升，推动老牌框架重回日榜。"
+      },
+      {
+        "break": false,
+        "gained": 388,
+        "lang": "C#",
+        "license": "MIT",
+        "owner": "Zaneris",
+        "owner_type": "个人",
+        "rank": 8,
+        "repo": "Zaneris/passenger",
+        "seen": "近 24h",
+        "slogan": "免费开源的跨平台 C#/.NET 原生 IDE",
+        "stars": 2150,
+        "tags": [
+          "热榜",
+          "双榜重合"
+        ],
+        "url": "https://github.com/Zaneris/passenger",
+        "what": "支持 Windows/macOS/Linux 的免费开源 C#/.NET IDE，内置时间旅行回溯调试、热重载与 CPU/内存剖析器。",
+        "why": "为 Visual Studio / Rider 之外提供强力开源替代品，引发 .NET 社区热议。"
+      },
+      {
+        "break": false,
+        "gained": 366,
+        "lang": "Go",
+        "license": "Apache-2.0",
+        "owner": "aquasecurity",
+        "owner_type": "组织",
+        "rank": 9,
+        "repo": "aquasecurity/trivy",
+        "seen": "近 24h",
+        "slogan": "一站式容器、K8s、代码库与云安全漏洞及 SBOM 扫描器",
+        "stars": 40797,
+        "tags": [
+          "热榜",
+          "双榜重合"
+        ],
+        "url": "https://github.com/aquasecurity/trivy",
+        "what": "开源全栈安全扫描工具，覆盖容器镜像、Kubernetes、代码仓漏洞、错误配置、敏感密钥与 SBOM 生成。",
+        "why": "近期 Node.js、PHP 与供应链漏洞频发，推动开发与安全团队密集部署自动化扫描。"
+      },
+      {
+        "break": false,
+        "gained": 264,
+        "lang": "Python",
+        "license": "MIT",
+        "owner": "commaai",
+        "owner_type": "组织",
+        "rank": 10,
+        "repo": "commaai/openpilot",
+        "seen": "近 24h",
+        "slogan": "支持 300+ 车型的开源机器人与辅助驾驶操作系统",
+        "stars": 65297,
+        "tags": [
+          "热榜",
+          "双榜重合"
+        ],
+        "url": "https://github.com/commaai/openpilot",
+        "what": "comma.ai 维护的开源端到端辅助驾驶与机器人操作系统，覆盖超 300 款市售车型。",
+        "why": "开源具身智能与端到端驾驶模型持续迭代，保持社区高关注度。"
+      }
+    ]
+  },
+  "metrics": {
+    "finsec": 3,
+    "gh_newcomers": 10,
+    "gh_rising": 10,
+    "hard_gate": 0,
+    "home_related": "12/26",
+    "news": 18,
+    "news_detail": 14,
+    "news_detail_morning": 10,
+    "news_detail_noon": 4,
+    "news_morning": 14,
+    "news_noon": 4,
+    "papers": 1,
+    "polfin": 8,
+    "polfin_detail": 8,
+    "polfin_detail_morning": 5,
+    "polfin_detail_noon": 3,
+    "polfin_morning": 5,
+    "polfin_noon": 3
+  },
+  "news": [
+    {
+      "arch_impact": null,
+      "background": "前沿大模型正从通用对话与编程工具转向科研假设生成，湿实验验证成本长期制约 AI 科学发现落地。",
+      "channel": "关注流（@elonmusk 转 @DarioAmodei）+ 公开官方（@AnthropicAI）",
+      "detail": true,
+      "domain": "AI 产品与科技",
+      "facts": "Anthropic 宣布与 Claude 合作在分子生物学领域产出数万条候选发现，首批公开发布数百条「Claude Conjectures」，并同步提供最高 1 亿美元科研资助供科学家独立验证。",
+      "finsec": false,
+      "first_source_at": "2026-12-18 01:21 CST（@AnthropicAI）",
+      "hard_gate": false,
+      "id": "n-20261218-01",
+      "links": [
+        {
+          "label": "Anthropic 官方页",
+          "url": "https://www.anthropic.com/conjectures"
+        },
+        {
+          "label": "@AnthropicAI 公告",
+          "url": "https://x.com/AnthropicAI/status/2133613460378243115"
+        }
+      ],
+      "title": "Anthropic 发布「Claude Conjectures」并设最高 1 亿美元分子生物学验证资助",
+      "wave": "晨间",
+      "why": "这是大模型实验室首次以亿元级专项经费直接打通「模型提出假设 → 实验室验证」闭环，显著抬高 AI4Science 的产业与学术门槛。"
+    },
+    {
+      "arch_impact": null,
+      "background": "开源权重阵营正加速借助混合专家（MoE，每次推理仅激活部分参数以降低算力消耗）与硬件厂商联合训练缩小与闭源旗舰差距。",
+      "channel": "公开官方（@nvidia / Hugging Face）",
+      "detail": true,
+      "domain": "AI 产品与科技",
+      "facts": "NVIDIA 与 Mistral AI 联合推出基于 NVIDIA Nemotron 4 基座训练的两款开源预览模型：NemoChonk-Flash-422B-A24B-Preview 与 NemoChonk-Nano-95B-A7B-Preview，已上架 Hugging Face，其中 Nano 版本可在单台 NVIDIA DGX Spark 桌面设备本地运行。",
+      "finsec": false,
+      "first_source_at": "2026-12-18 02:43 CST（@nvidia）",
+      "hard_gate": false,
+      "id": "n-20261218-02",
+      "links": [
+        {
+          "label": "NemoChonk-Flash-422B (HF)",
+          "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview"
+        },
+        {
+          "label": "@nvidia 公告",
+          "url": "https://x.com/nvidia/status/2133634176046014569"
+        }
+      ],
+      "title": "Mistral AI × NVIDIA 发布 NemoChonk 开源预览模型（422B MoE 与 95B 桌面版）",
+      "wave": "晨间",
+      "why": "英伟达直接输出 Nemotron 4 基座并与头部开源实验室联合定型，既巩固软硬一体生态，也为企业私有化部署提供新的高性能开源选项。"
+    },
+    {
+      "arch_impact": null,
+      "background": "端到端实时语音（Speech-to-Speech）正成为继文本之后的新一代 Agent 交互入口，Google 昨日刚发布 Gemini Live Duplex 1。",
+      "channel": "公开官方（@AIatMeta）",
+      "detail": true,
+      "domain": "AI 产品与科技",
+      "facts": "Meta 宣布将驱动 Muse 的实时语音系统 Muse Realtime Voice 通过 Meta Model API 向开发者开放，采用「对话语音模型 + 推理与 Agent 文本后端」双层架构，遇到复杂工具调用或深度推理时自动委派给文本后端执行。",
+      "finsec": false,
+      "first_source_at": "2026-12-18 02:11 CST（@AIatMeta）",
+      "hard_gate": false,
+      "id": "n-20261218-03",
+      "links": [
+        {
+          "label": "@AIatMeta 公告",
+          "url": "https://x.com/AIatMeta/status/2133626130967965841"
+        }
+      ],
+      "title": "Meta 通过 Meta Model API 开放 Muse Realtime Voice 实时语音对话接口",
+      "wave": "晨间",
+      "why": "双层委派架构兼顾低延迟语音自然度与复杂任务准确率，标志着大厂实时语音 API 竞争从「能聊天」进入「能调工具办事」阶段。"
+    },
+    {
+      "arch_impact": null,
+      "background": "医疗机构受隐私合规限制，难以将影像与病历直接上传公有云检索，亟需可本地部署的跨模态向量嵌入模型。",
+      "channel": "公开官方（@GoogleDeepMind）",
+      "detail": true,
+      "domain": "AI 产品与科技",
+      "facts": "Google DeepMind 推出基于 Gemma 4 构建的开源模型 EmbeddingGemma for Biomedicine，支持医疗应用在本地安全网络内统一检索 X 光片、临床病历与诊疗指南。",
+      "finsec": false,
+      "first_source_at": "2026-12-18 01:00 CST（@GoogleDeepMind）",
+      "hard_gate": false,
+      "id": "n-20261218-04",
+      "links": [
+        {
+          "label": "@GoogleDeepMind 公告",
+          "url": "https://x.com/GoogleDeepMind/status/2133608262620561906"
+        }
+      ],
+      "title": "Google DeepMind 发布基于 Gemma 4 的生物医学开源嵌入模型 EmbeddingGemma",
+      "wave": "晨间",
+      "why": "把多模态医疗检索能力下沉到可私有化运行的开源小模型，显著降低医院内网构建 RAG（检索增强生成）系统的合规与算力门槛。"
+    },
+    {
+      "arch_impact": null,
+      "background": "随着编程模型能力提升、单次 Agent 编码会话显著拉长，传统「人盯每一行」的协作方式正在失效。",
+      "channel": "关注流（@ClaudeDevs，（精确曝光已省略）/时）",
+      "detail": true,
+      "domain": "AI 产品与科技",
+      "facts": "Anthropic 开发者团队（@ClaudeDevs）发布长文《Rethinking Claude Code Best Practices》，系统阐述如何重构代码库结构、测试护栏与验证机制，以在长会话下持续信任 Agent 产出；帖文发布 2 小时内曝光速率超 14 万/小时。",
+      "finsec": false,
+      "first_source_at": "2026-12-18 05:36 CST（@ClaudeDevs）",
+      "hard_gate": false,
+      "id": "n-20261218-05",
+      "links": [
+        {
+          "label": "Claude Code 最佳实践长文",
+          "url": "https://claude.dev/blog/rethinking-claude-code-best-practices/"
+        },
+        {
+          "label": "@ClaudeDevs 原帖",
+          "url": "https://x.com/ClaudeDevs/status/2133677663692947473"
+        }
+      ],
+      "title": "Anthropic 发布长会话 Claude Code 最佳实践深度指南",
+      "wave": "晨间",
+      "why": "工程团队使用 AI 编码的瓶颈正从「提示词技巧」转向「仓库可验证性与沙箱治理」，官方方法论正直接塑造行业标准。"
+    },
+    {
+      "arch_impact": "金融机构与链上托管系统需复核 ECDSA/EdDSA 密钥生命周期、硬件安全模块（HSM）可升级性及混合后量子签名切换预案。",
+      "background": "椭圆曲线密码学（ECC）是当前比特币、以太坊签名以及金融 TLS 通信的核心数学基石，业界一直关注量子计算与算法突破对其安全边际的侵蚀。",
+      "channel": "关注流（@AndrewCurran_，（精确曝光已省略）/时）+ 媒体核验（The Block）",
+      "detail": true,
+      "domain": "AI 安全",
+      "facts": "据 The Block 报道，以太坊基金会研究员 Justin Drake 披露，基金会研究团队独立发现了一种针对椭圆曲线密码学「更具毁灭性」的攻击方法，目前出于负责任披露考量尚未公开技术细节。",
+      "finsec": true,
+      "first_source_at": "2026-12-18 05:37 CST（@AndrewCurran_ / The Block）",
+      "hard_gate": false,
+      "id": "n-20261218-06",
+      "links": [
+        {
+          "label": "The Block 报道",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-17-ethereum-foundation-researchers-found-much-more-devastating-attack-on-elliptic-curve-cryptography-justin-drake-says"
+        },
+        {
+          "label": "@AndrewCurran_ 帖文",
+          "url": "https://x.com/AndrewCurran_/status/2133677973274550337"
+        }
+      ],
+      "title": "以太坊基金会研究员 Justin Drake 披露内部发现针对椭圆曲线密码学（ECC）的「更具毁灭性」攻击",
+      "wave": "晨间",
+      "why": "即便在具体细节公开前，主流公链核心研究团队公开示警 ECC 面临更严峻攻击面，将直接倒逼加密资产托管、公链协议与金融支付网络提前排期后量子签名（PQC）迁移。"
+    },
+    {
+      "arch_impact": "使用零信任隧道接入核心业务或金融内网的团队，可在测试环境评估 ML-DSA-44 证书握手开销与客户端兼容性。",
+      "background": "后量子密码（PQC）迁移已从「密钥协商抗窃听」步入「数字签名抗伪造」阶段，NIST 标准化算法 ML-DSA 是下一代证书体系主力。",
+      "channel": "公开官方（@Cloudflare）",
+      "detail": true,
+      "domain": "AI 安全",
+      "facts": "Cloudflare 宣布在 Cloudflare Tunnel 默认启用后量子密钥协商的基础上，现开放 opt-in 公测，允许 cloudflared 客户端使用 ML-DSA-44 后量子证书验证其所连接的隧道端点身份。",
+      "finsec": true,
+      "first_source_at": "2026-12-18 03:39 CST（@Cloudflare）",
+      "hard_gate": false,
+      "id": "n-20261218-07",
+      "links": [
+        {
+          "label": "@Cloudflare 公告",
+          "url": "https://x.com/Cloudflare/status/2133648190163321338"
+        }
+      ],
+      "title": "Cloudflare Tunnel 开放后量子 ML-DSA-44 证书 opt-in 公测",
+      "wave": "晨间",
+      "why": "主流边缘网络基础设施把后量子签名落到生产隧道认证，为金融与政企内网穿透链路提供了可立即实测的演进样板。"
+    },
+    {
+      "arch_impact": null,
+      "background": "企业普遍部署 LiteLLM 等 AI 网关集中托管多家大模型 API 密钥，网关一旦暴露公网或沿用默认配置便成为高价值单点。",
+      "channel": "公开安全情报（@threatintel / Security.com）",
+      "detail": true,
+      "domain": "AI 安全",
+      "facts": "Symantec 威胁情报团队披露名为 Mooncrack 的攻击活动，攻击者主动扫描公网暴露的 AI 网关，尝试结合模型上下文协议（MCP，大模型连接外部工具的标准协议）代码注入、SQL 注入与云元数据窃取，以接管云环境并盗取上游 API 凭证。",
+      "finsec": false,
+      "first_source_at": "2026-12-18 03:00 CST（@threatintel）",
+      "hard_gate": false,
+      "id": "n-20261218-08",
+      "links": [
+        {
+          "label": "Symantec 威胁报告",
+          "url": "https://www.security.com/threat-intelligence/mooncrack-ai-gateway-credential-theft"
+        },
+        {
+          "label": "@threatintel 预警",
+          "url": "https://x.com/threatintel/status/2133638365673329065"
+        }
+      ],
+      "title": "Symantec 披露「Mooncrack」攻击活动：专门盯上公网暴露的 AI 网关窃取云与模型凭证",
+      "wave": "晨间",
+      "why": "AI 基础设施中间件正迅速成为与传统 VPN/防火墙同等优先级的自动化攻击靶点，安全团队必须将 AI 网关纳入内网隔离与零默认凭证基线。"
+    },
+    {
+      "arch_impact": null,
+      "background": "Node.js 是全球最广泛使用的服务端 JavaScript 运行时，JSON.parse() 几乎位于所有 Web API 请求解析入口。",
+      "channel": "公开安全媒体（@TheHackersNews / CVE.org）",
+      "detail": true,
+      "domain": "其他网络安全",
+      "facts": "CVE-2026-143945 披露 Node.js 26 内置 JSON.parse() 存在严重远程代码执行漏洞（CVSS 9.8），未经身份认证的攻击者可借此在服务端执行任意代码；Node.js 安全研究人员已复现 RCE，官方紧急要求升级至 26.15.1。",
+      "finsec": false,
+      "first_source_at": "2026-12-18 03:50 CST（@TheHackersNews）",
+      "hard_gate": false,
+      "id": "n-20261218-09",
+      "links": [
+        {
+          "label": "CVE-2026-143945 记录",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-143945"
+        },
+        {
+          "label": "@TheHackersNews 预警",
+          "url": "https://x.com/TheHackersNews/status/2133651071004520883"
+        }
+      ],
+      "title": "Node.js 26 爆出内置 JSON.parse() 满分级 RCE 漏洞 CVE-2026-143945（CVSS 9.8）",
+      "wave": "晨间",
+      "why": "漏洞位于最基础、无处不在的输入解析函数且无需认证，影响面覆盖绝大多数运行 Node.js 26 的对外 API 服务，属最高优先级应急修补项。"
+    },
+    {
+      "arch_impact": null,
+      "background": "北美地方政府公共医疗与民政系统长期因预算与老旧资产面临勒索与数据窃取高发风险。",
+      "channel": "关注流（@Polymarket，（精确曝光已省略）/时）+ 媒体核验（CBC News）",
+      "detail": true,
+      "domain": "其他网络安全",
+      "facts": "据 CBC News 与多方快讯，黑客从加拿大阿尔伯塔省政府窃取估计达 500GB 的数据并将居民个人信息泄露至网上，涉及医疗保健号、家庭住址及社会保险号（SIN）等高度敏感字段。",
+      "finsec": false,
+      "first_source_at": "2026-12-18 05:28 CST（@Polymarket / CBC News）",
+      "hard_gate": false,
+      "id": "n-20261218-10",
+      "links": [
+        {
+          "label": "CBC News 报道",
+          "url": "https://www.cbc.ca/news/canada/calgary/alberta-cyberattack-health-care-numbers-sins-9.7466321"
+        },
+        {
+          "label": "@Polymarket 快讯",
+          "url": "https://x.com/Polymarket/status/2133675853284327691"
+        }
+      ],
+      "title": "加拿大阿尔伯塔省政府遭窃取约 500GB 居民隐私数据并被公开泄露",
+      "wave": "晨间",
+      "why": "500GB 级省级政务与身份核心数据外泄将带来长期精准诈骗与身份冒用次生风险，也凸显公共部门数据防泄露与分级加密短板。"
+    },
+    {
+      "arch_impact": null,
+      "background": "AI 辅助生成的代码变更体量增大，纯文本 diff 已不足以高效评审前端、性能与架构改动。",
+      "channel": "公开官方（@github）",
+      "detail": false,
+      "domain": "AI 产品与科技",
+      "facts": "GitHub 宣布 PR Artifacts 开启公测，开发者可在 PR 新增的 Artifacts 页签分享绑定 commit 的 Markdown 或交互式 HTML（含可视化 diff、性能报告与代码导览）。",
+      "finsec": false,
+      "first_source_at": "2026-12-17 09:25 CST（@github）",
+      "hard_gate": false,
+      "id": "n-20261218-11",
+      "links": [
+        {
+          "label": "@github 公告",
+          "url": "https://x.com/github/status/2133372891727077869"
+        }
+      ],
+      "title": "GitHub 公测 PR Artifacts：支持在 Pull Request 附带交互式 HTML 与可视化 diff",
+      "wave": "晨间",
+      "why": "顺应 Agent 时代的代码审查需求，把评审重心从逐行读代码转向可验证的运行结果与报告。"
+    },
+    {
+      "arch_impact": null,
+      "background": "企业与个人 AI 助手的竞争焦点正转向跨办公套件的即插即用生态覆盖度。",
+      "channel": "关注流（@bot，（精确曝光已省略）/时）",
+      "detail": false,
+      "domain": "AI 产品与科技",
+      "facts": "@bot 宣布本月已为 Grok Bot 新增超过 150 个连接器，并支持一键连接整个 Google Workspace 或 Microsoft 365 账户。",
+      "finsec": false,
+      "first_source_at": "2026-12-18 07:18 CST（@bot）",
+      "hard_gate": false,
+      "id": "n-20261218-12",
+      "links": [
+        {
+          "label": "@bot 公告",
+          "url": "https://x.com/bot/status/2133703414232367600"
+        }
+      ],
+      "title": "Grok Bot 月内新增 150+ 连接器并支持一键接入 Google Workspace 与 Microsoft 365",
+      "wave": "晨间",
+      "why": "一键授权打通两大主流办公套件大幅降低企业日常自动化接入摩擦。"
+    },
+    {
+      "arch_impact": null,
+      "background": "Apache mod_php 仍在大量遗留与中小规模 Web 生产环境中运行。",
+      "channel": "公开安全媒体（@BleepinComputer / GitHub Advisory）",
+      "detail": false,
+      "domain": "其他网络安全",
+      "facts": "PHP 官方发布安全公告（含 GHSA-6mvj-rw88-vq2q），修复 Apache 模块在内部重定向期间的释放后使用（use-after-free）及脚本包含后的内存损坏两处可致远程代码执行的高危漏洞。",
+      "finsec": false,
+      "first_source_at": "2026-12-18 00:38 CST（@BleepinComputer）",
+      "hard_gate": false,
+      "id": "n-20261218-13",
+      "links": [
+        {
+          "label": "PHP GitHub 安全通告",
+          "url": "https://github.com/php/php-src/security/advisories/GHSA-6mvj-rw88-vq2q"
+        },
+        {
+          "label": "BleepingComputer 报道",
+          "url": "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/"
+        }
+      ],
+      "title": "PHP 发布安全更新修复 Apache mod_php 两个高危 RCE 漏洞",
+      "wave": "晨间",
+      "why": "面向公网的传统 PHP/Apache 服务器需尽快升级以防自动化扫描利用。"
+    },
+    {
+      "arch_impact": null,
+      "background": "医疗诊断与检测机构掌握大规模患者病史与身份信息，屡成大型数据泄露重灾区。",
+      "channel": "公开安全媒体（@SecurityWeek / 加州总检察长办公室）",
+      "detail": false,
+      "domain": "其他网络安全",
+      "facts": "据 SecurityWeek 与加州总检察长办公室数据泄露备案（sb24-634188），雅培旗下癌症诊断业务发生大规模数据泄露，受影响人数据报达 1,450 万。",
+      "finsec": false,
+      "first_source_at": "2026-12-18 04:56 CST（@SecurityWeek）",
+      "hard_gate": false,
+      "id": "n-20261218-14",
+      "links": [
+        {
+          "label": "加州总检察长备案",
+          "url": "https://oag.ca.gov/ecrime/databreach/reports/sb24-634188"
+        },
+        {
+          "label": "@SecurityWeek 报道",
+          "url": "https://x.com/SecurityWeek/status/2133667550005530759"
+        }
+      ],
+      "title": "雅培（Abbott）癌症诊断子公司数据泄露据报波及 1,450 万人",
+      "wave": "晨间",
+      "why": "千万级医疗健康隐私外泄不仅触发巨额监管合规与集体诉讼风险，也再次敲响医疗供应链数据治理警钟。"
+    },
+    {
+      "arch_impact": null,
+      "background": "前沿大模型竞争正从单纯堆叠参数转向强化学习（RL，通过反馈反复打磨推理能力）后训练与架构效率迭代。",
+      "channel": "公开官方（@elonmusk，2.8 小时内 1.69 万赞 /（精确曝光已省略））",
+      "detail": true,
+      "domain": "AI 产品与科技",
+      "facts": "Elon Musk 在 X 公布 xAI 最新模型产线进度：Grok 1.7T 正在 RL 阶段，将于下周以 Grok 4.8 发布（较 4.7 显著提升但尚未登顶）；采用循环（looped，让模型在推理或计算时多次复用层权重以增强深度）架构与大幅改进数据的 Grok 1.8T 将于下周完成预训练，3–4 周后以 Grok 4.9 发布；更大规模的循环架构模型 Grok 3.6T 将于平安夜启动训练，并称自研 C++ 基础设施栈正驱动产线高速运转。",
+      "finsec": false,
+      "first_source_at": "2026-12-18 09:57 CST（@elonmusk）",
+      "hard_gate": false,
+      "id": "n-20261218-15",
+      "links": [
+        {
+          "label": "@elonmusk 路线图公告",
+          "url": "https://x.com/elonmusk/status/2133743338071212488"
+        }
+      ],
+      "title": "xAI 公布 Grok 4.8 / 4.9 与 3.6T 循环架构训练路线图",
+      "wave": "午间",
+      "why": "这是 xAI 罕见给出精确到周的三代连续发布与训练时间表，且公开押注「循环架构 + C++ 底层栈」，标志前沿模型竞赛进入高节奏滚动交付阶段。"
+    },
+    {
+      "arch_impact": null,
+      "background": "AI 搜索厂商正加速向高留存的开发者工作流延伸，编程 Agent 已成为继对话之后商业化最清晰的战场。",
+      "channel": "公开官方（@AravSrinivas / Perplexity Blog）+ 媒体核验（SiliconANGLE）",
+      "detail": true,
+      "domain": "AI 产品与科技",
+      "facts": "Perplexity 正式推出编程 Agent「Perplexity for Engineering」，已通过 Mac 应用及 macOS/Linux CLI 向 Pro、Max 与 Enterprise 用户开放。该工具支持跨本地、远程主机与云端环境运行，可在同一任务中途无损切换不同厂商前沿模型，支持一键导入既有 SSH 配置、MCP（模型上下文协议，让 AI 标准化连接外部工具的接口）服务器与 Skills，并引入持久自主 Agent「Teammates」。",
+      "finsec": false,
+      "first_source_at": "2026-12-18 03:41 CST（@AravSrinivas）",
+      "hard_gate": false,
+      "id": "n-20261218-16",
+      "links": [
+        {
+          "label": "Perplexity 官方博客",
+          "url": "https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering"
+        },
+        {
+          "label": "@AravSrinivas 公告",
+          "url": "https://x.com/AravSrinivas/status/2133648796253040959"
+        },
+        {
+          "label": "SiliconANGLE 报道",
+          "url": "https://siliconangle.com/2026/12/17/perplexity-moves-into-vibe-coding-with-its-rival-to-claude-code-and-cursor/"
+        }
+      ],
+      "title": "Perplexity 发布编程 Agent「Perplexity for Engineering」，正面切入 Claude Code 与 Cursor 赛道",
+      "wave": "午间",
+      "why": "通过「跨厂模型混编 + 无缝承接既有 MCP/SSH 配置」，Perplexity 直接瞄准 Claude Code、Cursor 与 Codex 的存量开发者，编程 Agent 竞争从单模型绑定走向多模型编排。"
+    },
+    {
+      "arch_impact": null,
+      "background": "多模态视觉推理模型在细粒度动作与空间几何理解上的跃升，正在把原本需要专用科研模型的物理侧信道（side-channel，通过非直接信息泄露反推密钥）攻击变成通用能力。",
+      "channel": "关注流（@Polymarket，（精确曝光已省略）/时）+ 媒体核验（The Register / @KTLA）",
+      "detail": true,
+      "domain": "AI 安全",
+      "facts": "评测机构 Intelligence 公布小样本测试称，在手机屏幕完全不可见、仅从背部拍摄拇指微动视频的条件下，OpenAI GPT-6.3 Astra 在 5 段测试视频中有 4 段在 10 次猜测内命中正确的 4 位 iPhone PIN 码（其中 3 段在前 4 次猜测内命中）。测试为模型离线生成候选列表，并非真机绕过输入错误锁定延迟。",
+      "finsec": false,
+      "first_source_at": "2026-12-18 03:45 CST（@KTLA / The Register）",
+      "hard_gate": false,
+      "id": "n-20261218-17",
+      "links": [
+        {
+          "label": "The Register 报道",
+          "url": "https://www.theregister.com/security/2026/12/17/openais-gpt-63-astra-guesses-iphone-pins-from-videos-of-thumb-movements/5317387"
+        },
+        {
+          "label": "@Polymarket 快讯",
+          "url": "https://x.com/Polymarket/status/2133775763266478201"
+        }
+      ],
+      "title": "评测显示 OpenAI GPT-6.3 Astra 可仅凭拇指动作视频侧信道推测 iPhone 四位 PIN 码",
+      "wave": "午间",
+      "why": "即使样本规模有限，通用前沿模型开箱即用地完成视觉侧信道推理，意味着公共场合肩窥、监控画面与视频会议背景中的口令泄露风险被显著放大，终端认证需更依赖生物识别与硬件密钥。"
+    },
+    {
+      "arch_impact": "核心数据库底座高危暴露面：排查所有 Oracle 实例的 XML DB（XDB）监听端口并立即应用最新补丁（19.33 / 23.26.4 等修复版）。",
+      "background": "Oracle Database 广泛承载银行、政企核心账务与关键业务数据，其默认启用的 XML DB（XDB）组件长期暴露于企业内网乃至边界端口。",
+      "channel": "安全媒体与披露核验（BleepingComputer / The Register / Xint / @securityblvd）",
+      "detail": true,
+      "domain": "其他安全",
+      "facts": "Oracle 紧急修复编号为 CVE-2026-127507（CVSS 9.8，别称 Oracle24Shell）的未授权远程代码执行（RCE）漏洞。该缺陷自 2002 年 Oracle Database 9.2.0.1 引入并一直潜伏在默认配置直至 23.26.3.0，攻击者只需发送畸形 HTTP Authorization 头即可触发整数下溢与越界内存写并获取系统级权限；漏洞由 AI 渗透测试平台 Xint 经 ZDI 报告，技术分析已公开。",
+      "finsec": true,
+      "first_source_at": "2026-12-17 02:15 CST（BleepingComputer / Xint 披露，12-18 凌晨扩散）",
+      "hard_gate": false,
+      "id": "n-20261218-18",
+      "links": [
+        {
+          "label": "BleepingComputer 报道",
+          "url": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/"
+        },
+        {
+          "label": "Xint 技术披露",
+          "url": "https://xint.io/blog/oracle24shell-remote-code-execution"
+        },
+        {
+          "label": "The Register 报道",
+          "url": "https://www.theregister.com/security/2026/12/17/oracle-squashes-critical-database-bug-thats-been-lurking-since-2002/5317373"
+        }
+      ],
+      "title": "Oracle 修复潜伏 24 年的数据库默认配置未授权 RCE 漏洞「Oracle24Shell」（CVE-2026-127507，CVSS 9.8）",
+      "wave": "午间",
+      "why": "长达 24 年的默认配置未授权满分级 RCE 且由 AI 自动化漏洞平台挖出、细节已公开，金融与政企运维团队须立即核查 1521/XDB 暴露面并升级至已修复版本。"
+    }
+  ],
+  "papers": [
+    {
+      "dair_url": "https://x.com/dair_ai/status/2133575953712636080",
+      "short": "NavRSI（Agent Harness 多目标递归自改进）",
+      "url": "https://arxiv.org/html/2612.25663",
+      "what": "针对自改进 Agent 框架通常只优化任务成功率、忽视推理成本的局限，提出 NavRSI 多目标优化方法，同步联合优化任务成功率、安全性、Token 消耗与工具调用次数。",
+      "why": "在 SWE-bench Verified（使用 Gemini-4-Argon）上，与 Meta-Harness 取得同等解决率的同时，Token 消耗降低 43%、工具调用减少 26%，对降低生产级 Coding Agent 推理账单具直接参考价值。"
+    }
+  ],
+  "polfin": [
+    {
+      "angle": "芯片出口与国会监管",
+      "arch_impact": null,
+      "background": "美国商务部近期对华 AI 芯片许可审批与经第三地转运调查持续发酵，市场高度警惕华盛顿是否出台突发性更严禁令。",
+      "channel": "关注流（@cnnbrk / @CNN / @ABC）+ 媒体核验（CBS News）",
+      "detail": true,
+      "facts": "商务部长 Howard Lutnick 在参议院银行委员会接受长达三小时的两党质询，强硬辩护其对华芯片管制立场并回避部分追责；尽管两党议员普遍表示不满，华尔街交易员判断短期内不会落地更具破坏性的额外禁令，推动纳斯达克周四大涨逾 4%、英伟达单日飙升近 12%。",
+      "first_source_at": "2026-12-18 05:27 CST（@cnnbrk）",
+      "hard_gate": false,
+      "id": "pf-20261218-01",
+      "links": [
+        {
+          "label": "CBS News 听证会纪要",
+          "url": "https://www.cbsnews.com/live-updates/howard-lutnick-senate-hearing-nvidia-chips-jensen-huang/"
+        },
+        {
+          "label": "@cnnbrk 快讯",
+          "url": "https://x.com/cnnbrk/status/2133675593422033374"
+        }
+      ],
+      "title": "美商务部长 Lutnick 就英伟达对华芯片风波受参议院两党质询，纳指涨超 4%、英伟达飙升近 12%",
+      "wave": "晨间",
+      "why": "这体现出当前 AI 算力股定价高度受「政策不确定性溢价」主导：只要国会质询未转化为即刻行政收紧，情绪修复即可触发剧烈估值反弹。"
+    },
+    {
+      "angle": "平台监管与地方立法",
+      "arch_impact": null,
+      "background": "大型电商依赖第三方配送服务伙伴（DSP）规避直接雇佣责任的模式，长期是美国劳工与地方监管博弈焦点。",
+      "channel": "关注流（@nytimes / @business，（精确曝光已省略）/时）+ 媒体核验（CNBC）",
+      "detail": true,
+      "facts": "在纽约市长 Zohran Mamdani 支持下，纽约市议会批准全美首部针对亚马逊配送实践的监管法案，要求亚马逊交出对其末端配送承包商与安全标准的单边控制并承担相应合规义务；亚马逊此前警告可能被迫加收配送费。",
+      "first_source_at": "2026-12-18 05:27 CST（@business / @nytimes）",
+      "hard_gate": false,
+      "id": "pf-20261218-02",
+      "links": [
+        {
+          "label": "CNBC 报道",
+          "url": "https://www.cnbc.com/2026/12/17/nyc-delivery-protection-act-amazon-delivery.html"
+        },
+        {
+          "label": "@nytimes 快讯",
+          "url": "https://x.com/nytimes/status/2133677055040717193"
+        }
+      ],
+      "title": "纽约市议会通过全美首部监管亚马逊配送体系法案（Delivery Protection Act）",
+      "wave": "晨间",
+      "why": "纽约作为全美最大消费市场率先立规，若被其他进步派主导城市效仿，将直接推高平台物流履约成本并重塑美国零工与末端配送监管框架。"
+    },
+    {
+      "angle": "AI 算力资本化与私募信贷",
+      "arch_impact": null,
+      "background": "头部 AI 实验室算力资本开支已突破纯股权融资承载上限，华尔街私募信贷与投资银行正加速介入 GPU 资产抵押融资。",
+      "channel": "公开信号（X News / Reuters / Bloomberg）",
+      "detail": true,
+      "facts": "据路透与彭博消息，Anthropic 正就约 170 亿美元债务融资展开早期谈判，由高盛、Apollo Global Management 等机构牵头安排，资金将用于大规模采购英伟达算力芯片。",
+      "first_source_at": "2026-12-18 06:00 CST（Reuters / Investing.com）",
+      "hard_gate": false,
+      "id": "pf-20261218-03",
+      "links": [
+        {
+          "label": "Reuters / Investing.com 报道",
+          "url": "https://www.investing.com/news/stock-market-news/goldman-apollo-in-talks-for-anthropics-17-billion-chip-financing-bloomberg-news-reports-5090601"
+        }
+      ],
+      "title": "Anthropic 据报与高盛、Apollo 等洽谈 170 亿美元债务融资，专项采购英伟达芯片",
+      "wave": "晨间",
+      "why": "百亿美元级芯片专项债标志着 AI 军备竞赛正式进入「高杠杆基建金融化」阶段，既锁定英伟达中长期订单，也将算力折旧与商业化回款周期直接绑定至华尔街信贷市场。"
+    },
+    {
+      "angle": "国防科技与一级市场估值",
+      "arch_impact": null,
+      "background": "地缘冲突升级与美国国防预算向自主无人机、AI 指挥软件倾斜，推动新一代硅谷防务科技公司估值直逼传统军工巨头。",
+      "channel": "关注流（@Polymarket，（精确曝光已省略）/时）+ 媒体核验（Business Insider）",
+      "detail": true,
+      "facts": "据 Business Insider 与多方快讯，Anduril 预计在即将于 2027 年初启动的新一轮融资中估值超过 1,050 亿美元，最高瞄准 1,200 亿美元。",
+      "first_source_at": "2026-12-18 07:04 CST（@Polymarket / Business Insider）",
+      "hard_gate": false,
+      "id": "pf-20261218-04",
+      "links": [
+        {
+          "label": "Business Insider 报道",
+          "url": "https://www.businessinsider.com/anduril-valued-above-105-billion-in-upcoming-2027-round-2026-12"
+        },
+        {
+          "label": "@Polymarket 快讯",
+          "url": "https://x.com/Polymarket/status/2133699854069104832"
+        }
+      ],
+      "title": "国防科技独角兽 Anduril 据报在 2027 年初融资轮瞄准 1,050–1,200 亿美元估值",
+      "wave": "晨间",
+      "why": "若按千亿美元级别落地，Anduril 将成为全球估值最高的未上市防务科技公司之一，反映资本市场对「AI+无人化防务」长期财政订单的高度定价。"
+    },
+    {
+      "angle": "美国网络安全人事与参议院审查",
+      "arch_impact": null,
+      "background": "美国国家网络总监（ONCD）统筹联邦网络安全战略与关键基础设施防御协调，其任命需经参议院批准。",
+      "channel": "关注流（@CNN，（精确曝光已省略）/时）",
+      "detail": true,
+      "facts": "CNN 披露，特朗普提名执掌美国网络安全政策的人选 Kirsten Davies 曾在 2021 年 1 月至 2022 年期间于社交媒体宣扬 2020 年大选舞弊不实说法并转发 QAnon 相关内容，在确认听证会前面临舆论与国会审视。",
+      "first_source_at": "2026-12-18 06:46 CST（@CNN）",
+      "hard_gate": false,
+      "id": "pf-20261218-05",
+      "links": [
+        {
+          "label": "@CNN 报道",
+          "url": "https://x.com/CNN/status/2133695240741527639"
+        }
+      ],
+      "title": "特朗普提名的国家网络总监人选 Kirsten Davies 因历史 QAnon 与大选言论引发审查争议",
+      "wave": "晨间",
+      "why": "在美司法部旧系统刚遭 AI 辅助入侵、关键基建攻击频发的背景下，网络政策最高主管人选的政治争议可能拖慢联邦网安政策推进节奏。"
+    },
+    {
+      "angle": "反垄断与 AI 并购监管",
+      "arch_impact": null,
+      "background": "过去两年科技巨头多次通过「支付高额 IP 授权费 + 打包雇佣核心团队」的反向人才收购（reverse acquihire）方式吸收 AI 创企，以绕开传统并购反垄断审查。",
+      "channel": "公开官方（@JusticeATR / DOJ 新闻稿）+ X News 热点",
+      "detail": true,
+      "facts": "美国司法部反垄断司（DOJ）与联邦贸易委员会（FTC）发布联合政策声明，明确指出反向人才收购同样适用《克莱顿法》实质竞争审查标准；只要交易触及金额门槛，就必须依照《哈特-斯科特-罗迪诺法案》（HSR Act，美国大型并购事前申报审查制度）在交割前向两机构强制申报。",
+      "first_source_at": "2026-12-18 05:35 CST（@JusticeATR / DOJ）",
+      "hard_gate": false,
+      "id": "pf-20261218-06",
+      "links": [
+        {
+          "label": "美国司法部官方新闻稿",
+          "url": "https://www.justice.gov/opa/pr/justice-department-and-federal-trade-commission-issue-joint-statement-hsr-reportability"
+        },
+        {
+          "label": "@JusticeATR 官方声明",
+          "url": "https://x.com/JusticeATR/status/2133677485736796448"
+        }
+      ],
+      "title": "美司法部与 FTC 发布联合政策声明，明确科技巨头「反向人才收购」须履行 HSR 并购申报",
+      "wave": "午间",
+      "why": "两党与两机构联手堵死 AI 领域最常用的监管套利通道，未来大厂整合头部 AI 创业团队的交易周期、合规成本与被叫停风险将显著上升。"
+    },
+    {
+      "angle": "国家安全与基建韧性",
+      "arch_impact": null,
+      "background": "随着生成式与自主 AI 工具降低国家级与勒索团伙攻击门槛，欧美主要经济体正将金融、通信与电力系统的抗毁能力提升至全民应急层面。",
+      "channel": "关注流（@CNN，（精确曝光已省略）/时）+ 媒体核验（AP News）",
+      "detail": true,
+      "facts": "加拿大总理 Mark Carney 公开表示，随着 AI 赋能的网络威胁持续增长，针对银行、通信和电网等关键基础设施的攻击存在导致城市中心短时「断联」的可能性；加拿大联邦政府本周同步发布新版网络安全行动计划与指引，呼吁民众常备应急现金、纸质地图和离线数据备份（同时强调并非针对迫在眉睫的特定袭击）。",
+      "first_source_at": "2026-12-18 11:01 CST（@CNN / AP News）",
+      "hard_gate": false,
+      "id": "pf-20261218-07",
+      "links": [
+        {
+          "label": "AP News 报道",
+          "url": "https://apnews.com/article/canada-ai-cyberattacks-carney-cities-0596e3a38bed8e6a0b7f6a12c391e4a5"
+        },
+        {
+          "label": "@CNN 快讯",
+          "url": "https://x.com/CNN/status/2133759410027528689"
+        }
+      ],
+      "title": "加拿大总理 Carney 警告 AI 网络攻击或致城市断联，联邦政府吁民众备好现金与离线备份",
+      "wave": "午间",
+      "why": "G7 国家首脑罕见公开将 AI 网络攻击与「城市停摆、准备现金」挂钩，释放出主权级网络防御预算扩张与金融/公用事业抗毁合规进一步收紧的明确政策信号。"
+    },
+    {
+      "angle": "算力能源与电网监管",
+      "arch_impact": null,
+      "background": "美国中大西洋地区（尤其是北弗吉尼亚）集中了全球最密集的超大规模 AI 数据中心群，电力并网与峰值负荷已成算力扩张的头号瓶颈。",
+      "channel": "官方与媒体核验（PJM Inside Lines / AP News / The Register）+ X 讨论（@broadcastben_）",
+      "detail": true,
+      "facts": "服务 6,500 万人口、覆盖中大西洋至伊利诺伊州的美国最大区域电网运营商 PJM 发出警告称，受 AI 数据中心用电需求激增冲击，既有临时调度手段已难以为继；在明年夏季最炎热的高峰日，PJM 可能不得不切断数据中心供电，以避免华盛顿特区都会区等核心区域出现大范围轮流停电。",
+      "first_source_at": "2026-12-18 05:07 CST（AP News / PJM / X 讨论）",
+      "hard_gate": false,
+      "id": "pf-20261218-08",
+      "links": [
+        {
+          "label": "AP News 报道",
+          "url": "https://apnews.com/article/pjm-states-data-centers-power-electricity-transmission-outages-e7c300d2645e4e9cbeaa42231fc68a00"
+        },
+        {
+          "label": "PJM 官方说明",
+          "url": "https://insidelines.pjm.com/we-are-at-a-reliability-crossroads/"
+        },
+        {
+          "label": "@broadcastben_ 讨论",
+          "url": "https://x.com/broadcastben_/status/2133752600520466657"
+        }
+      ],
+      "title": "美国最大电网运营商 PJM 警告数据中心用电激增，明夏或被迫对数据中心限电以防轮流停电",
+      "wave": "午间",
+      "why": "算力扩张的硬约束正从芯片转向电网调度权：若大用户数据中心在夏季峰值面临优先切负荷，超大规模云厂的 SLA（服务等级协议）风险、储能与自建核电/燃机资本开支将被市场重新定价。"
+    }
+  ],
+  "schema": "qianji.briefing.daily.v1",
+  "sources": [
+    "anthropic.com",
+    "x.com",
+    "huggingface.co",
+    "claude.dev",
+    "theblock.co",
+    "security.com",
+    "cve.org",
+    "cbc.ca",
+    "github.com",
+    "bleepingcomputer.com",
+    "oag.ca.gov",
+    "cbsnews.com",
+    "cnbc.com",
+    "investing.com",
+    "businessinsider.com",
+    "arxiv.org",
+    "DAIR.AI",
+    "GitStock",
+    "GitHub Trending",
+    "perplexity.ai",
+    "siliconangle.com",
+    "theregister.com",
+    "xint.io",
+    "justice.gov",
+    "apnews.com",
+    "insidelines.pjm.com"
+  ],
+  "summary": "AI 产品：Anthropic 推出「Claude Conjectures」，公布数百条由 Claude 辅助生成的分子生物学候选假设并提供最高 1 亿美元科研验证资助；Mistral AI 基于 NVIDIA Nemotron 4 发布开源模型 NemoChonk-Flash-422B 与 Nano-95B；Meta 通过 Meta Model API 向开发者开放 Muse Realtime Voice 实时语音对话接口；Google DeepMind 推出基于 Gemma 4 的生物医学开源嵌入模型 EmbeddingGemma；Anthropic 亦发布长会话 Claude Code 仓库配置与可信工作流深度指南。AI 安全与密码学：以太坊基金会研究员 Justin Drake 披露内部发现针对椭圆曲线密码学（ECC）的「更具毁灭性」攻击（细节暂未公开），加速加密与金融基建后量子迁移紧迫性；Cloudflare Tunnel 同步推出后量子 ML-DSA-44 证书 opt-in 公测；Symantec 披露名为 Mooncrack 的攻击活动正针对暴露公网的 AI 网关（如 LiteLLM）实施 MCP 代码注入与云凭证窃取。安全：Node.js 26 爆出内置 JSON.parse() 未认证远程代码执行高危漏洞 CVE-2026-143945（CVSS 9.8），须立即升级至 26.15.1；PHP 修复 Apache mod_php 两个高危 RCE 漏洞；加拿大阿尔伯塔省政府遭窃取约 500GB 居民隐私数据外泄，雅培癌症诊断业务数据泄露据报波及 1,450 万人。政治金融：美国商务部长 Lutnick 就英伟达对华芯片出口接受参议院银行委员会两党质询，市场解读短期无更严厉即刻禁令，纳指涨超 4%、英伟达飙升近 12%；纽约市议会通过全美首部监管亚马逊配送体系的法案；Anthropic 据报与高盛、Apollo 等洽谈 170 亿美元债务融资用于采购英伟达芯片；国防科技公司 Anduril 据报在 2027 年初融资轮瞄准 1,050–1,200 亿美元估值。 午间增量：AI 产品方面，Elon Musk 公布 xAI 路线图——Grok 1.7T 下周以 Grok 4.8 发布，循环架构的 Grok 1.8T 约 3–4 周后以 Grok 4.9 发布，Grok 3.6T 将于平安夜启动训练；Perplexity 推出编程 Agent「Perplexity for Engineering」，支持任务中途跨厂切换模型与导入 SSH/MCP 配置。AI 安全与基础安全方面，评测机构 Intelligence 显示 OpenAI GPT-6.3 Astra 可仅凭手机背部拇指微动视频在 5 组测试中 4 次猜中 iPhone 4 位 PIN 码；Oracle 修复潜伏 24 年的默认配置未授权 RCE 漏洞「Oracle24Shell」（CVE-2026-127507，CVSS 9.8）。政治金融方面，美国司法部与 FTC 联合声明将科技巨头「反向人才收购」纳入 HSR 反垄断申报范围；加拿大总理 Carney 警告 AI 网络攻击或致城市短时断联并呼吁民众准备现金与离线备份；美国最大电网运营商 PJM 警告数据中心用电激增，明夏或被迫对数据中心限电以防轮流停电。",
+  "timezone": "Asia/Shanghai",
+  "updated_at": "2026-12-18T12:51:59+08:00",
+  "wave": "午间"
+}
