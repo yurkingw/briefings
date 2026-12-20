@@ -1,0 +1,378 @@
+{
+  "date": "2026-12-20",
+  "github": {
+    "meta": {
+      "archive": "skipped_no_morning_run",
+      "note": "周日晨报未运行，待次日晨报更新"
+    },
+    "newcomers": [],
+    "rising": []
+  },
+  "metrics": {
+    "finsec": 4,
+    "gh_newcomers": 0,
+    "gh_rising": 0,
+    "hard_gate": 2,
+    "home_related": "2/13",
+    "news": 9,
+    "news_detail": 9,
+    "news_detail_morning": 0,
+    "news_detail_noon": 9,
+    "news_morning": 0,
+    "news_noon": 9,
+    "papers": 0,
+    "polfin": 4,
+    "polfin_detail": 4,
+    "polfin_detail_morning": 0,
+    "polfin_detail_noon": 4,
+    "polfin_morning": 0,
+    "polfin_noon": 4
+  },
+  "news": [
+    {
+      "arch_impact": null,
+      "background": "Birch and Swinnerton-Dyer（BSD）猜想是克雷数学研究所悬赏 100 万美元的七大千禧年数学难题之一，前沿实验室正将 AI 推理与形式化证明验证推向纯数学最高难度领域。",
+      "channel": "关注流（@Polymarket）+ 公开官方（@sama / @gdb）",
+      "detail": true,
+      "domain": "AI 产品与科技",
+      "facts": "Sam Altman（@sama）与 Greg Brockman（@gdb）公开一篇由 OpenAI 发布的 896 页 alphaXiv 预印本，宣称给出有理数域椭圆曲线 BSD 秩猜想（代数秩等于解析秩）的证明，并已在 GitHub 仓库 openai/math 的 PR #10 中提交对应的 Lean（计算机可验证数学证明语言）形式化代码；该证明目前处于公开预印本阶段，尚待数学界同行严格审验。",
+      "finsec": false,
+      "first_source_at": "2026-12-20 09:23 CST（@sama）",
+      "hard_gate": false,
+      "id": "n-20261220-01",
+      "links": [
+        {
+          "label": "alphaXiv 预印本页面",
+          "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture"
+        },
+        {
+          "label": "@sama 公告",
+          "url": "https://x.com/sama/status/2134459705598894566"
+        },
+        {
+          "label": "openai/math PR #10",
+          "url": "https://github.com/openai/math/pull/10"
+        }
+      ],
+      "title": "OpenAI 公开 896 页预印本提出千禧年难题「BSD 秩猜想」证明，并同步提交 Lean 形式化代码",
+      "wave": "午间",
+      "why": "若其核心引理与 Lean 形式化部分经受住数学界核查，将标志着前沿 AI 数学推理从竞赛题正式跨入人类百年未解的顶层基础研究，也进一步确立「AI 生成 + 形式化验证」的新科研范式。"
+    },
+    {
+      "arch_impact": null,
+      "background": "桌面端 Computer Use（计算机操作 Agent）正成为大模型厂商争夺企业与个人高频工作流的新入口，Windows 生态覆盖率远高于 macOS。",
+      "channel": "公开官方（@sama / @gdb / @ChatGPT / @OpenAIDevs）",
+      "detail": true,
+      "domain": "AI 产品与科技",
+      "facts": "OpenAI 通过 @ChatGPT 与 @OpenAIDevs 宣布桌面计算机操控功能 Skydive 正式支持 Windows 版 ChatGPT 桌面应用，并推出假期开放活动：即日起至 1 月 2 日，Windows 与 Mac 端 Plus 及 Business Standard 订阅用户每周可免费体验最多 1 小时（计入免费额度）；@sama 与 @gdb 随后转发确认。",
+      "finsec": false,
+      "first_source_at": "2026-12-19 04:55 CST（@ChatGPT）；12-20 05:45 CST（@sama 放大）",
+      "hard_gate": false,
+      "id": "n-20261220-02",
+      "links": [
+        {
+          "label": "@ChatGPT 官方公告",
+          "url": "https://x.com/ChatGPT/status/2134029835479499198"
+        },
+        {
+          "label": "@sama 转发确认",
+          "url": "https://x.com/sama/status/2134404866571399541"
+        }
+      ],
+      "title": "OpenAI 上线 Skydive Windows 桌面版，并向 Plus 与 Business Standard 用户开放假期免费试用",
+      "wave": "午间",
+      "why": "将电脑操控 Agent 下沉至 Windows 并开放至中档付费订阅，大幅降低了普通办公用户与开发者测试跨应用自动化工作流的门槛，直接与 Google Mac 版 Gemini 及 Claude Computer Use 形成全平台对攻。"
+    },
+    {
+      "arch_impact": null,
+      "background": "昨日 Anthropic 宣布自下代 Opus 起屏蔽 LLM 预训练研究并放慢公开模型的 AI 研发能力增长，已在开发者与科研界引发强烈反弹及 #declaude 退订讨论。",
+      "channel": "关注流（@Polymarket / @MatthewBerman）+ 公开官方（@NVIDIAAI）",
+      "detail": true,
+      "domain": "AI 安全",
+      "facts": "NVIDIA 官方 AI 账号 @NVIDIAAI 发布 CEO 黄仁勋强调「开源对研究不可或缺」的视频片段并配文「Trying to restrict research confuses us.（试图限制研究令我们困惑）」，迅速斩获逾 1.26 万赞；同日 @NVIDIAAI 还发布开源项目 NVIDIA-Labs Open Computer Agent（NOCA），提出在模型外部署五项控制机制以约束 Agent 行为边界。",
+      "finsec": false,
+      "first_source_at": "2026-12-20 09:18 CST（@NVIDIAAI）",
+      "hard_gate": false,
+      "id": "n-20261220-03",
+      "links": [
+        {
+          "label": "@NVIDIAAI 原帖",
+          "url": "https://x.com/NVIDIAAI/status/2134458337437864235"
+        },
+        {
+          "label": "@NVIDIAAI NOCA 框架帖",
+          "url": "https://x.com/NVIDIAAI/status/2134419454968971293"
+        }
+      ],
+      "title": "NVIDIA AI 官方账号正面回击 Anthropic 限制研究政策，并开源 Agent 外部安全框架 NOCA（昨日续报）",
+      "wave": "午间",
+      "why": "作为 Anthropic 的核心算力供应商与合作方，NVIDIA 公开站队开放研究路线，将「闭源能力限流 vs. 开放生态 + 外部护栏（如 NOCA）」之争推向产业链上游正面交锋。"
+    },
+    {
+      "arch_impact": null,
+      "background": "随着 AI 编程代理（Coding Agent）在开发者中迅速普及，其官方开源仓库与问题追踪区已成为高价值社工与供应链投毒目标。",
+      "channel": "公开安全媒体（@BleepinComputer）",
+      "detail": true,
+      "domain": "AI 安全",
+      "facts": "据 BleepingComputer 披露，攻击者正盯上 OpenAI Codex 与 Claude Code 的 GitHub Bug 报告帖子，在评论区冒充热心贡献者或官方维护者提供所谓「临时修复脚本/补丁链接」，诱导遇到故障的开发者在本地执行，实际载荷为信息窃取与恶意软件。",
+      "finsec": false,
+      "first_source_at": "2026-12-19 23:26 CST（@BleepinComputer）",
+      "hard_gate": false,
+      "id": "n-20261220-04",
+      "links": [
+        {
+          "label": "BleepingComputer 报道",
+          "url": "https://www.bleepingcomputer.com/news/security/github-fixes-in-openai-codex-claude-code-bug-reports-push-malware/"
+        },
+        {
+          "label": "@BleepinComputer 推文",
+          "url": "https://x.com/BleepinComputer/status/2134309479617376616"
+        }
+      ],
+      "title": "攻击者在 OpenAI Codex 与 Claude Code 的 GitHub Bug 反馈区冒充「修复补丁」投递恶意软件",
+      "wave": "午间",
+      "why": "开发者在排查 CLI/Agent 工具报错时往往直接复制粘贴 GitHub Issue 评论里的命令，此类针对头部 AI 编程工具社区的定向投毒极易导致本机 SSH 密钥、云 API Token 与代码仓库凭据批量失陷。"
+    },
+    {
+      "arch_impact": null,
+      "background": "vLLM 是当前最主流的开源大模型推理服务框架之一，其跨硬件平台的 CI/CD（持续集成/持续交付）自托管构建节点直接关系到下游镜像与发布包安全。",
+      "channel": "公开安全源（@TheHackersNews / Vanta）",
+      "detail": true,
+      "domain": "AI 安全",
+      "facts": "安全厂商 Vanta 披露，vLLM 的 Intel GPU 基础设施 CI/CD 流水线存在一处 CVSS 10.0（最高危等级）漏洞：外部攻击者仅需在 GitHub 上发表一条特定评论，即可触发不安全的自动化工作流，进而获取构建机 Root 权限、窃取凭据并威胁下游供应链。",
+      "finsec": false,
+      "first_source_at": "2026-12-19 19:00 CST（@TheHackersNews）",
+      "hard_gate": false,
+      "id": "n-20261220-05",
+      "links": [
+        {
+          "label": "Vanta 技术分析",
+          "url": "https://www.vanta.com/resources/pull-the-trigger-critical-cvss-10-0-vulnerability-in-vllms-intel-gpu-infrastructure-ci"
+        },
+        {
+          "label": "@TheHackersNews 告警",
+          "url": "https://x.com/TheHackersNews/status/2134242350163714469"
+        }
+      ],
+      "title": "vLLM Intel GPU CI/CD 基础设施曝 CVSS 10.0 满分漏洞：单条 GitHub 评论即可触发 Root 接管",
+      "wave": "午间",
+      "why": "AI 推理底座项目的自托管 GPU Runner 往往拥有高权限密钥且难以与公共 PR/Issue 事件完全隔离，此次满分漏洞为所有维护自托管 GPU CI 的开源 AI 项目敲响警钟。"
+    },
+    {
+      "arch_impact": "核心公网 Linux 宿主机与边界网关不得再依赖禁用 MPTCP 作为缓解，须立即核对内核补丁水位并排期升级。",
+      "background": "CVE-2026-98432 是 Linux 内核 TCP 协议栈中的远程释放后重用（Use-After-Free）严重漏洞，此前不少运维团队试图通过关闭 Multipath TCP（MPTCP，多路径传输控制协议）作为临时缓解措施。",
+      "channel": "公开安全源（@TheHackersNews / Akamai）",
+      "detail": true,
+      "domain": "其他安全",
+      "facts": "Google Project Zero 研究人员在实验环境中证实，即便服务器已禁用 MPTCP，攻击者仍可通过单条普通 TCP 连接触发 CVE-2026-98432；安全媒体 The Hacker News 与 Akamai 均警示临时配置规避已失效，必须尽快升级已修补的内核版本。",
+      "finsec": true,
+      "first_source_at": "2026-12-19 15:26 CST（@TheHackersNews）",
+      "hard_gate": true,
+      "id": "n-20261220-06",
+      "links": [
+        {
+          "label": "The Hacker News 报道",
+          "url": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html"
+        },
+        {
+          "label": "Akamai 漏洞分析",
+          "url": "https://www.akamai.com/blog/security-research/cve-2026-98432-remote-uaf-linux-kernels-tcp-stack"
+        },
+        {
+          "label": "@TheHackersNews 告警",
+          "url": "https://x.com/TheHackersNews/status/2134188693586108730"
+        }
+      ],
+      "title": "Linux 内核 CVSS 9.8 远程漏洞 CVE-2026-98432 攻击面扩大：禁用 MPTCP 仍可单 TCP 连接触发（金融硬门槛）",
+      "wave": "午间",
+      "why": "该漏洞位于公网暴露面最广的 Linux TCP 协议栈且可达 CVSS 9.8，临时缓解措施失效意味着银行、交易所、支付网关与云宿主机的内核热补丁与紧急重启窗口被大幅压缩。"
+    },
+    {
+      "arch_impact": "排查所有 Python 服务中的 grpcio 依赖版本，优先对暴露于跨区或半信任网络的 AsyncIO gRPC 服务升级至 1.84.5 / 1.85.5 / 1.86.1。",
+      "background": "gRPC 是微服务与金融/AI 内部 RPC 通信的核心协议框架，Python 生态大量用于 AI 推理网关、风控与数据服务。",
+      "channel": "公开官方安全公告（GitHub GHSA / @TheHackersNews）",
+      "detail": true,
+      "domain": "其他安全",
+      "facts": "gRPC 官方发布安全公告 GHSA-7cp4-9h55-9589（CVE-2026-149818，CVSS 9.2），指出 grpcio Python 实现存在严重缺陷，可被用于绕过应用层认证保护、导致 AsyncIO 服务端中断，并在特定条件下存在远程代码执行（RCE）风险；官方要求尽快将 grpcio 升级至 1.84.5、1.85.5 或 1.86.1。",
+      "finsec": true,
+      "first_source_at": "2026-12-19 15:30 CST（@TheHackersNews）",
+      "hard_gate": true,
+      "id": "n-20261220-07",
+      "links": [
+        {
+          "label": "gRPC 官方安全公告 GHSA",
+          "url": "https://github.com/grpc/grpc/security/advisories/GHSA-7cp4-9h55-9589"
+        },
+        {
+          "label": "@TheHackersNews 告警",
+          "url": "https://x.com/TheHackersNews/status/2134189492638494972"
+        }
+      ],
+      "title": "gRPC Python 曝 CVSS 9.2 高危漏洞 CVE-2026-149818：可绕过应用层认证并中断 AsyncIO 服务（金融硬门槛）",
+      "wave": "午间",
+      "why": "认证绕过叠加潜在 RCE 直接威胁基于 Python gRPC 构建的内部风控接口、清结算微服务与模型推理集群，需立即纳入依赖清查与紧急发版。"
+    },
+    {
+      "arch_impact": null,
+      "background": "后量子密码（PQC，Post-Quantum Cryptography，可抵御量子计算破解的新一代加密算法）此前普遍被视为 2030 年前后的中长期合规工程。",
+      "channel": "公开官方博客（Microsoft Security Blog）+ X News",
+      "detail": true,
+      "domain": "其他安全",
+      "facts": "微软 Azure CTO 兼副 CISO Mark Russinovich 在微软安全官方博客发文，宣布将关键产品的抗量子密码迁移期限从原定的 2029 年提前至 2027 年底；文章明确指出，前沿 AI 实验室近期发现 AI 能够找到针对密码学底层数学的新攻击路径，叠加 NSA 警示，使现有加密算法提前面临实质风险。",
+      "finsec": true,
+      "first_source_at": "2026-12-19 04:00 CST（Microsoft Security Blog / X News）",
+      "hard_gate": false,
+      "id": "n-20261220-08",
+      "links": [
+        {
+          "label": "Microsoft 安全官方博客",
+          "url": "https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/"
+        },
+        {
+          "label": "X News 聚合页",
+          "url": "https://x.com/i/trending/2133981216634540443"
+        }
+      ],
+      "title": "微软将抗量子密码（PQC）迁移截止期从 2029 年大幅提前至 2027 年底，直指 AI 加速密码学攻击风险",
+      "wave": "午间",
+      "why": "头部云厂将「AI 发现数学漏洞」与量子威胁并列并提前两年锁定截止期，意味着金融、政务与大型企业的 TLS、密钥管理与硬件安全模块（HSM）改造时间表将被迫整体前移。"
+    },
+    {
+      "arch_impact": null,
+      "background": "中小规模独立 PaaS/共享托管商常托管大量企业 Web 应用、数据库与第三方 API 凭据，一旦基础设施层失守极易引发连锁供应链泄露。",
+      "channel": "公开官方通告（alwaysdata）+ @TheHackersNews",
+      "detail": true,
+      "domain": "其他安全",
+      "facts": "法国云托管商 alwaysdata 发布官方安全通告证实遭遇 12 月 15 日重大入侵事件，攻击者在逾 30 小时内对托管环境具备广泛访问权限；公司在 12 月 19 日更新中澄清，平台托管的账户、邮箱与 SSH/FTP 密码以哈希存储未明文暴露，但最危险的是客户应用文件中以明文存放的配置文件、环境变量、第三方 API 密钥、数据库凭据与 SSH 私钥，要求客户优先全量轮换。",
+      "finsec": true,
+      "first_source_at": "2026-12-19 18:00 CST（@TheHackersNews）",
+      "hard_gate": false,
+      "id": "n-20261220-09",
+      "links": [
+        {
+          "label": "alwaysdata 官方安全通告",
+          "url": "https://help.alwaysdata.com/en/blog/2026-12-18-security-bulletin-december-15-intrusion/"
+        },
+        {
+          "label": "@TheHackersNews 告警",
+          "url": "https://x.com/TheHackersNews/status/2134227246714179602"
+        }
+      ],
+      "title": "法国云托管商 alwaysdata 证实遭逾 30 小时重大入侵，敦促客户立即轮换应用明文密钥与 SSH 密钥",
+      "wave": "午间",
+      "why": "30 小时以上的全量持久化访问窗口意味着托管在其上的任何第三方 SaaS/支付/云 API Token 都可能已被批量打包外泄，上下游合作方需关注异常调用与密钥吊销。"
+    }
+  ],
+  "papers": [],
+  "polfin": [
+    {
+      "angle": "芯片出口管制与供应链",
+      "arch_impact": null,
+      "background": "美国对华先进 AI 芯片出口管制近期在白宫经济与国安团队间反复拉锯，同时直接冲击中国云巨头上游高带宽内存（HBM）与存储芯片的配套采购需求。",
+      "channel": "公开权威媒体（@Reuters / @theinformation）",
+      "detail": true,
+      "facts": "路透社报道，特朗普表态称美国财长 Scott Bessent 与商务部长 Howard Lutnick 已「摆平（straightened out）」围绕对华芯片出口政策的内部争议；几乎同期，The Information 独家披露，受美国出口限制导致 AI 芯片供应受阻影响，阿里巴巴、字节跳动与腾讯正推动缩减与三星、SK 海力士签署的长期存储芯片采购合约。",
+      "first_source_at": "2026-12-19 14:10 CST（@Reuters）；12-20 04:30 CST（@theinformation）",
+      "hard_gate": false,
+      "id": "pf-20261220-01",
+      "links": [
+        {
+          "label": "@Reuters 报道推文",
+          "url": "https://x.com/Reuters/status/2134236061026959579"
+        },
+        {
+          "label": "@theinformation 独家推文",
+          "url": "https://x.com/theinformation/status/2134385799613280333"
+        }
+      ],
+      "title": "特朗普称财长与商务部长已摆平对华芯片出口分歧；同期阿里、字节、腾讯据悉寻求缩减三星与 SK 海力士长期存储合约",
+      "wave": "午间",
+      "why": "这既说明白宫内部就对华芯片出口口径趋于统一，也首次显现出口管制正向存储芯片等二级供应链传导，可能打破缺货周期中存储大厂锁定的多年期长约预期。"
+    },
+    {
+      "angle": "AI 算力金融与债务结构",
+      "arch_impact": null,
+      "background": "随着 AI 数据中心资本开支迈向数千亿美元量级，芯片厂商与华尔街私募信贷机构正通过表外融资与资产抵押结构撬动巨额买方算力投资。",
+      "channel": "公开权威媒体（@theinformation）",
+      "detail": true,
+      "facts": "The Information 独家报道，私募巨头 Apollo 与高盛（Goldman Sachs）正在为英伟达高达 5,000 亿美元的芯片融资计划设计一种非常规债务结构，以吸引机构投资者认购；核心难点在于英伟达此次提供的损失兜底（backstop）规模小于以往交易，令部分贷款机构感到不安。",
+      "first_source_at": "2026-12-20 00:30 CST（@theinformation）",
+      "hard_gate": false,
+      "id": "pf-20261220-02",
+      "links": [
+        {
+          "label": "@theinformation 独家推文",
+          "url": "https://x.com/theinformation/status/2134325395184922748"
+        }
+      ],
+      "title": "Apollo 与高盛据悉为英伟达 5,000 亿美元芯片融资计划设计非常规债务结构，焦点在于兜底收窄",
+      "wave": "午间",
+      "why": "英伟达收窄兜底而华尔街被迫创新债务结构，折射出 AI 算力基建的信贷风险正从芯片巨头资产负债表向私募信贷与债市投资者转移，成为检验 AI 资本开支周期可持续性的关键风向标。"
+    },
+    {
+      "angle": "地缘制裁与能源贸易",
+      "arch_impact": null,
+      "background": "美国政府持续收紧针对古巴政权的次级金融与能源贸易制裁，近期将执法范围扩展至经由第三方合资企业流向古巴的中国新能源设备及涉俄石油通道。",
+      "channel": "公开官方通告（美国国务院）+ X News",
+      "detail": true,
+      "facts": "美国国务院发布官方事实清单（Fact Sheet），宣布制裁 11 家实体与 5 名个人，精准打击古巴政权的金融协助者与经济支撑网络，点名包括进口中国太阳能电池板的古巴企业（如 Sociedad Mercantil Albus SA 及合资企业 Sumai SA）以及涉俄石油相关运作。",
+      "first_source_at": "2026-12-19 06:00 CST（U.S. Department of State）",
+      "hard_gate": false,
+      "id": "pf-20261220-03",
+      "links": [
+        {
+          "label": "美国国务院官方 Fact Sheet",
+          "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/further-sanctions-on-the-cuban-regimes-financial-facilitators-and-economic-enablers-fact-sheet/"
+        },
+        {
+          "label": "X News 聚合页",
+          "url": "https://x.com/i/trending/2134374646988394607"
+        }
+      ],
+      "title": "美国国务院制裁 11 家实体与 5 名个人，打击古巴进口中国太阳能电池板及涉俄石油金融网络",
+      "wave": "午间",
+      "why": "此举把新能源光伏设备跨境贸易与金融清算渠道直接纳入美方涉古、涉俄制裁清单，增加了中国光伏出口商与拉美跨境贸易融资银行的合规审查与次级制裁敞口。"
+    },
+    {
+      "angle": "央行独立性与货币政策",
+      "arch_impact": null,
+      "background": "白宫与美联储之间的货币政策博弈长期牵动美债收益率与美元资产定价，行政分支公开点名撤换美联储理事直接触及央行独立性底线。",
+      "channel": "公开新闻源（X News / 主流媒体）",
+      "detail": true,
+      "facts": "据 X News 及多家媒体报道，特朗普在与韩国总统李在明（Lee Jae Myung）会晤期间公开呼吁以「不称职及欺诈指控」为由解雇美联储理事 Lisa Cook，并直接将撤换她与要求美联储降息、宣称可节省 2 万亿美元联邦国债利息支出挂钩。",
+      "first_source_at": "2026-12-19 10:00 CST（X News）",
+      "hard_gate": false,
+      "id": "pf-20261220-04",
+      "links": [
+        {
+          "label": "X News 聚合页",
+          "url": "https://x.com/i/trending/2134067350056116228"
+        },
+        {
+          "label": "Korea Herald 峰会报道",
+          "url": "https://www.koreaherald.com/article/10974787"
+        }
+      ],
+      "title": "特朗普在与韩国总统李在明会晤期间呼吁解雇美联储理事 Lisa Cook，并将其与降息及削减国债挂钩",
+      "wave": "午间",
+      "why": "在 5 年期实际利率处于高位的敏感窗口期，白宫高层再度向美联储理事会施压并把人事去留绑定降息诉求，将加剧市场对美联储独立性与 2027 年利率路径的政治溢价定价。"
+    }
+  ],
+  "schema": "qianji.briefing.daily.v1",
+  "sources": [
+    "alphaxiv.org",
+    "github.com",
+    "bleepingcomputer.com",
+    "vanta.com",
+    "thehackernews.com",
+    "microsoft.com",
+    "help.alwaysdata.com",
+    "reut.rs",
+    "state.gov",
+    "x.com"
+  ],
+  "summary": "午间首版（周日晨报未运行）：AI 产品方面，OpenAI 公开 896 页预印本并提交 Lean 形式化代码，提出千禧年数学难题「BSD 秩猜想」证明（尚待数学界同行评议）；OpenAI 同步上线 Skydive Windows 版并向 Plus/Business Standard 用户开放假期免费试用。AI 安全方面，NVIDIA AI 官方账号正面回击 Anthropic 限制预训练研究政策（「试图限制研究令我们困惑」）并开源 Agent 安全控制框架 NOCA，引发 #declaude 论战升级；攻击者被曝在 OpenAI Codex 与 Claude Code 的 GitHub Bug 反馈区伪装补丁投递恶意软件；vLLM Intel GPU CI/CD 基础设施曝出 CVSS 10.0 满分漏洞。基础安全方面，Google Project Zero 证实禁用 MPTCP 仍可单 TCP 连接触发 Linux 内核 CVSS 9.8 漏洞 CVE-2026-98432；gRPC Python 曝 CVSS 9.2 认证绕过漏洞 CVE-2026-149818；微软以 AI 加速密码学攻击风险为由将抗量子密码（PQC）截止期从 2029 年提前至 2027 年底；法国托管商 alwaysdata 证实遭逾 30 小时入侵。政治金融方面，特朗普称财长与商务部长已摆平对华芯片出口分歧，同期阿里、字节、腾讯据悉正缩减与三星/SK 海力士长期存储合约；Apollo 与高盛正为英伟达 5,000 亿美元芯片融资计划设计非常规债务结构；美国国务院制裁 11 家实体与 5 名个人打击古巴进口中国太阳能板及涉俄石油网络；特朗普呼吁解雇美联储理事 Lisa Cook 并与降息挂钩。",
+  "timezone": "Asia/Shanghai",
+  "updated_at": "2026-12-20T12:48:00+08:00",
+  "wave": "午间"
+}
