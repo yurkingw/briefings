@@ -1,14 +1,20 @@
 {% import "macros.njk" as ui with context %}
+{% set isDaily = briefing.date %}
 {% set gh = briefing.github if briefing.github else {} %}
 {% set rising = gh.rising if gh.rising else [] %}
 {% set newcomers = gh.newcomers if gh.newcomers else [] %}
 {% set risingInsight = rising | boardInsight(gh.meta, "rising") %}
 {% set newInsight = newcomers | boardInsight(gh.meta, "newcomers") %}
+{% set ghSummaryLines = gh | dailyGithubSummary if isDaily else [] %}
 
 <div class="sub-tabs seg" role="tablist" aria-label="GitHub">
-  <button type="button" role="tab" id="tab-gh-rising" aria-controls="gh-rising" aria-selected="true" tabindex="0">{{ labels.trending }}</button>
+  <button type="button" role="tab" id="tab-gh-rising" aria-controls="gh-rising" aria-selected="true" tabindex="0">{{ labels.trending }}{% if isDaily %} <span class="tab-count">{{ rising.length }}</span>{% endif %}</button>
   <span class="seg-gap" aria-hidden="true">·</span>
-  <button type="button" role="tab" id="tab-gh-newcomers" aria-controls="gh-newcomers" aria-selected="false" tabindex="-1">{{ labels.newcomers }}</button>
+  <button type="button" role="tab" id="tab-gh-newcomers" aria-controls="gh-newcomers" aria-selected="false" tabindex="-1">{{ labels.newcomers }}{% if isDaily %} <span class="tab-count">{{ newcomers.length }}</span>{% endif %}</button>
+  {% if isDaily %}
+  <span class="seg-gap" aria-hidden="true">·</span>
+  <button type="button" role="tab" id="tab-gh-summary" aria-controls="gh-summary" aria-selected="false" tabindex="-1">{{ labels.summary }}</button>
+  {% endif %}
 </div>
 
 {% macro repoRows(items, kind) %}
@@ -68,6 +74,52 @@
 </div>
 {% endmacro %}
 
+{% macro dailyRepoDetails(items, kind) %}
+<div class="gh-details">
+  {% for item in items %}
+  {% set status = item | statusParts %}
+  {% set ownerTags = item | dailyOwnerTags %}
+  {% set metrics = item | dailyGithubMetrics(kind) %}
+  <article class="gh-detail" id="gh-{{ kind }}-{{ item.rank }}">
+    <div class="card-meta-row">
+      <p class="card-kicker">#{{ item.rank }}</p>
+      <p class="brf-status-row">
+        <span class="brf-status"{% if status.who | textLang %} lang="zh-Hans"{% endif %}>{{ status.who }}</span>
+        {% if status.break %}<span class="brf-status brf-status-gate" data-tone="danger"{% if status.break | textLang %} lang="zh-Hans"{% endif %}>{{ status.break }}</span>{% endif %}
+      </p>
+    </div>
+    <h3 class="card-title"><span class="detail-title">{{ item.repo }}</span></h3>
+    {% if ownerTags or item.slogan or metrics or item.what or item.why or item.url %}
+    <dl class="brf-properties">
+      {% if ownerTags %}
+      <div class="brf-properties-row"><dt>Owner</dt><dd{% if ownerTags | textLang %} lang="zh-Hans"{% endif %}>{{ ownerTags }}</dd></div>
+      {% endif %}
+      {% if item.slogan %}
+      <div class="brf-properties-row"><dt>Slogan</dt><dd{% if item.slogan | textLang %} lang="zh-Hans"{% endif %}>{{ item.slogan }}</dd></div>
+      {% endif %}
+      {% if metrics %}
+      <div class="brf-properties-row"><dt>Metrics</dt><dd>{{ metrics }}</dd></div>
+      {% endif %}
+      {% if item.what %}
+      <div class="brf-properties-row"><dt>{{ labels.what }}</dt><dd{% if item.what | textLang %} lang="zh-Hans"{% endif %}>{{ item.what }}</dd></div>
+      {% endif %}
+      {% if item.why %}
+      <div class="brf-properties-row"><dt>{{ labels.whyItRose }}</dt><dd{% if item.why | textLang %} lang="zh-Hans"{% endif %}>{{ item.why }}</dd></div>
+      {% endif %}
+      {% if item.url %}
+      <div class="brf-properties-row"><dt>{{ labels.links }}</dt><dd>
+        <span class="inline-links">
+          <a href="{{ item.url }}" title="{{ item.url }}" target="_blank" rel="noopener noreferrer">{{ item.url }}</a>
+        </span>
+      </dd></div>
+      {% endif %}
+    </dl>
+    {% endif %}
+  </article>
+  {% endfor %}
+</div>
+{% endmacro %}
+
 {% macro repoRest(items, kind) %}
 {% if items.length %}
 <section class="block">
@@ -102,18 +154,22 @@
 {% endif %}
 {% endmacro %}
 
-{% set risingLead = rising | takeFeatured(5) %}
-{% set risingRest = rising | takeRest(5) %}
-{% set newLead = newcomers | takeFeatured(5) %}
-{% set newRest = newcomers | takeRest(5) %}
+{% set risingLead = rising if isDaily else (rising | takeFeatured(5)) %}
+{% set risingRest = [] if isDaily else (rising | takeRest(5)) %}
+{% set newLead = newcomers if isDaily else (newcomers | takeFeatured(5)) %}
+{% set newRest = [] if isDaily else (newcomers | takeRest(5)) %}
 {% set ghLead = labels.today if briefing.date else labels.thisWeek %}
 
 <div class="sub-panel" id="gh-rising" role="tabpanel" aria-labelledby="tab-gh-rising">
   {% if rising.length %}
   {% if risingInsight %}{{ ui.callout(ghLead, risingInsight, "info", risingInsight | textLang) }}{% endif %}
   {{ repoRows(risingLead, "rising") }}
+  {% if isDaily %}
+  {{ dailyRepoDetails(risingLead, "rising") }}
+  {% else %}
   {{ repoDetails(risingLead, "rising") }}
   {{ repoRest(risingRest, "rising") }}
+  {% endif %}
   {% else %}
   <p class="empty">{{ labels.noEntries }}</p>
   {% endif %}
@@ -123,9 +179,27 @@
   {% if newcomers.length %}
   {% if newInsight %}{{ ui.callout(ghLead, newInsight, "info", newInsight | textLang) }}{% endif %}
   {{ repoRows(newLead, "newcomer") }}
+  {% if isDaily %}
+  {{ dailyRepoDetails(newLead, "newcomer") }}
+  {% else %}
   {{ repoDetails(newLead, "newcomer") }}
   {{ repoRest(newRest, "newcomers") }}
+  {% endif %}
   {% else %}
   <p class="empty">{{ labels.noEntries }}</p>
   {% endif %}
 </div>
+
+{% if isDaily %}
+<div class="sub-panel" id="gh-summary" role="tabpanel" aria-labelledby="tab-gh-summary" hidden inert>
+  {% if ghSummaryLines.length %}
+  <ul class="gh-summary-list">
+    {% for line in ghSummaryLines %}
+    <li{% if line | textLang %} lang="zh-Hans"{% endif %}>{{ line }}</li>
+    {% endfor %}
+  </ul>
+  {% else %}
+  <p class="empty">{{ labels.noEntries }}</p>
+  {% endif %}
+</div>
+{% endif %}

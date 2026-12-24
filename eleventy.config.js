@@ -11,7 +11,15 @@ import {
   githubSummary,
   hasField,
   defaultWave,
+  dailyGithubMetrics,
+  dailyGithubSummary,
+  dailyHotFromItems,
+  dailyOwnerTags,
+  dailyPaperFields,
+  dailySummaryLead,
+  dailyWaveCards,
   displayWave,
+  githubTabCount,
   hasWaveSplit,
   hotFromItems,
   ghSeenValue,
@@ -86,6 +94,14 @@ export default function (eleventyConfig) {
   eleventyConfig.addFilter("waveItems", (items, bucket) => waveItems(items, bucket));
   eleventyConfig.addFilter("hasWaveSplit", (briefing) => hasWaveSplit(briefing));
   eleventyConfig.addFilter("defaultWave", (briefing) => defaultWave(briefing));
+  eleventyConfig.addFilter("dailyWaveCards", (items) => dailyWaveCards(items));
+  eleventyConfig.addFilter("dailyHotFromItems", (items) => dailyHotFromItems(items));
+  eleventyConfig.addFilter("dailySummaryLead", (briefing) => dailySummaryLead(briefing));
+  eleventyConfig.addFilter("dailyPaperFields", (paper) => dailyPaperFields(paper));
+  eleventyConfig.addFilter("dailyGithubSummary", (github) => dailyGithubSummary(github));
+  eleventyConfig.addFilter("dailyGithubMetrics", (item, kind) => dailyGithubMetrics(item, kind));
+  eleventyConfig.addFilter("dailyOwnerTags", (item) => dailyOwnerTags(item));
+  eleventyConfig.addFilter("githubTabCount", (github) => githubTabCount(github));
   eleventyConfig.addFilter("statusItems", (briefing) => statusItems(briefing));
   eleventyConfig.addFilter("hasField", (rows, key) => hasField(rows, key));
   eleventyConfig.addFilter("ownerType", (value) => ownerType(value));
