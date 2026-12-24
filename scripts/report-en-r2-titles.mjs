@@ -163,7 +163,10 @@ function newsLike(rows, spec) {
   const cardItems = daily ? dailyWaveCards(items) : detailCards(items);
   const hotItems = daily ? dailyHotFromItems(items) : hotFromItems(items);
   const cards = new Map(cardItems.map((item) => [String(item.id), item]));
-  const hot = new Map(hotItems.map((item) => [String(item.n), item.title]));
+  const hot = new Map(hotItems.map((item) => [
+    daily ? String(item.href || "").replace(/^#note-/, "") : String(item.n),
+    item.title,
+  ]));
   const rest = daily ? new Set() : new Set(remainderNews(items).map((item) => String(item.id)));
   const cardHtml = new Map(articleBlocks(html, "detail-card").map((block) => [
     (block.match(/id="note-([^"]+)"/) || [])[1],

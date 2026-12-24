@@ -19,6 +19,7 @@ import {
   remainderNews,
   saSteps,
   selectHot,
+  boardInsight,
   weeklyPropertyRows,
   weeklyNewsLead,
   linkViews,
@@ -891,6 +892,29 @@ if (html.daily) {
     fail("daily mainline is not a Today summary callout");
   }
   if (html.daily.includes("<h2>Today</h2>")) fail("daily mainline still has a standalone Today heading");
+  if (!/\.seg button\s*\{[^}]*gap:\s*6px/.test(cssSource)) fail("tab buttons are missing a 6px label/count gap");
+  const dailyHotIndexes = [...html.daily.matchAll(/<span class="hot-index">([^<]*)<\/span>/g)].map((match) => match[1].trim());
+  if (!dailyHotIndexes.length || dailyHotIndexes.some((value) => !/^\d{2}$/.test(value))) {
+    fail(`daily Hot this wave indexes are not zero-padded: ${dailyHotIndexes.slice(0, 8).join(",")}`);
+  }
+  if (html.daily.includes('class="hot-index">n-')) fail("daily Hot this wave still prints a machine id");
+  const latestDaily = JSON.parse(read("content/daily/2026-12-24.json"));
+  const latestHtml = read("_site/daily/2026-12-24/index.html");
+  const risingInsight = boardInsight(latestDaily.github.rising, latestDaily.github.meta, "rising");
+  const latestRising = sliceBetween(latestHtml, 'id="gh-rising"', 'id="gh-newcomers"');
+  const latestRisingCallout = calloutBodies(latestRising)[0] || "";
+  if (/\btrue\b/.test(risingInsight) || /\bfalse\b/.test(risingInsight) || / true/.test(latestRisingCallout)) {
+    fail(`daily GitHub callout still interpolates a boolean break: ${risingInsight}`);
+  }
+  if (!risingInsight.includes("Breakout") || !latestRisingCallout.includes("Breakout")) {
+    fail("daily GitHub callout is missing the Breakout label");
+  }
+  if (/\btrue\b/.test(boardInsight(dailyJson.github.rising, dailyJson.github.meta, "rising"))) {
+    fail("2026-11-05 GitHub callout interpolates a boolean break");
+  }
+  if (!cssSource.includes(".brf-properties-row:last-child:nth-child(odd)") || !cssSource.includes("grid-column: 1 / -1")) {
+    fail("mobile metrics last odd row does not span the full grid");
+  }
   const tabs = tabLabels(firstBlock(html.daily, 'class="page-tabs', "</div>")).map(tabName);
   if (tabs.join("|") !== "News|Politics & Finance|Papers|GitHub") fail(`S1 tabs ${tabs.join("|")}`);
   const bar = firstBlock(html.daily, 'class="page-tabs', "</div>");

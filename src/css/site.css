@@ -437,6 +437,7 @@ main,
   display: inline-flex;
   align-items: center;
   justify-content: center;
+  gap: 6px;
   min-height: var(--s-6);
   margin: 0;
   padding: var(--s-1) var(--s-3);
@@ -2474,6 +2475,12 @@ td .brf-status-row { margin: var(--s-1) 0 0; }
   border-top: 0;
 }
 
+.is-daily .hot-index {
+  min-width: 2ch;
+  width: 2ch;
+  font-variant-numeric: tabular-nums;
+}
+
 .is-daily .hot-picks + .detail-cards {
   margin-top: var(--s-6);
 }
@@ -2685,6 +2692,13 @@ td .brf-status-row { margin: var(--s-1) 0 0; }
 
   .is-daily #metrics.brf-metrics .brf-properties-row:nth-child(even) {
     border-left: 1px solid var(--line);
+  }
+
+  .is-daily #metrics.brf-metrics .brf-properties-row:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+    padding-left: 0;
+    border-left: 0;
+    border-top: 1px solid var(--line);
   }
 
   .is-daily .mainline {
