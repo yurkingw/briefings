@@ -554,7 +554,18 @@ main { padding-top: var(--s-5); padding-bottom: var(--s-7); }
 
 .archive { margin-top: var(--s-7); }
 
-.archive .entries .entry:nth-child(n + 6) { display: none; }
+.archive .entries .entry:nth-child(n + 8) { display: none; }
+
+.archive-head h2 { margin-bottom: var(--s-1); }
+
+.archive-note {
+  margin: 0 0 var(--s-4);
+  color: var(--meta);
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1.4;
+  letter-spacing: 0;
+}
 
 html.js .archive .entries .entry.is-open { display: block; }
 

@@ -285,7 +285,7 @@ for (const [date, week] of [
 ]) {
   if (isoWeekId(date) !== week) fail(`iso week of ${date} was ${isoWeekId(date)}, expected ${week}`);
 }
-if (FOLD_STEP !== 5) fail("archive More step must be 5");
+if (FOLD_STEP !== 7) fail("archive More step must be 7");
 function foldHarness(count) {
   const rows = Array.from({ length: count }, (_value, index) => ({
     index,
@@ -311,20 +311,21 @@ if (foldedFew.rows.some((row) => row.classList.contains("is-open"))) {
 }
 const foldedMany = foldHarness(12);
 bindArchiveFolds(foldedMany.root);
-if (foldedMany.more.hidden) fail("an archive of 12 must keep More for the rows after five");
+if (foldedMany.more.hidden) fail("an archive of 12 must keep More for the rows after seven");
 foldedMany.more.listener();
 const secondPage = foldedMany.rows.filter((row) => row.classList.contains("is-open")).map((row) => row.index);
-if (secondPage.join(",") !== "5,6,7,8,9") fail(`More must open the next five rows, opened ${secondPage.join(",")}`);
-foldedMany.more.listener();
+if (secondPage.join(",") !== "7,8,9,10,11") fail(`More must open the next seven rows, opened ${secondPage.join(",")}`);
 if (foldedMany.more.hidden !== true) fail("More must hide after the last archive page");
 if (!/\.entry \.cta\s*\{[^}]*background:\s*var\(--cta\)/.test(cssSource)) {
   fail("the current reading task needs a solid --cta control");
 }
 if (/\.more\s*\{[^}]*background:\s*var\(--cta\)/.test(cssSource)) fail("More must stay a secondary control");
 for (const [shown, total, expectedShown, more] of [
-  [0, 12, 5, true],
-  [5, 12, 10, true],
-  [10, 12, 12, false],
+  [0, 12, 7, true],
+  [7, 12, 12, false],
+  [0, 16, 7, true],
+  [7, 16, 14, true],
+  [14, 16, 16, false],
   [0, 1, 1, false],
   [0, 0, 0, false],
 ]) {
@@ -336,16 +337,16 @@ for (const [shown, total, expectedShown, more] of [
 
 const briefings = loadBriefings(path.join(root, "content"));
 const stage = selectStage(briefings, new Date("2026-11-05T04:00:00Z"));
-if (!stage.daily || stage.daily.date !== "2026-11-05" || stage.week !== "2026-W45" || !stage.weekly) {
-  fail(`stage selector missed the sample day/week: ${JSON.stringify({ date: stage.date, week: stage.week, daily: stage.daily && stage.daily.date, weekly: stage.weekly && stage.weekly.week })}`);
+if (!stage.daily || stage.daily.date !== "2026-11-05" || stage.week !== "2026-W45" || stage.weekly) {
+  fail(`stage selector missed the sample day: ${JSON.stringify({ date: stage.date, week: stage.week, daily: stage.daily && stage.daily.date, weekly: stage.weekly && stage.weekly.week })}`);
 }
 const openedDay = selectStage(briefings, new Date("2026-11-06T04:00:00Z"));
-if (!openedDay.daily || openedDay.daily.date !== "2026-11-06" || openedDay.week !== "2026-W45" || !openedDay.weekly) {
-  fail("stage selector should surface 2026-11-06 and keep this week's weekly");
+if (!openedDay.daily || openedDay.daily.date !== "2026-11-06" || openedDay.week !== "2026-W45" || openedDay.weekly) {
+  fail("stage selector should surface 2026-11-06 without a current-week weekly row");
 }
 const missedDay = selectStage(briefings, new Date("2026-11-07T04:00:00Z"));
-if (missedDay.daily || !missedDay.weekly || missedDay.week !== "2026-W45") {
-  fail("stage selector should keep this week's weekly when today's daily is missing");
+if (missedDay.daily || missedDay.weekly || missedDay.week !== "2026-W45") {
+  fail("stage selector should stay daily-only when today's daily is missing");
 }
 const sampleWeekBriefings = {
   daily: briefings.daily.filter((item) => item.date === "2026-11-05" || item.date === "2026-11-06"),
@@ -360,13 +361,13 @@ if (missedBoth.daily || missedBoth.weekly) fail("stage selector should be empty 
 const builtStage = selectStage(briefings);
 const indexSource = read("src/index.njk");
 const emptyCopy = {
-  both: "No briefing for today or this week yet.",
   daily: "No daily briefing for today yet.",
-  weekly: "No weekly briefing for this week yet.",
 };
-for (const copy of Object.values(emptyCopy)) {
-  if (!indexSource.includes(copy)) fail(`index template missing empty copy: ${copy}`);
+if (!indexSource.includes(emptyCopy.daily)) fail(`index template missing empty copy: ${emptyCopy.daily}`);
+if (indexSource.includes("No weekly briefing for this week yet.") || indexSource.includes("No briefing for today or this week yet.")) {
+  fail("index template still has weekly Now empty copy");
 }
+if (indexSource.includes("stage.weekly")) fail("index template still renders a current-week weekly stage row");
 if (indexSource.includes("Latest")) fail("index must not keep a Latest section beside the stage");
 if (!indexSource.includes(">Now<")) fail("stage heading must be Now");
 if (!html.home.includes('id="now-heading"') || !html.home.includes(">Now<")) {
@@ -409,33 +410,17 @@ if (builtStage.daily) {
   if (builtStage.daily.date === "2026-11-06" && !stageHtml.includes(builtStage.daily.wave)) {
     fail("home Now stage dropped today's wave");
   }
-} else if (!stageHtml.includes(builtStage.weekly ? emptyCopy.daily : emptyCopy.both)) {
+} else if (!stageHtml.includes(emptyCopy.daily)) {
   fail("missing daily stage row has no empty state");
 }
-if (builtStage.weekly) {
-  assertEntry(
-    stageHtml,
-    builtStage.weekly.week,
-    `/briefings/weekly/${builtStage.weekly.week}/`,
-    excerpt(builtStage.weekly.summary, 150),
-    "This week",
-  );
-} else if (!stageHtml.includes(builtStage.daily ? emptyCopy.weekly : emptyCopy.both)) {
-  fail("missing weekly stage row has no empty state");
+if (stageHtml.includes("/briefings/weekly/") || stageHtml.includes("This week") || stageHtml.includes("No weekly briefing for this week yet.")) {
+  fail("Now stage still renders a weekly row or weekly empty state");
 }
-if (builtStage.daily && builtStage.weekly) {
-  for (const copy of Object.values(emptyCopy)) {
-    if (html.home.includes(copy)) fail(`stage showed an empty state while both rows exist: ${copy}`);
-  }
+if (builtStage.daily && html.home.includes(emptyCopy.daily)) {
+  fail("stage showed the daily empty state while today's daily exists");
 }
-if (!builtStage.daily && builtStage.weekly && !stageHtml.includes(emptyCopy.daily)) {
-  fail("daily-only miss copy missing");
-}
-if (builtStage.daily && !builtStage.weekly && !stageHtml.includes(emptyCopy.weekly)) {
-  fail("weekly-only miss copy missing");
-}
-if (!builtStage.daily && !builtStage.weekly && !stageHtml.includes(emptyCopy.both)) {
-  fail("dual-miss copy missing");
+if (!builtStage.daily && !stageHtml.includes(emptyCopy.daily)) {
+  fail("daily miss copy missing");
 }
 
 const dailyArchive = sliceBetween(html.home, 'id="daily"', 'id="weekly"');
@@ -454,19 +439,27 @@ for (const item of briefings.weekly) {
   const href = `/briefings/weekly/${item.week}/`;
   if (!weeklyArchive.includes(`href="${href}"`)) fail(`archive dropped weekly ${item.week}`);
   const occurrences = html.home.split(href).length - 1;
-  const onStage = builtStage.weekly && builtStage.weekly.week === item.week;
-  if (onStage && occurrences < 2) fail(`this week's weekly must stay in the archive as well as the stage`);
+  if (occurrences !== 1) fail(`weekly ${item.week} must appear only in the archive`);
+}
+if (!weeklyArchive.includes('class="archive-note"') || !weeklyArchive.includes("Archived · Ended at 2026-W51")) {
+  fail("weekly archive is missing the archived note");
+}
+if (!html.home.includes('content="Public mirror of daily briefings, with archived weekly editions through 2026-W51. The in-chat Canvas remains authoritative."')) {
+  fail("home meta description drifted from the daily-only copy");
+}
+if (html.home.includes("Daily and weekly intelligence") || html.home.includes("No weekly briefing for this week yet.")) {
+  fail("home still has daily-and-weekly or weekly Now empty copy");
 }
 const note = "Enable JavaScript to load more.";
-if (briefings.daily.length > 5) {
+if (briefings.daily.length > 7) {
   if (!dailyArchive.includes(note)) fail("daily no-JS fold note missing");
 } else if (dailyArchive.includes(note)) {
-  fail("daily fold note should appear only when more than 5 rows exist");
+  fail("daily fold note should appear only when more than 7 rows exist");
 }
-if (briefings.weekly.length > 5) {
+if (briefings.weekly.length > 7) {
   if (!weeklyArchive.includes(note)) fail("weekly no-JS fold note missing");
 } else if (weeklyArchive.includes(note)) {
-  fail("weekly fold note should appear only when more than 5 rows exist");
+  fail("weekly fold note should appear only when more than 7 rows exist");
 }
 if (indexSource.includes("<noscript")) fail("no-JS degradation is the static five-row cap, not a noscript list");
 const moreCount = (html.home.match(/class="more"/g) || []).length;
@@ -581,11 +574,14 @@ if (!cssSource.includes("background: var(--surface-soft)")) fail("callout must s
 if (!cssSource.includes("height: 44px")) fail("theme hit target must stay 44px");
 if (!cssSource.includes("border-bottom: 1px solid var(--line)")) fail("header hairline must stay 1px --line");
 if (cssSource.includes("#111")) fail("header must not bring back a thick #111 bar");
-if (!cssSource.includes(":nth-child(n + 6)") || !cssSource.includes("html.js") || !cssSource.includes(".is-open")) {
-  fail("archive fold CSS must hide rows after five without JS and reveal .is-open with JS");
+if (!cssSource.includes(":nth-child(n + 8)") || !cssSource.includes("html.js") || !cssSource.includes(".is-open")) {
+  fail("archive fold CSS must hide rows after seven without JS and reveal .is-open with JS");
+}
+if (!cssSource.includes(".archive-note") || !cssSource.includes("color: var(--meta)") || !/\.archive-note\s*\{[^}]*font-size:\s*13px/.test(cssSource)) {
+  fail("archive-note must stay a quiet meta line");
 }
 
-if (!html.home.includes('class="lede"') || !html.home.includes("Daily and weekly intelligence, mirrored for the public web.")) {
+if (!html.home.includes('class="lede"') || !html.home.includes("Daily intelligence, mirrored for the public web.")) {
   fail("home lede is missing");
 }
 for (const name of ["home", "daily", "daily-2026-11-06", "weekly"]) {

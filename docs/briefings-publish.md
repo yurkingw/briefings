@@ -20,7 +20,7 @@ run `45612559797`（#81）是合入 `57e3472ccaf7f08b246a5fc9eb650582fba0c60c` �
 
 生产路径不是把本地 ready 或 raw 直推进 `content/`。box 上 `stageReady` 之后，`scripts/briefings-upload.mjs` 只把公开 envelope 写到 `_inbox/daily/YYYY-MM-DD.json` 或 `_inbox/weekly/YYYY-Www.json`。`BRIEFINGS_PUBLISH_TOKEN` 只从本次调用的环境对象读入。进程里没有这个自有属性，或值不是一段非空且只含 `A-Za-z0-9._-` 的字符串时，命令退出 50，`attempts` 为 0，不发 HTTP。token 不进参数、日志、结果行或 Actions secret。退出 50 只说明这次进程在请求之前没有通过本地字符类检查。GitHub 返回 401 或 403 时走退出 40、`transport_forbidden`，并且 `attempts` 至少为 1。
 
-现有 `.github/workflows/pages.yml` 在同一次 run 里处理队列、快进提交 `content/`、构建并部署，然后按已消费的 `content_hash` 和 blob sha 做 CAS 删除。`schedule` 为每天 22:17 上海（`17 14 * * *`）和周一 09:17（`17 1 * * 1`），只处理已经在仓里的白名单文件。`cancel-in-progress: false` 不是 FIFO。部署前要求 `origin/main` 仍等于处理后的 `content_sha`；核验之后仍有未证明为零的窗口。
+现有 `.github/workflows/pages.yml` 在同一次 run 里处理队列、快进提交 `content/`、构建并部署，然后按已消费的 `content_hash` 和 blob sha 做 CAS 删除。`schedule` 为每天 22:17 上海（`17 14 * * *`），只处理已经在仓里的白名单文件。`cancel-in-progress: false` 不是 FIFO。部署前要求 `origin/main` 仍等于处理后的 `content_sha`；核验之后仍有未证明为零的窗口。
 
 处理 job 只有 `contents: write`。deploy 是 `contents: read`、`pages: write`、`id-token: write`。ack 只有 `contents: write`。没有 `actions: write`。step summary 和 `_site/publish-manifest.json` 并列写出 `trigger_sha` 与 `content_sha`。每个 item 分开写 `submitted_payload_sha256` 与 `deployed_payload_sha256`，不把提交的 envelope 哈希记成已部署正文，也不合成一个版本号。
 

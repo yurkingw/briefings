@@ -253,7 +253,7 @@ test("pages workflow keeps the approved permission split", () => {
   assert.equal(yaml.includes("BRIEFINGS_PUBLISH_TOKEN"), false);
   assert.equal(yaml.includes("cancel-in-progress: false"), true);
   assert.match(yaml, /cron: '17 14 \* \* \*'/);
-  assert.match(yaml, /cron: '17 1 \* \* 1'/);
+  assert.equal(yaml.includes("17 1 * * 1"), false);
   const process = yaml.slice(yaml.indexOf("\n  process:\n"), yaml.indexOf("\n  deploy:\n"));
   const deploy = yaml.slice(yaml.indexOf("\n  deploy:\n"), yaml.indexOf("\n  ack:\n"));
   const ack = yaml.slice(yaml.indexOf("\n  ack:\n"));
