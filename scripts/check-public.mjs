@@ -20,6 +20,7 @@ import {
   saSteps,
   selectHot,
   boardInsight,
+  dailyGithubMetrics,
   weeklyPropertyRows,
   weeklyNewsLead,
   linkViews,
@@ -784,6 +785,15 @@ function assertGithubRows(name, panelHtml, rows, idPrefix, daily = false) {
 
 if (ghWindowValue({ gained_week_approx: 1200 }, "rising") !== "+1,200") {
   fail("ghWindowValue ignored gained_week_approx");
+}
+if (dailyGithubMetrics({ gained: 5, gained_week_approx: 9, stars: 10 }, "rising") !== "+5/day · 10 Stars") {
+  fail("dailyGithubMetrics did not prefer daily gained");
+}
+if (dailyGithubMetrics({ gained_week_approx: 1200, stars: 10 }, "rising").includes("/day")) {
+  fail("dailyGithubMetrics labeled a weekly approximation as a daily gain");
+}
+if (dailyGithubMetrics({ gained_week_approx: 1200, stars: 10 }, "rising") !== "+1,200/week · 10 Stars") {
+  fail("dailyGithubMetrics did not keep a weekly approximation on a weekly label");
 }
 if (ghWindowValue({ gained: 5, gained_week_approx: 9 }, "rising") !== "+5") {
   fail("ghWindowValue did not prefer gained");
