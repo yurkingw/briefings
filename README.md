@@ -1,6 +1,6 @@
 # Briefings
 
-Public mirror of daily and weekly intelligence briefings.
+Public mirror of daily intelligence briefings, with archived weekly editions through 2026-W51.
 
 https://yurkingw.github.io/briefings/
 

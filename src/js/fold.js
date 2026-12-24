@@ -1,4 +1,4 @@
-export const FOLD_STEP = 5;
+export const FOLD_STEP = 7;
 
 export function showMoreLabel(remaining) {
   return `Show more (${remaining})`;
