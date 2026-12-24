@@ -3,7 +3,11 @@
 {% set news = briefing.news if briefing.news else [] %}
 {% set decisions = briefing.decisions if briefing.decisions else [] %}
 {% set gh = briefing.github if briefing.github else {} %}
+{% if isDaily %}
+{% set ghSummary = gh | dailyGithubSummary %}
+{% else %}
 {% set ghSummary = gh.meta | githubSummary if gh.meta else [] %}
+{% endif %}
 {% set showGithub = (gh.rising and gh.rising.length) or (gh.newcomers and gh.newcomers.length) or ghSummary.length %}
 {% set showPapers = briefing.papers and briefing.papers.length %}
 {% set split = briefing | hasWaveSplit %}
@@ -22,7 +26,7 @@
 {% set paperLead = briefing.papers | takeFeatured(paperCap) if briefing.papers else [] %}
 {% set paperRest = briefing.papers | takeRest(paperCap) if briefing.papers else [] %}
 
-<div class="sheet">
+<div class="sheet{% if isDaily %} is-daily{% endif %}">
 <div class="page-head">
   <p class="kicker">
     {% if isDaily %}Daily · {{ briefing.date }}{% else %}Weekly · {{ briefing.week }}{% endif %}
@@ -36,7 +40,9 @@
   {% endif %}
 </div>
 
+{% if not isDaily %}
 <p class="metrics-line">{{ props | metricsLine }}</p>
+{% endif %}
 <dl class="brf-metrics" id="metrics">
   {%- for row in props %}
   <div class="brf-properties-row">
@@ -47,21 +53,25 @@
 </dl>
 
 <section class="block mainline" id="conclusion">
-  <h2>{% if isDaily %}{{ labels.today }}{% else %}{{ labels.thisWeek }}{% endif %}</h2>
+  {% if isDaily %}
+  {{ ui.callout(briefing | dailySummaryLead, briefing.summary, "warning", "zh-Hans") }}
+  {% else %}
+  <h2>{{ labels.thisWeek }}</h2>
   {{ ui.callout(labels.summary, briefing.summary, "warning", "zh-Hans") }}
+  {% endif %}
 </section>
 </div>
 
-<section class="columns sheet" id="page-top">
+<section class="columns sheet{% if isDaily %} is-daily{% endif %}" id="page-top">
   <h2>{{ labels.sections }}</h2>
   {{ ui.columnTabs(isDaily, "") }}
 
   <section class="page-panel" id="panel-news" role="tabpanel" aria-labelledby="tab-news" tabindex="0">
     {% if isDaily and split %}
     <div class="sub-tabs seg" role="tablist" aria-label="{{ labels.wave }}">
-      <button type="button" role="tab" id="tab-morning" aria-controls="wave-morning" aria-selected="{{ "true" if defaultWave == "morning" else "false" }}" tabindex="{{ "0" if defaultWave == "morning" else "-1" }}">{{ labels.morning }}</button>
+      <button type="button" role="tab" id="tab-morning" aria-controls="wave-morning" aria-selected="{{ "true" if defaultWave == "morning" else "false" }}" tabindex="{{ "0" if defaultWave == "morning" else "-1" }}">{{ labels.morning }} <span class="tab-count">{{ morningNews.length }}</span></button>
       <span class="seg-gap" aria-hidden="true">·</span>
-      <button type="button" role="tab" id="tab-afternoon" aria-controls="wave-afternoon" aria-selected="{{ "true" if defaultWave == "afternoon" else "false" }}" tabindex="{{ "0" if defaultWave == "afternoon" else "-1" }}">{{ labels.afternoon }}</button>
+      <button type="button" role="tab" id="tab-afternoon" aria-controls="wave-afternoon" aria-selected="{{ "true" if defaultWave == "afternoon" else "false" }}" tabindex="{{ "0" if defaultWave == "afternoon" else "-1" }}">{{ labels.afternoon }} <span class="tab-count">{{ afternoonNews.length }}</span></button>
     </div>
     <div class="sub-panel" id="wave-morning" role="tabpanel" aria-labelledby="tab-morning"{% if defaultWave != "morning" %} hidden inert{% endif %}>
       {{ ui.newsDaily(morningNews, defaultWave == "morning", "morning") }}
@@ -142,9 +152,9 @@
     <p class="empty">{{ labels.noEntries }}</p>
     {% endif %}
     <div class="sub-tabs seg" role="tablist" aria-label="{{ labels.wave }}">
-      <button type="button" role="tab" id="tab-pf-morning" data-tab="morning" aria-controls="pf-wave-morning" aria-selected="{{ "true" if polfinDefault == "morning" else "false" }}" tabindex="{{ "0" if polfinDefault == "morning" else "-1" }}">{{ labels.morning }}</button>
+      <button type="button" role="tab" id="tab-pf-morning" data-tab="morning" aria-controls="pf-wave-morning" aria-selected="{{ "true" if polfinDefault == "morning" else "false" }}" tabindex="{{ "0" if polfinDefault == "morning" else "-1" }}">{{ labels.morning }} <span class="tab-count">{{ polfinMorning.length }}</span></button>
       <span class="seg-gap" aria-hidden="true">·</span>
-      <button type="button" role="tab" id="tab-pf-afternoon" data-tab="afternoon" aria-controls="pf-wave-afternoon" aria-selected="{{ "true" if polfinDefault == "afternoon" else "false" }}" tabindex="{{ "0" if polfinDefault == "afternoon" else "-1" }}">{{ labels.afternoon }}</button>
+      <button type="button" role="tab" id="tab-pf-afternoon" data-tab="afternoon" aria-controls="pf-wave-afternoon" aria-selected="{{ "true" if polfinDefault == "afternoon" else "false" }}" tabindex="{{ "0" if polfinDefault == "afternoon" else "-1" }}">{{ labels.afternoon }} <span class="tab-count">{{ polfinAfternoon.length }}</span></button>
     </div>
     <div class="sub-panel" id="pf-wave-morning" role="tabpanel" aria-labelledby="tab-pf-morning"{% if polfinDefault != "morning" %} hidden inert{% endif %}>
       {{ ui.newsDaily(polfinMorning, false, "polfin-morning", "polfin") }}
@@ -220,6 +230,39 @@
   <section class="page-panel" id="panel-papers" role="tabpanel" aria-labelledby="tab-papers" hidden inert>
     {% if showPapers %}
     {% if windowText %}{{ ui.callout(labels.today if isDaily else labels.thisWeek, windowText, "info") }}{% endif %}
+    {% if isDaily %}
+    <div class="paper-cards">
+      {% for paper in briefing.papers %}
+      {% set fields = paper | dailyPaperFields %}
+      {% set paperLinks = paper | paperLinkList %}
+      <article class="paper-card" id="paper-{{ loop.index }}">
+        <div class="card-meta-row">
+          <p class="card-kicker">{% if paper.channel %}{{ loop.index | rankLabel }} · <span{% if paper.channel | textLang %} lang="zh-Hans"{% endif %}>{{ paper.channel }}</span>{% else %}#{{ loop.index }}{% endif %}</p>
+        </div>
+        <h3 class="card-title"><span class="detail-title"{% if paper.short | textLang %} lang="zh-Hans"{% endif %}>{{ paper.short }}</span></h3>
+        {% if fields.claim or fields.why or paperLinks.length %}
+        <dl class="brf-properties">
+          {% if fields.claim %}
+          <div class="brf-properties-row"><dt>Claim</dt><dd{% if fields.claim | textLang %} lang="zh-Hans"{% endif %}>{{ fields.claim }}</dd></div>
+          {% endif %}
+          {% if fields.why %}
+          <div class="brf-properties-row"><dt>{{ labels.whyRead }}</dt><dd{% if fields.why | textLang %} lang="zh-Hans"{% endif %}>{{ fields.why }}</dd></div>
+          {% endif %}
+          {% if paperLinks.length %}
+          <div class="brf-properties-row"><dt>{{ labels.links }}</dt><dd>
+            <span class="inline-links">
+            {% for view in paperLinks %}
+            <a href="{{ view.href }}" title="{{ view.title }}" target="_blank" rel="noopener noreferrer">{{ view.label }}</a>
+            {% endfor %}
+            </span>
+          </dd></div>
+          {% endif %}
+        </dl>
+        {% endif %}
+      </article>
+      {% endfor %}
+    </div>
+    {% else %}
     {% if paperLead.length %}
     <section class="block hot-picks" id="papers-hot">
       <h2>{{ labels.read }}</h2>
@@ -288,6 +331,7 @@
       </div>
     </section>
     {% endif %}
+    {% endif %}
     {% else %}
     {{ ui.callout(labels.status, labels.noEntries, "info") }}
     {% endif %}
@@ -346,13 +390,6 @@
     {% else %}
     {{ ui.callout(labels.status, labels.noEntries, "info") }}
     {% endif %}
-  </section>
-  {% endif %}
-
-  {% if isDaily and briefing.sources and briefing.sources.length %}
-  <section class="block" id="sources">
-    <h2>{{ labels.sources }}</h2>
-    {{ ui.linkCards(briefing.sources) }}
   </section>
   {% endif %}
 

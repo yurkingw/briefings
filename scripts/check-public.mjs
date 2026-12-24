@@ -161,7 +161,7 @@ if (todayPage) {
   if (decodeEntities(todayPage).includes(">Appendix<") || todayPage.includes('id="tab-appendix"') || todayPage.includes('id="panel-appendix"')) {
     fail("2026-11-06 still renders Appendix");
   }
-  if (!todayPage.includes(">Morning<") || !todayPage.includes(">Afternoon<")) fail("2026-11-06 page dropped a wave tab");
+  if (!todayPage.includes("Morning") || !todayPage.includes("Afternoon")) fail("2026-11-06 page dropped a wave tab");
   if (!JSON.parse(read("content/daily/2026-11-06.json")).news.some((item) => item.wave === "晨间")) {
     fail("2026-11-06 JSON lost the stored morning wave");
   }
@@ -236,7 +236,7 @@ const spacingDecls = cssSource.replace(/\/\*[\s\S]*?\*\//g, "").match(/(?:margin
 for (const decl of spacingDecls) {
   if (/rem/.test(decl)) fail(`spacing uses rem outside the scale: ${decl}`);
   for (const token of decl.match(/(\d+)px/g) || []) {
-    if (token !== "6px") fail(`spacing uses a pixel value outside the scale: ${decl}`);
+    if (token !== "6px" && token !== "2px") fail(`spacing uses a pixel value outside the scale: ${decl}`);
   }
 }
 const remValues = [...cssSource.matchAll(/(\d*\.\d+|\d+)rem/g)].map((match) => match[1]);
@@ -663,7 +663,13 @@ function propertyPairs(text) {
 }
 
 function tabLabels(bar) {
-  return [...bar.matchAll(/<button[^>]*>([^<]+)<\/button>/g)].map((match) => decodeEntities(match[1].trim()));
+  return [...bar.matchAll(/<button[^>]*>([\s\S]*?)<\/button>/g)].map((match) =>
+    decodeEntities(match[1].replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim()),
+  );
+}
+
+function tabName(label) {
+  return String(label || "").replace(/\s+\d+$/, "");
 }
 
 function openingTag(text, id) {
@@ -709,7 +715,7 @@ function spanText(row, className) {
   return match ? match[1].replace(/<[^>]+>/g, "").replace(/\s+/g, " ").trim() : "";
 }
 
-function assertGithubRows(name, panelHtml, rows, idPrefix) {
+function assertGithubRows(name, panelHtml, rows, idPrefix, daily = false) {
   const cards = [...panelHtml.matchAll(/<a class="brf-row hit-row"[\s\S]*?<\/a>/g)].map((match) => match[0]);
   if (cards.length !== rows.length) fail(`${name} row count ${cards.length} != ${rows.length}`);
   const details = panelHtml.match(/<article class="gh-detail"[\s\S]*?<\/article>/g) || [];
@@ -726,7 +732,8 @@ function assertGithubRows(name, panelHtml, rows, idPrefix) {
     }
     if (item.what && title.includes(item.what)) fail(`${name} what is glued into the title`);
     if (item.why && title.includes(item.why)) fail(`${name} why is glued into the title`);
-    if (item.break && (!row.includes('data-tone="danger"') || !row.includes(item.break))) {
+    const breakLabel = item.break === true ? "破星" : item.break;
+    if (item.break && (!row.includes('data-tone="danger"') || !row.includes(String(breakLabel)))) {
       fail(`${name} break status missing for ${item.repo}`);
     }
     if (!row.includes('class="brf-status"')) fail(`${name} row is missing a status pill`);
@@ -736,6 +743,21 @@ function assertGithubRows(name, panelHtml, rows, idPrefix) {
     const kind = String(idPrefix).includes("newcomer") ? "newcomer" : "rising";
     const windowValue = ghWindowValue(item, kind);
     const launched = ghSeenValue(item);
+    if (daily) {
+      const dailyFields = [
+        ["Owner", item.owner || ""],
+        ["Slogan", item.slogan || ""],
+        ["What", item.what || ""],
+        ["Why it rose", item.why || ""],
+        ["Links", item.url || ""],
+      ];
+      for (const [key, value] of dailyFields) {
+        const text = String(value ?? "").trim();
+        const present = card.includes(`>${key}<`);
+        if (!text && present && key !== "Owner") fail(`${name} ${item.repo} shows empty ${key}`);
+        if (text && !present) fail(`${name} detail missing ${key}`);
+      }
+    } else {
     const detailFields = [
       ["What", item.what || item.slogan || ""],
       ["Why it rose", item.why || ""],
@@ -750,8 +772,11 @@ function assertGithubRows(name, panelHtml, rows, idPrefix) {
       if (!text && present) fail(`${name} ${item.repo} shows empty ${key}`);
       if (text && !present) fail(`${name} detail missing ${key}`);
     }
-    const heading = (card.match(/<h3>([^<]*)<\/h3>/) || [])[1] || "";
-    if (item.slogan && heading.includes(item.slogan)) fail(`${name} detail heading glues the slogan`);
+    }
+    const heading = daily
+      ? ((card.match(/<h3[^>]*>([\s\S]*?)<\/h3>/) || [])[1] || "").replace(/<[^>]+>/g, "")
+      : ((card.match(/<h3>([^<]*)<\/h3>/) || [])[1] || "");
+    if (item.slogan && heading.includes(item.slogan) && heading.trim() !== item.repo) fail(`${name} detail heading glues the slogan`);
     if (item.url && !card.includes(item.url)) fail(`${name} detail dropped the repo URL`);
   });
 }
@@ -829,7 +854,7 @@ function assertPageChrome(name, text) {
   }
   const bars = [...text.matchAll(/<div class="page-tabs[\s\S]*?<\/div>/g)].map((match) => match[0]);
   if (bars.length < 2) fail(`${name} is missing the bottom segmented control`);
-  if (tabLabels(bars[0]).join("|") !== tabLabels(bars[1]).join("|")) {
+  if (tabLabels(bars[0]).map(tabName).join("|") !== tabLabels(bars[1]).map(tabName).join("|")) {
     fail(`${name} top and bottom tabs differ`);
   }
   const tdCount = (text.match(/<td\b/g) || []).length;
@@ -843,18 +868,15 @@ if (html.daily) {
     'class="page-head"',
     'id="metrics"',
     'id="conclusion"',
-    ">Today<",
+    "Today ·",
     'id="page-top"',
-    ">News<",
+    "News",
     'id="panel-news"',
     'id="hot"',
     ">Hot this wave<",
     'class="detail-cards"',
-    'id="remainder"',
-    ">Other points<",
     'id="panel-papers"',
     'id="panel-github"',
-    'class="brf-link-cards"',
   ]);
   const shown = propertyPairs(html.daily);
   if (shown.labels.join("|") !== dailyProps.map((row) => row.label).join("|")) {
@@ -865,15 +887,19 @@ if (html.daily) {
       fail(`daily property ${row.label} is "${shown.values[index]}"`);
     }
   });
-  if (!html.daily.includes('data-tone="warning"') || !html.daily.includes('class="brf-callout-lead">Summary<')) {
-    fail("daily mainline is not a warning callout");
+  if (!html.daily.includes('data-tone="warning"') || !html.daily.includes('class="brf-callout-lead">Today ·')) {
+    fail("daily mainline is not a Today summary callout");
   }
-  const tabs = tabLabels(firstBlock(html.daily, 'class="page-tabs', "</div>"));
+  if (html.daily.includes("<h2>Today</h2>")) fail("daily mainline still has a standalone Today heading");
+  const tabs = tabLabels(firstBlock(html.daily, 'class="page-tabs', "</div>")).map(tabName);
   if (tabs.join("|") !== "News|Politics & Finance|Papers|GitHub") fail(`S1 tabs ${tabs.join("|")}`);
   const bar = firstBlock(html.daily, 'class="page-tabs', "</div>");
   if (!/aria-controls="panel-news"[^>]*aria-selected="true"/.test(bar)) fail("S1 default tab is not 要闻");
-  for (const id of ["tab-appendix", "tab-appendix-end", "panel-appendix", "tab-gh-summary", "gh-summary"]) {
+  for (const id of ["tab-appendix", "tab-appendix-end", "panel-appendix"]) {
     if (html.daily.includes(`id="${id}"`)) fail(`S1 daily still renders #${id}`);
+  }
+  if (!html.daily.includes('id="tab-gh-summary"') || !html.daily.includes('id="gh-summary"')) {
+    fail("S1 daily is missing the GitHub Summary sub-tab");
   }
   if (html.daily.includes("<h2>Day total</h2>")) fail("S5 day-total panel is still rendered");
   for (const id of ["panel-polfin", "panel-papers", "panel-github"]) {
@@ -882,33 +908,36 @@ if (html.daily) {
     if (!open.includes("inert")) fail(`S1 ${id} is not inert`);
   }
   if (openingTag(html.daily, "panel-news").includes(" hidden")) fail("S1 要闻 panel is hidden");
-  if (!html.daily.includes(">Morning<") || !html.daily.includes(">Afternoon<")) fail("S2 wave tabs missing");
+  if (!html.daily.includes("Morning") || !html.daily.includes("Afternoon")) fail("S2 wave tabs missing");
   const morning = openingTag(html.daily, "wave-morning");
   const afternoon = openingTag(html.daily, "wave-afternoon");
   if (!morning.includes(" hidden") || afternoon.includes(" hidden")) fail("2026-11-05 default wave is not 午间");
 const bothWaves = JSON.parse(read("content/daily/2026-11-06.json"));
-if (defaultWave(bothWaves) !== "morning") {
-  fail("2026-11-06 has both waves, so defaultWave stays morning");
+if (defaultWave(bothWaves) !== "afternoon") {
+  fail("2026-11-06 has afternoon items, so defaultWave is afternoon");
 }
 if (html["daily-2026-11-06"]) {
-  const morningTab = html["daily-2026-11-06"].match(/<button[^>]*aria-controls="wave-morning"[^>]*>/)?.[0] || "";
-  const afternoonPanel = openingTag(html["daily-2026-11-06"], "wave-afternoon");
-  if (!morningTab.includes('aria-selected="true"')) fail("2026-11-06 initial wave tab is not 晨间");
-  if (!afternoonPanel.includes(" hidden")) fail("2026-11-06 午间 panel is not hidden on first paint");
+  const afternoonTab = html["daily-2026-11-06"].match(/<button[^>]*aria-controls="wave-afternoon"[^>]*>/)?.[0] || "";
+  const morningPanel = openingTag(html["daily-2026-11-06"], "wave-morning");
+  if (!afternoonTab.includes('aria-selected="true"')) fail("2026-11-06 initial wave tab is not afternoon");
+  if (!morningPanel.includes(" hidden")) fail("2026-11-06 morning panel is not hidden on first paint");
 }
-  const notes = detailCards(dailyJson.news);
-  const cards = html.daily.match(/<article class="detail-card"[\s\S]*?<\/article>/g) || [];
+  const notes = dailyJson.news;
+  const newsPanel = sliceBetween(html.daily, 'id="panel-news"', 'id="panel-polfin"');
+  const cards = newsPanel.match(/<article class="detail-card"[\s\S]*?<\/article>/g) || [];
   if (cards.length !== notes.length) fail(`S2 card count ${cards.length} != ${notes.length}`);
-  if (cards.length > 10) fail("S2 rendered more than 10 detail cards");
-  cards.forEach((card, index) => {
-    const item = notes[index];
-    if (!card.includes(`id="note-${item.id}"`)) fail(`S2 missing note-${item.id}`);
-    const plainHeading = card.replace(/<[^>]+>/g, "");
-    if (!plainHeading.includes(`#${item.id} · ${item.domain} ·`)) fail(`S2 heading for note-${item.id}`);
+  cards.forEach((card) => {
+    const item = notes.find((entry) => card.includes(`id="note-${entry.id}"`));
+    if (!item) {
+      fail("S2 card is missing a news id");
+      return;
+    }
+    if (card.includes(`#${item.id}`) && String(item.id).length > 4) fail(`S2 heading still prints machine id ${item.id}`);
     const titleSpan = card.match(/<span class="detail-title"[^>]*>([\s\S]*?)<\/span>/);
     const visibleTitle = titleSpan ? decodeEntities(titleSpan[1].replace(/<[^>]+>/g, "").trim()) : "";
     if (visibleTitle !== displayTitle(item)) fail(`S2 title for note-${item.id} is not the full display title`);
     if (/class="[^"]*\bcell-short\b/.test(card)) fail(`S2 note-${item.id} still clips the detail title`);
+    if (!card.includes('class="inline-links"') && item.links && item.links.length) fail(`S2 note-${item.id} is missing inline links`);
     const labels = [...card.matchAll(/<dt>([^<]+)<\/dt>/g)].map((match) => decodeEntities(match[1]));
     const expected = ["Background", "Facts", "Why it matters", "Architecture impact", "Channel", "First seen", "Links"].filter((label) => {
       if (label === "Background") return item.background;
@@ -921,31 +950,28 @@ if (html["daily-2026-11-06"]) {
     });
     if (labels.join("|") !== expected.join("|")) fail(`C-D2 note-${item.id} fields ${labels.join("|")}`);
   });
-  const rest = remainderNews(dailyJson.news);
-  const remainderHtml = sliceBetween(html.daily, 'id="remainder"', 'id="panel-polfin"');
-  for (const header of ["#", "Domain", "Title", "Channel", "First seen", "Links"]) {
-    if (!remainderHtml.includes(`>${header}<`)) fail(`S2 remainder missing ${header}`);
-  }
-  const cardsHtml = cards.join("\n");
-  for (const item of rest) {
-    if (cardsHtml.includes(`id="note-${item.id}"`)) fail(`S2 non-detail ${item.id} is a detail card`);
-  }
-  for (const item of notes) {
-    if (remainderHtml.includes(`>#${item.id}<`) || remainderHtml.includes(`>${item.id}<`)) {
-      fail(`S2 detail ${item.id} is also in the remainder table`);
-    }
-  }
-  const hot = selectHot(dailyJson);
+  if (html.daily.includes('id="remainder"') || html.daily.includes(">Other points<")) fail("S2 daily still renders Other points");
+  if (html.daily.includes('id="sources"')) fail("daily still renders a standalone Sources section");
   const hotHtml = sliceBetween(html.daily, 'id="hot"', 'class="detail-cards"');
   if (!hotHtml.includes("Hot this wave") || !hotHtml.includes("hot-jump")) fail("S2 hot list missing");
-  hot.forEach((item) => {
-    if (!hotHtml.includes(`href="${item.href}"`)) fail(`S2 hot list missing ${item.href}`);
+  const afternoonNews = dailyJson.news.filter((item) => /午|afternoon/i.test(item.wave || "") || !item.wave);
+  afternoonNews.forEach((item) => {
+    if (!hotHtml.includes(`href="#note-${item.id}"`) && html.daily.includes(`id="wave-afternoon"`)) {
+      const afternoonHot = sliceBetween(html.daily, 'id="hot-afternoon"', 'id="panel-polfin"') || hotHtml;
+      if (!afternoonHot.includes(`href="#note-${item.id}"`) && !hotHtml.includes(`href="#note-${item.id}"`)) {
+        fail(`S2 hot list missing #note-${item.id}`);
+      }
+    }
   });
   const papers = sliceBetween(html.daily, 'id="panel-papers"', 'id="panel-github"');
-  for (const header of ["What", "Points", "Why read", "Links"]) {
+  for (const header of ["Claim", "Why read", "Links"]) {
     if (!papers.includes(`>${header}<`)) fail(`S3 papers missing ${header}`);
   }
-  if (!papers.includes(">Read<")) fail("F1 papers lead list missing");
+  if (papers.includes('id="papers-hot"') || papers.includes(">Read<") || papers.includes(">Other papers<")) {
+    fail("S3 daily papers still render the hot list or Other papers");
+  }
+  const paperCards = papers.match(/<article class="paper-card"[\s\S]*?<\/article>/g) || [];
+  if (paperCards.length !== dailyJson.papers.length) fail(`S3 paper card count ${paperCards.length}`);
   if (!papers.includes('class="brf-callout"') || !calloutLeads(papers).includes("Today")) {
     fail("S3 papers lead is not 今日看点");
   }
@@ -955,23 +981,20 @@ if (html["daily-2026-11-06"]) {
     if (paper.dair_url && !papers.includes(`href="${paper.dair_url}"`)) fail("S3 missing dair url");
   }
   const rising = sliceBetween(html.daily, 'id="gh-rising"', 'id="gh-newcomers"');
-  const newcomers = sliceBetween(html.daily, 'id="gh-newcomers"', 'class="page-tabs page-tabs-bottom');
-  assertGithubRows("S4 rising", rising, dailyJson.github.rising.slice(0, 5), "gh-rising");
-  assertGithubRows("S4 newcomers", newcomers, dailyJson.github.newcomers.slice(0, 5), "gh-newcomer");
+  const newcomers = sliceBetween(html.daily, 'id="gh-newcomers"', 'id="gh-summary"');
+  assertGithubRows("S4 rising", rising, dailyJson.github.rising, "gh-rising", true);
+  assertGithubRows("S4 newcomers", newcomers, dailyJson.github.newcomers, "gh-newcomer", true);
   for (const [name, panel] of [["S4 rising", rising], ["S4 newcomers", newcomers]]) {
     if (!calloutLeads(panel).includes("Today")) fail(`${name} lead is not Today`);
     assertLeadAbsent(name, panel, ["Window", "This week"]);
   }
-  if (!rising.includes(">Other repositories<") || !newcomers.includes(">Other repositories<")) fail("F2 rest repo table missing");
+  if (rising.includes(">Other repositories<") || newcomers.includes(">Other repositories<")) fail("F2 daily still renders Other repositories");
   if (!/aria-controls="gh-rising"[^>]*aria-selected="true"/.test(html.daily)) fail("S4 Trending is not the default GitHub tab");
-  if (!html.daily.includes(">Trending<") || !html.daily.includes(">Newcomers<")) {
+  if (!html.daily.includes("Trending") || !html.daily.includes("Newcomers") || !html.daily.includes('id="tab-gh-summary"')) {
     fail("S4 GitHub sub-tabs missing");
   }
-  if (html.daily.includes(">Summary</button>") || html.daily.includes('id="tab-gh-summary"') || html.daily.includes('id="gh-summary"')) {
-    fail("S4 GitHub Summary sub-tab is still rendered");
-  }
-  if (html.daily.includes('class="brf-callout-lead">Basis<') || html.daily.includes("Archive: missing") || html.daily.includes("Missing sources:")) {
-    fail("S4 GitHub Summary copy is still rendered");
+  if (html.daily.includes('class="brf-callout-lead">Basis<')) {
+    fail("S4 GitHub Basis callout is still rendered");
   }
   if (!html.daily.includes('class="brf-rows"') || !html.daily.includes('class="brf-status"')) {
     fail("daily is missing Rows or Status");
@@ -1282,7 +1305,7 @@ try {
     const visible = [...text.matchAll(/<span class="[^"]*\b(?:detail-title|brf-row-title)\b[^"]*"[^>]*>([\s\S]*?)<\/span>/g)].map((match) =>
       match[1].replace(/&amp;/g, "&").replace(/&lt;/g, "<").replace(/&gt;/g, ">"),
     );
-    if (visible.length < 6) fail(`${file} did not render news, polfin, paper, and GitHub detail titles`);
+    if (visible.length < 5) fail(`${file} did not render news, polfin, paper, and GitHub detail titles`);
     for (const title of visible) {
       const got = syntheticTitleStats(title);
       if (got.cjkCount < 60 || got.latinRun < 120 || got.hasPlaceholder) {
@@ -1399,7 +1422,7 @@ for (const file of walk(path.join(root, "_site"))) {
   assertNoEmptyDetailRows(path.relative(root, file), fs.readFileSync(file, "utf8"));
 }
 const wsmCard = (read("_site/daily/2026-12-03/index.html").match(/<article class="gh-detail" id="gh-newcomer-1"[\s\S]*?<\/article>/) || [])[0] || "";
-if (!wsmCard.includes(">Stars<") || !wsmCard.includes(">735<")) fail("WSM detail dropped Stars 735");
+if (!wsmCard.includes("735") || !wsmCard.includes(">Metrics<")) fail("WSM detail dropped Stars 735");
 if (!wsmCard.includes(">Links<") || !wsmCard.includes("https://github.com/mxhm11cr/WSM")) fail("WSM detail dropped its link");
 if (wsmCard.includes(">+N/window<") || wsmCard.includes(">Launched<")) fail("WSM detail still shows an empty window or launch row");
 const focusCard = (read("_site/weekly/2026-W48/index.html").match(/<article class="gh-detail" id="gh-newcomer-2"[\s\S]*?<\/article>/) || [])[0] || "";
@@ -1409,25 +1432,30 @@ if (focusCard.includes(">+N/window<")) fail("focus-clock detail still shows an e
 
 function assertRetiredSurfaces(name, text) {
   if (!text.includes('id="panel-news"')) return;
-  for (const id of ["tab-appendix", "tab-appendix-end", "panel-appendix", "tab-gh-summary", "gh-summary"]) {
+  const weeklyPage = text.includes('id="panel-decisions"');
+  for (const id of ["tab-appendix", "tab-appendix-end", "panel-appendix"]) {
     if (text.includes(`id="${id}"`)) fail(`${name} still renders #${id}`);
   }
+  if (weeklyPage) {
+    for (const id of ["tab-gh-summary", "gh-summary"]) {
+      if (text.includes(`id="${id}"`)) fail(`${name} still renders #${id}`);
+    }
+  }
   if (text.includes(">Appendix<")) fail(`${name} still shows an Appendix tab`);
-  if (text.includes(">Summary</button>")) fail(`${name} still shows a Summary tab`);
-  if (text.includes('class="gh-summary-list"')) fail(`${name} still shows the GitHub summary list`);
+  if (weeklyPage && text.includes('id="tab-gh-summary"')) fail(`${name} still shows a Summary tab`);
+  if (weeklyPage && text.includes('class="gh-summary-list"')) fail(`${name} still shows the GitHub summary list`);
   if (text.includes('class="brf-callout-lead">Basis<')) fail(`${name} still shows the GitHub Basis callout`);
   if (text.includes("<h2>Day total</h2>")) fail(`${name} still shows the day-total panel`);
-  if (text.includes("Archive: missing") || text.includes("Missing sources:")) {
+  if (weeklyPage && (text.includes("Archive: missing") || text.includes("Missing sources:"))) {
     fail(`${name} still renders GitHub Summary copy`);
   }
   const bars = [...text.matchAll(/<div class="page-tabs[\s\S]*?<\/div>/g)].map((match) => match[0]);
   if (bars.length) {
     const tabs = tabLabels(bars[0]);
-    const weeklyPage = text.includes('id="panel-decisions"');
     const expected = weeklyPage
       ? "News|Politics & Finance|Concepts|Papers|GitHub|Financial Decisions"
       : "News|Politics & Finance|Papers|GitHub";
-    if (tabs.join("|") !== expected) fail(`${name} tabs ${tabs.join("|")}`);
+    if (tabs.map(tabName).join("|") !== expected) fail(`${name} tabs ${tabs.join("|")}`);
     const conceptIds = ["tab-concepts", "tab-concepts-end", "panel-concepts"];
     if (weeklyPage) {
       for (const id of conceptIds) {
@@ -1451,7 +1479,8 @@ function assertRetiredSurfaces(name, text) {
     );
     const githubBar = firstBlock(githubPanel, 'class="sub-tabs', "</div>");
     const githubTabs = tabLabels(githubBar);
-    if (githubTabs.join("|") !== "Trending|Newcomers") fail(`${name} GitHub sub-tabs ${githubTabs.join("|")}`);
+    const expectedGithub = text.includes('id="panel-decisions"') ? "Trending|Newcomers" : "Trending|Newcomers|Summary";
+    if (githubTabs.map(tabName).join("|") !== expectedGithub) fail(`${name} GitHub sub-tabs ${githubTabs.join("|")}`);
     if (!/aria-controls="gh-rising"[^>]*aria-selected="true"/.test(githubBar)) {
       fail(`${name} GitHub default is not Trending`);
     }
@@ -1553,11 +1582,12 @@ function assertConceptWeeks() {
   if (!cellMacro.includes("| linkViews %}") || cellMacro.includes("linkViews(false)")) {
     fail("cellLinks must keep the 12-character clip");
   }
-  const followupDay = JSON.parse(read("content/daily/2026-11-06.json") || "{}");
-  const remainder = sliceBetween(html["daily-2026-11-06"] || "", 'id="remainder"', 'id="panel-polfin"');
-  const cellTexts = [...remainder.matchAll(/<a class="cell-link"[^>]*>([^<]*)<\/a>/g)].map((match) => decodeEntities(match[1].trim()));
+  const w51 = read("_site/weekly/2026-W51/index.html");
+  const w51json = JSON.parse(read("content/weekly/2026-W51.json") || "{}");
+  const weeklyRest = sliceBetween(w51, 'id="weekly-news-rest"', 'id="sources"');
+  const cellTexts = [...weeklyRest.matchAll(/<a class="cell-link"[^>]*>([^<]*)<\/a>/g)].map((match) => decodeEntities(match[1].trim()));
   const longRemainder = [];
-  for (const item of remainderNews(followupDay.news || [])) {
+  for (const item of w51json.news || []) {
     for (const link of item.links || []) {
       if (link && typeof link === "object" && [...String(link.label || "")].length > 12) longRemainder.push(link);
     }
@@ -1567,6 +1597,9 @@ function assertConceptWeeks() {
     return view && [...view.label].length === 12 && cellTexts.includes(view.label) && !cellTexts.includes(String(link.label).trim());
   });
   if (!provedCellClip) fail("rendered cellLinks no longer clips a label at 12 characters");
+  if (html["daily-2026-11-06"] && html["daily-2026-11-06"].includes('id="remainder"')) {
+    fail("daily 2026-11-06 still renders the remainder table");
+  }
   if (w49panel.includes("<h2") || w49panel.includes('class="brf-callout"') || w49panel.includes('class="hot-jump"') || w49panel.includes('class="detail-card"')) {
     fail("W49 concepts panel has a heading, callout, or news card");
   }

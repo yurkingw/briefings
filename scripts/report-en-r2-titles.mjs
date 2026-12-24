@@ -1,6 +1,9 @@
 import fs from "node:fs";
 import path from "node:path";
 import {
+  dailyHotFromItems,
+  dailyPaperFields,
+  dailyWaveCards,
   detailCards,
   displayTitle,
   hasWaveSplit,
@@ -156,9 +159,12 @@ function newsLike(rows, spec) {
     }));
     return;
   }
-  const cards = new Map(detailCards(items).map((item) => [String(item.id), item]));
-  const hot = new Map(hotFromItems(items).map((item) => [String(item.n), item.title]));
-  const rest = new Set(remainderNews(items).map((item) => String(item.id)));
+  const daily = spec.meta.period === "daily" || Boolean(spec.meta.route && spec.meta.route.includes("/daily/"));
+  const cardItems = daily ? dailyWaveCards(items) : detailCards(items);
+  const hotItems = daily ? dailyHotFromItems(items) : hotFromItems(items);
+  const cards = new Map(cardItems.map((item) => [String(item.id), item]));
+  const hot = new Map(hotItems.map((item) => [String(item.n), item.title]));
+  const rest = daily ? new Set() : new Set(remainderNews(items).map((item) => String(item.id)));
   const cardHtml = new Map(articleBlocks(html, "detail-card").map((block) => [
     (block.match(/id="note-([^"]+)"/) || [])[1],
     block,
@@ -345,9 +351,10 @@ function paperRows(rows, briefing, html, meta) {
     }));
     return;
   }
-  const cap = briefing.date ? 5 : 6;
-  const lead = takeFeatured(papers, cap);
-  const rest = takeRest(papers, cap);
+  const daily = Boolean(briefing.date);
+  const cap = daily ? papers.length : 6;
+  const lead = daily ? papers : takeFeatured(papers, cap);
+  const rest = daily ? [] : takeRest(papers, cap);
   const hot = spanByClass(panel, "hot-title");
   const cards = articleBlocks(panel, "paper-card");
   papers.forEach((paper, index) => {
@@ -370,6 +377,7 @@ function paperRows(rows, briefing, html, meta) {
       const visible = spanByClass(card, "detail-title");
       const hotHtml = (panel.match(/<ol class="hot hot-list">[\s\S]*?<\/ol>/) || [""])[0];
       const hotText = hot[leadIndex] || "";
+      if (!daily) {
       rows.push(row({
         ...base,
         variant: "papers:hot",
@@ -378,6 +386,7 @@ function paperRows(rows, briefing, html, meta) {
         status: hotText === base.generated && !/cell-short/.test(hotHtml) ? "PASS" : "FAIL",
         note: longer.length ? "do not invent; report the sibling instead of restoring" : "stored short is the detail title; no characters added",
       }));
+      }
       rows.push(row({
         ...base,
         variant: "papers:card",
@@ -386,13 +395,19 @@ function paperRows(rows, briefing, html, meta) {
         status: visible[0] === base.generated && !/class="[^"]*\bcell-short\b/.test(card) ? "PASS" : "FAIL",
         note: longer.length ? "do not invent; report the sibling instead of restoring" : "stored short is the detail title; no characters added",
       }));
-      const fields = paperFields(paper);
+      const fields = daily ? dailyPaperFields(paper) : paperFields(paper);
       const pairs = ddMap(card);
-      for (const [label, value, field] of [
-        ["What", fields.grabbed, "what"],
-        ["Points", fields.points, "points"],
-        ["Why read", fields.why, "why"],
-      ]) {
+      const fieldChecks = daily
+        ? [
+            ["Claim", fields.claim, "claim"],
+            ["Why read", fields.why, "why"],
+          ]
+        : [
+            ["What", fields.grabbed, "what"],
+            ["Points", fields.points, "points"],
+            ["Why read", fields.why, "why"],
+          ];
+      for (const [label, value, field] of fieldChecks) {
         const expected = norm(value);
         const present = pairs.has(label);
         const got = present ? textOf(pairs.get(label)) : "";
@@ -464,8 +479,9 @@ function githubRows(rows, briefing, html, meta) {
       }));
       continue;
     }
-    const lead = takeFeatured(items, 5);
-    const rest = takeRest(items, 5);
+    const daily = Boolean(briefing.date);
+    const lead = daily ? items : takeFeatured(items, 5);
+    const rest = daily ? [] : takeRest(items, 5);
     const details = articleBlocks(sub, "gh-detail");
     const rowTitles = spanByClass(sub.match(/<ol class="brf-rows">[\s\S]*?<\/ol>/)?.[0] || "", "brf-row-title");
     for (const item of items) {
@@ -557,6 +573,8 @@ function githubRows(rows, briefing, html, meta) {
     }
   }
   const summaryPresent = ["tab-gh-summary", "gh-summary"].filter((id) => html.includes(`id="${id}"`));
+  const daily = Boolean(briefing.date);
+  const summaryOk = daily ? summaryPresent.length === 2 : summaryPresent.length === 0;
   rows.push(row({
     ...meta,
     section: "github",
@@ -567,10 +585,12 @@ function githubRows(rows, briefing, html, meta) {
     generated: "",
     visible: summaryPresent.join(", "),
     selector: "#tab-gh-summary, #gh-summary",
-    status: summaryPresent.length ? "FAIL" : "PASS",
-    note: summaryPresent.length
-      ? "GitHub Summary sub-tab and panel must not render"
-      : "GitHub Summary sub-tab and panel are not rendered",
+    status: summaryOk ? "PASS" : "FAIL",
+    note: daily
+      ? (summaryOk ? "daily GitHub Summary sub-tab and panel are rendered" : "daily GitHub Summary sub-tab and panel must render")
+      : (summaryPresent.length
+        ? "GitHub Summary sub-tab and panel must not render"
+        : "GitHub Summary sub-tab and panel are not rendered"),
   }));
 }
 
