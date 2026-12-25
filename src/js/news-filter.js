@@ -60,7 +60,8 @@
     if (cardsWrap) setHidden(cardsWrap, visibleCards === 0);
 
     var empty = root.querySelector(".news-filter-empty");
-    if (empty) setHidden(empty, visibleCards !== 0);
+    // Keep the wave's own "No entries yet." copy when the wave itself is empty.
+    if (empty) setHidden(empty, cards.length === 0 || visibleCards !== 0);
 
     var all = cards.length;
     var tech = all - threat;
