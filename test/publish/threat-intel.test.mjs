@@ -1,4 +1,5 @@
 import assert from "node:assert/strict";
+import fs from "node:fs";
 import test from "node:test";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
@@ -164,6 +165,27 @@ test("wave and topic filters interact on classified daily news", () => {
   );
   assert.equal(filterNewsByTopic(afternoon, "threat").length, 1);
   assert.equal(filterNewsByTopic(waveItems(items, "afternoon"), "all").length, 2);
+});
+
+test("empty waves keep the filter mismatch message hidden", () => {
+  const source = fs.readFileSync(path.join(root, "src/js/news-filter.js"), "utf8");
+  assert.match(
+    source,
+    /setHidden\(\s*empty\s*,\s*cards\.length === 0 \|\| visibleCards !== 0\s*\)/,
+  );
+
+  function hideNewsFilterEmpty(cardsLength, visibleCards) {
+    return cardsLength === 0 || visibleCards !== 0;
+  }
+
+  assert.equal(hideNewsFilterEmpty(0, 0), true);
+  assert.equal(hideNewsFilterEmpty(2, 0), false);
+  assert.equal(hideNewsFilterEmpty(2, 2), true);
+
+  const { daily } = loadBriefings(path.join(root, "content"));
+  const emptyAfternoon = daily.find((item) => item.date === "2026-12-04");
+  assert.ok(emptyAfternoon);
+  assert.equal(waveItems(emptyAfternoon.news, "afternoon").length, 0);
 });
 
 test("loaded 2026-12-25 news keeps gh secure untagged and classifies afternoon breaches", () => {
