@@ -1,0 +1,105 @@
+# DESIGN — briefings
+
+> 给人类与 Agent 共用的视觉、交互与信息架构约定。数值以 `src/css/site.css`、`src/css/fonts.css`、`src/_includes/*.njk` 为准。产品边界见 [PRODUCT.md](PRODUCT.md)。验收命令见 [`.claude/skills/verify/SKILL.md`](../.claude/skills/verify/SKILL.md)。公网壳层大改仍走既有 brief 与美学门禁；日常简报内容入库不默认做现网观感抽检。
+
+核对基线：`main` @ `899cfc9`（#40 日报详卡）。`scripts/check-public.mjs` 把下列 token、字体、版心、禁色写成构建失败条件。
+
+## 1. 外观与设计系统
+
+- **主外观家族**：Flint **冷石灰**壳层。日间地色 `#E8E6E5`，卡片 `#F8F7F6`，墨色 `#242221`。这是当前代码与 `check-public.mjs` 锁定的一套。
+- **已退役、禁止回流的暖陶土/旧色**（`check-public.mjs` 大小写不敏感扫描 `site.css`）：`#EFE6DA`、`#F8F4ED`、`#1A1613`、`#2f5f9e`、`#b54a4a`、`#82807E`、`#8C8A88`、`#B2B0AF`、`#6B6967`。不得把壳层改回暖陶土，也不得引入彩色 `--accent`、`backdrop-filter`、渐变、旧宽版心 `68rem`、蓝色链接 `#0b3d91`。
+- **借用元素**：标题用 `"Cormorant Garamond"`；正文/UI 用 `"Plus Jakarta Sans", "Noto Sans SC", "PingFang SC"`。`site.css` 仍 `@import` `fonts.css`，并为拉丁 Inter 声明 `@font-face`；`check-public.mjs` 要求 `font-family: "Inter"` 出现在 CSS 中，且 `_site/fonts/inter-latin-wght-normal.woff2` 存在。正文 `body` 实际 `font-family: var(--font-sans)`。禁止 OpenAI Sans。
+- **间距**：4/8 阶梯 token `--s-1: 4px` … `--s-8: 64px`。`margin`/`padding`/`gap` 只允许这些 px，外加现存的 `6px` 与 `2px`。间距声明里禁止 `rem`。CSS 中唯一允许的 `rem` 是 `--measure: 40rem`。
+- **版心**：首页与简报页外壳 `--measure-index: 960px`。结论段 `.conclusion` 阅读宽度 `--measure: 40rem`。
+- **圆角**：`--radius-sm: 10px`、`--radius-md: 16px`、`--radius-lg: 20px`、`--radius-pill: 999px`。`.sheet` 使用 `--radius-lg` 与 `--shadow-card`（禁止 `none`）。
+- **主题**：`Auto` / `Day` / `Night`。存储键必须是 `brf-theme`，不得复用 `xgr-theme` 或 `ygh-theme`。控件是 `.seg.theme-switch`，可见文字即无障碍名，带 `aria-pressed`。主题按钮高度 `44px`。无 `data-theme` 时跟随 `prefers-color-scheme`。
+
+### 色板（`src/css/site.css`）
+
+| Token | Day | Night |
+|---|---|---|
+| `--ground` / `--bg` | `#E8E6E5` | `#1E1C1B` |
+| `--card` / `--surface` / `--surface-raised` | `#F8F7F6` | `#2B2928` |
+| `--card-hover` / `--surface-soft` | `#F1EFEE` | `#242221` |
+| `--ink` | `#242221` | `#E8E6E5` |
+| `--body` | `#4A4846` | `#B8B6B4` |
+| `--meta` / `--muted` | `#5C5A58` | `#9C9A98` |
+| `--line` / `--line-strong` | `#D3D1CF` | `rgba(232, 230, 229, 0.12)` |
+| `--pill` | `#D3D1CF` | `#373533` |
+| `--pill-hover` | `#C5C3C1` | `#444240` |
+| `--cta` | `#242221` | `#E8E6E5` |
+| `--cta-contrast` | `#F8F7F6` | `#1E1C1B` |
+
+日间阴影：`0 1px 2px rgba(36, 34, 33, 0.04), 0 10px 28px rgba(36, 34, 33, 0.06)`。夜间：`0 0 0 1px rgba(232, 230, 229, 0.10), 0 16px 40px rgba(0, 0, 0, 0.40)`。
+
+### 字号阶梯
+
+默认：T1 26/650、T2 20/600、T3 15/400 行高 1.65、T4 14、T5 13/560、T6 11/500。`min-width: 640px` 时 T1 30、T2 22、T3 16。首页/简报 `h1` 用衬线：窄屏 28px，首页 `min-width: 641px` 时 48px，简报页 40px。
+
+### 断点与页边
+
+| 条件 | 行为 |
+|---|---|
+| 默认 | `--pad-x: 24px`（`--s-5`），`--inset-row: 16px`，`--inset-card: 24px` |
+| `max-width: 390px` | `--pad-x` 与 `--inset-card` 改为 16px；顶栏换行；`.seg` 独占一行；链接/按钮 `min-height: 44px`；禁止用 `overflow: hidden` 裁掉 Night |
+| `max-width: 640px` | 表格改为卡片堆叠，`td::before { content: attr(data-label) }`；日报 metrics 两列 |
+| `min-width: 641px` | 表头与紧凑列 `nowrap` |
+| `prefers-reduced-motion: reduce` | `.sheet` 入场动画关闭；页内跳转 `scroll-behavior` 用 `auto` |
+
+页面 `overflow-x: clip`。详卡标题 `.detail-title` 必须换行（`white-space: normal`、`overflow-wrap: anywhere`），禁止 ellipsis 与 line-clamp。
+
+## 2. 信息架构与页面层级
+
+- **站点地图**
+  - `/briefings/` 首页：Now（仅当日日报）→ Daily 归档 → Weekly 归档。
+  - `/briefings/daily/YYYY-MM-DD/`
+  - `/briefings/weekly/YYYY-Www/`（历史）
+- **Chrome**：`Home` 链到 `https://yurkingw.github.io/`，`Briefings` 链到 `/briefings/`。页眉**没有** Daily/Weekly 导航。Mirror 句固定为 `Public mirror. The briefing in chat (Canvas) remains authoritative.`
+- **首页 Now**：有当天稿时整行可点，主按钮文案 `Today`，摘要截断 150 字。归档每页先露 7 条（`FOLD_STEP = 7`）；无 JS 时第 8 条起隐藏，并显示 `Enable JavaScript to load more.`；有 JS 时按钮为 `Show more` / `Show more (N)`。
+- **日报页信息层级（#40 之后）**
+  1. kicker：`Daily · YYYY-MM-DD · Asia/Shanghai`
+  2. 标题 `Daily briefing · YYYY-MM-DD`
+  3. `Updated` 时间与 Wave 展示名（`晨间`→`Morning`，`午间`→`Afternoon`）
+  4. 属性网格 `#metrics`：`Date | Updated | News | Politics & Finance（若有 polfin）| Day total | finsec | Papers | Home-related | GitHub`。2026-11-05 无 `metrics.polfin`，故该日属性行是 8 项、不含 Politics & Finance。
+  5. 结论 callout，lead 为 `Today · Summary` 或 `Today · Afternoon Summary`，tone `warning`
+  6. 栏目 tab（上下各一组，标签必须一致）：`News | Politics & Finance | Papers | GitHub`。默认 News。日报**没有** Concepts、Financial Decisions、Appendix。
+  7. News：若存在晨/午拆分，子 tab `Morning` / `Afternoon`；有午间条目时默认 Afternoon。其下 `Hot this wave`（序号 `01` 起零填充）+ 详卡。
+- **日报详卡**（`dailyDetailCard`）：kicker 为两位序号 + domain/angle；标题是完整 `displayTitle`，不印机器 id；`finsec` / `Hard gate` 状态胶囊；字段按有值才渲染：`Background`、`Facts`、`Why it matters`、`Architecture impact`、`Channel`、`First seen`、`Links`。链接用 `.inline-links` 全标签，不走表格 12 字截断。
+- **GitHub（日报）**：子 tab `Trending | Newcomers | Summary`，默认 Trending。行标题是 repo 名，slogan 不粘进标题。详卡空字段整行省略。
+- **周报页（归档）**：tab 为 `News | Politics & Finance | Concepts | Papers | GitHub | Financial Decisions`。News 主路径是精选详卡 + Other points 表，不是按领域拆表。GitHub 子 tab 只有 `Trending | Newcomers`。Concepts 展示 `Meaning` / `Origin` / `Represents` / `Why now` / `Links`。
+- **移动端**：390 与 640 两档必须可扫读；表格靠 `data-label`；详卡标题完整可见。
+
+页内**禁止**再引入 TOC（`On this page`、`.toc` 等）。未知 hash 回落到默认 tab，不弹重定向横幅。每页恰好一个 `Top` 按钮，可见字 `Top`，`aria-label`/`title` 为 `Back to top`。
+
+## 3. 交互与状态约定
+
+- **加载态**：静态 Eleventy 站点，无骨架屏。主题与 `html.js` 在首次绘制前写入，避免闪烁。
+- **空态**
+  - 首页无任何日报/周报：`No briefings published yet.`
+  - 当天无日报：`No daily briefing for today yet.`
+  - 栏目无条目：`No entries yet.`
+  - 周报 Concepts 为零：`No qualifying concept terms this week.`
+- **错误态**：构建/校验失败即停。`loadBriefings` 对坏 schema、禁文、缺链接抛错。公开页不展示内部异常栈。
+- **主题**：Auto 清除 `data-theme`；Day/Night 写入 `documentElement`。
+- **动效**：`.sheet` 入场 `translateY(6px)`，仅在 `prefers-reduced-motion: no-preference` 下启用。
+- **破坏性操作**：本站无删除/提交控件。归档 `Show more` 只展开，不销毁内容。
+
+Wave 展示：未知汉字 wave 不得漏进 UI chrome，映射为 `Recorded wave`。简报正文里的汉字保留，并加 `lang="zh-Hans"`。
+
+## 4. 视觉与功能验收基线
+
+- **端到端验证入口**：[`.claude/skills/verify/SKILL.md`](../.claude/skills/verify/SKILL.md)。仓内没有单独的 `npm run verify` 脚本；等价闭环是该技能列出的命令，核心是 `npm test`。
+- **硬指标（由 `scripts/check-public.mjs` 在 `npm run build` 末尾执行）**
+  - Flint 冷石灰 token、字体、960px 外壳、40rem 阅读宽、间距阶梯全部在位。
+  - 退役暖陶土/旧灰与彩色 accent 不得出现。
+  - 抽样页含 theme 控件、mirror 句、`.sheet`、英文 chrome。
+  - 日报默认 tab 为 News；详卡完整标题；无 Appendix / 无 TOC。
+  - 首页 Now / Daily / Weekly 结构与 `Archived · Ended at 2026-W51`。
+  - 详卡无空属性行；移动表 `data-label` 数量等于 `td` 数量。
+- **禁止项**
+  - 不把详卡标题重新做成单行省略。
+  - 不恢复彩色链接、厚 `#111` 顶栏、渐变、页内 TOC。
+  - 不把 Now 改回「Latest」或重新插入当周周报行。
+  - 不把 `Top` 改成 `TOP` 或中文「回顶」。
+  - 不破坏既有 URL：`/briefings/`、`/briefings/daily/YYYY-MM-DD/`、`/briefings/weekly/YYYY-Www/`。
+- **本仓 `npm test` 不覆盖**：真实浏览器里的 Day/Night 截图、公网 200、Pages 部署本身。那些属于部署后抽检，失败时不要用本地 `public check ok` 代替。
