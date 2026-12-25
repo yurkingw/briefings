@@ -54,6 +54,7 @@ import {
 } from "./lib/pages-parity.js";
 import { absoluteUrl, site } from "./lib/site.js";
 import { metricsLine, textLang } from "./lib/ui-labels.js";
+import { newsTopicCounts } from "./lib/threat-intel.js";
 
 const METRIC_LABELS = {
   news: "News",
@@ -121,6 +122,7 @@ export default function (eleventyConfig) {
   eleventyConfig.addFilter("propertyText", (value) => propertyText(value));
   eleventyConfig.addFilter("conceptTerms", (briefing) => conceptTerms(briefing));
   eleventyConfig.addFilter("newsGroups", (items) => newsGroups(items));
+  eleventyConfig.addFilter("newsTopicCounts", (items) => newsTopicCounts(items));
   eleventyConfig.addFilter("papersWindow", (briefing) => papersWindow(briefing));
   eleventyConfig.addFilter("boardInsight", (rows, meta, kind) => boardInsight(rows, meta, kind));
   eleventyConfig.addFilter("summaryView", (meta) => summaryView(meta));

@@ -120,8 +120,23 @@
 {% endif %}
 {% endmacro %}
 
+{% macro tiBadge(item) %}
+{% set kind = item.threat_kind or "安全事件" %}
+{% set tone = item.threat_tone or "warn" %}
+<span class="ti-badge ti-badge--{{ tone }}">Threat Intel · <span lang="zh-Hans">{{ kind }}</span></span>
+{% endmacro %}
+
+{% macro topicFilters(items) %}
+{% set counts = items | newsTopicCounts %}
+<div class="topic-filters" role="group" aria-label="{{ labels.filterNewsByTopic }}">
+  <button type="button" data-topic-filter="all" aria-pressed="true">{{ labels.filterAll }} <span class="tab-count">{{ counts.all }}</span></button>
+  <button type="button" data-topic-filter="tech" aria-pressed="false">{{ labels.filterAiTech }} <span class="tab-count">{{ counts.tech }}</span></button>
+  <button type="button" data-topic-filter="threat" aria-pressed="false">{{ labels.filterThreatIntel }} <span class="tab-count">{{ counts.threat }}</span></button>
+</div>
+{% endmacro %}
+
 {% macro hotJump(item) %}
-<li><a class="hot-jump hit-row" href="{{ item.href }}">{% if item.n != null %}<span class="hot-index">{{ item.n }}</span>{% endif %}<span class="hot-title" lang="zh-Hans">{{ item.title }}</span></a></li>
+<li{% if item.threat_intel === true or item.threat_intel === false %} data-threat-intel="{{ "true" if item.threat_intel else "false" }}"{% endif %}><a class="hot-jump hit-row" href="{{ item.href }}">{% if item.n != null %}<span class="hot-index">{{ item.n }}</span>{% endif %}{% if item.threat_intel === true %}{{ tiBadge(item) }}{% endif %}<span class="hot-title" lang="zh-Hans">{{ item.title }}</span></a></li>
 {% endmacro %}
 
 {% macro detailCard(item) %}
@@ -168,11 +183,12 @@
 {% set kickLang = kick | textLang %}
 {% set titleText = item | displayTitle %}
 {% set titleLang = titleText | textLang %}
-<article class="detail-card" id="note-{{ item.id }}" data-detail-title="{{ titleText }}">
+<article class="detail-card" id="note-{{ item.id }}" data-detail-title="{{ titleText }}"{% if item.threat_intel === true or item.threat_intel === false %} data-threat-intel="{{ "true" if item.threat_intel else "false" }}"{% endif %}>
   <div class="card-meta-row">
     <p class="card-kicker">{% if index %}{{ index | rankLabel }}{% endif %}{% if kick %} · <span{% if kickLang %} lang="{{ kickLang }}"{% endif %}>{{ kick }}</span>{% endif %}</p>
-    {% if item.finsec === true or item.hard_gate === true %}
+    {% if item.threat_intel === true or item.finsec === true or item.hard_gate === true %}
     <p class="brf-status-row">
+      {% if item.threat_intel === true %}{{ tiBadge(item) }}{% endif %}
       {% if item.finsec === true %}<span class="brf-status">finsec</span>{% endif %}
       {% if item.hard_gate === true %}<span class="brf-status brf-status-gate" data-tone="danger">{{ labels.hardGate }}</span>{% endif %}
     </p>
@@ -205,7 +221,7 @@
 </article>
 {% endmacro %}
 
-{% macro newsDaily(items, primary, key, lane) %}
+{% macro newsDaily(items, primary, key, lane, newsTopic) %}
 {% set hot = items | dailyHotFromItems %}
 {% set cards = items | dailyWaveCards %}
 {% if hot.length %}
@@ -224,6 +240,9 @@
   {{ dailyDetailCard(item, loop.index) }}
   {% endfor %}
 </div>
+{% endif %}
+{% if newsTopic %}
+<p class="empty news-filter-empty" hidden>{{ labels.noMatchingNews }}</p>
 {% endif %}
 {% if not hot.length and not cards.length %}
 <p class="empty">{{ labels.noEntries }}</p>
