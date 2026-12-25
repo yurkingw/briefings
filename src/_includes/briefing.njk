@@ -73,14 +73,16 @@
       <span class="seg-gap" aria-hidden="true">·</span>
       <button type="button" role="tab" id="tab-afternoon" aria-controls="wave-afternoon" aria-selected="{{ "true" if defaultWave == "afternoon" else "false" }}" tabindex="{{ "0" if defaultWave == "afternoon" else "-1" }}">{{ labels.afternoon }} <span class="tab-count">{{ afternoonNews.length }}</span></button>
     </div>
+    {{ ui.topicFilters(afternoonNews if defaultWave == "afternoon" else morningNews) }}
     <div class="sub-panel" id="wave-morning" role="tabpanel" aria-labelledby="tab-morning"{% if defaultWave != "morning" %} hidden inert{% endif %}>
-      {{ ui.newsDaily(morningNews, defaultWave == "morning", "morning") }}
+      {{ ui.newsDaily(morningNews, defaultWave == "morning", "morning", "news", true) }}
     </div>
     <div class="sub-panel" id="wave-afternoon" role="tabpanel" aria-labelledby="tab-afternoon"{% if defaultWave != "afternoon" %} hidden inert{% endif %}>
-      {{ ui.newsDaily(afternoonNews, defaultWave == "afternoon", "afternoon") }}
+      {{ ui.newsDaily(afternoonNews, defaultWave == "afternoon", "afternoon", "news", true) }}
     </div>
     {% elif isDaily %}
-    {{ ui.newsDaily(news, true, "news") }}
+    {{ ui.topicFilters(news) }}
+    {{ ui.newsDaily(news, true, "news", "news", true) }}
     {% else %}
     <div id="weekly-news">
       {% if briefing.news_digest %}

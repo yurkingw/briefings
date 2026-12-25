@@ -45,6 +45,7 @@ import {
 } from "../lib/pages-parity.js";
 import { absoluteUrl, site } from "../lib/site.js";
 import { labels, metricsLine, textLang } from "../lib/ui-labels.js";
+import { newsTopicCounts } from "../lib/threat-intel.js";
 import { SYNTHETIC_LONG_TITLE, syntheticTitleStats } from "../test/fixtures/long-title.mjs";
 
 export function assertStressTitle(title = SYNTHETIC_LONG_TITLE) {
@@ -165,6 +166,7 @@ function environment(root) {
     saSteps,
     finalJudgments,
     financeLead,
+    newsTopicCounts,
   };
   for (const [name, fn] of Object.entries(filters)) env.addFilter(name, fn);
   return env;

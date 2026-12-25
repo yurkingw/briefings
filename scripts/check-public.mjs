@@ -489,6 +489,39 @@ for (const banned of ["#2f5f9e", "#b54a4a", "#EFE6DA", "#F8F4ED", "#1A1613", "#8
 }
 if (/--accent\s*:/.test(cssSource)) fail("colorful --accent must stay out of the Flint shell");
 if (/backdrop-filter\s*:/.test(cssSource)) fail("Flint shell must not use backdrop-filter");
+const tiTokens = [
+  ["--ti-danger-bg", "#F6E6E5", "#3E2424"],
+  ["--ti-danger-border", "#DFB7B5", "rgba(244, 152, 148, 0.32)"],
+  ["--ti-danger-ink", "#8C1D18", "#F5B2AE"],
+  ["--ti-cti-bg", "#E6EDF5", "#223040"],
+  ["--ti-cti-border", "#B8CBE0", "rgba(146, 188, 232, 0.32)"],
+  ["--ti-cti-ink", "#1F456E", "#A8CCF0"],
+  ["--ti-warn-bg", "#F5ECDC", "#3B2E1E"],
+  ["--ti-warn-border", "#DCC69F", "rgba(235, 191, 114, 0.32)"],
+  ["--ti-warn-ink", "#7A4B00", "#EBC47A"],
+];
+const dayTheme = cssSource.slice(cssSource.indexOf(":root,"), cssSource.indexOf("[data-theme=\"night\"]"));
+const nightTheme = cssSource.slice(cssSource.indexOf("[data-theme=\"night\"]"), cssSource.indexOf("@media (prefers-color-scheme: dark)"));
+const autoNightStart = cssSource.indexOf("@media (prefers-color-scheme: dark)");
+const autoNight = cssSource.slice(autoNightStart, cssSource.indexOf("@media (min-width: 640px)"));
+for (const [token, dayValue, nightValue] of tiTokens) {
+  if (!dayTheme.includes(`${token}: ${dayValue}`)) fail(`day theme missing ${token}: ${dayValue}`);
+  if (!nightTheme.includes(`${token}: ${nightValue}`)) fail(`night theme missing ${token}: ${nightValue}`);
+  if (!autoNight.includes(`${token}: ${nightValue}`)) fail(`prefers-color-scheme night missing ${token}: ${nightValue}`);
+}
+for (const tone of ["danger", "cti", "warn"]) {
+  for (const part of ["bg", "border", "ink"]) {
+    const needle = `var(--ti-${tone}-${part})`;
+    const uses = cssSource.split(needle).length - 1;
+    if (uses < 1) fail(`site.css never uses ${needle}`);
+  }
+}
+if (!/\.ti-badge--danger\s*\{[^}]*var\(--ti-danger-bg\)/.test(cssSource)) {
+  fail(".ti-badge--danger must use the danger background token");
+}
+if (/\.brf-callout[^{]*\{[^}]*--ti-/.test(cssSource) || /\.seg[^{]*\{[^}]*--ti-/.test(cssSource)) {
+  fail("threat-intel tokens must stay on .ti-badge, not callout or segmented controls");
+}
 if (!cssSource.includes("--ground: #E8E6E5") || !cssSource.includes("--ground: #1E1C1B")) {
   fail("Flint --ground missing");
 }
