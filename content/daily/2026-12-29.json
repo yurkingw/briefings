@@ -1,0 +1,1004 @@
+{
+  "date": "2026-12-29",
+  "github": {
+    "meta": {
+      "archive": "GH Archive 缺源跳过（无 GCP 凭证）",
+      "gh_archive": "skipped_no_gcp",
+      "newcomers_window": "2026-12-28..2026-12-29",
+      "rising_sources": [
+        "GitStock daily",
+        "GitHub Trending daily"
+      ]
+    },
+    "newcomers": [
+      {
+        "break": false,
+        "gained": 564,
+        "lang": "C",
+        "license": "Apache-2.0",
+        "owner": "zhinea",
+        "owner_type": "个人",
+        "rank": 1,
+        "repo": "zhinea/tinydroid",
+        "seen": "2026-12-28 新建",
+        "slogan": "仅占 50 MB 内存的整套安卓 11 模拟器，单进程运行",
+        "stars": 564,
+        "tags": [
+          "新锐"
+        ],
+        "url": "https://github.com/zhinea/tinydroid",
+        "what": "用 C 语言实现的超轻量 Android 11 兼容运行环境，单进程仅需约 50 MB 内存即可跑安卓应用。",
+        "why": "建仓 24 小时内冲上 564 星、75 Fork，极致轻量运行安卓应用的工程突破引发开发者热议。"
+      },
+      {
+        "break": false,
+        "gained": 322,
+        "lang": "Kotlin",
+        "license": "AGPL-3.0",
+        "owner": "NarYuki",
+        "owner_type": "个人",
+        "rank": 2,
+        "repo": "NarYuki/Droidmony",
+        "seen": "2026-12-28 新建",
+        "slogan": "免虚拟机、免 Root，在 arm64 安卓手机上像普通 App 一样跑鸿蒙",
+        "stars": 322,
+        "tags": [
+          "新锐"
+        ],
+        "url": "https://github.com/NarYuki/Droidmony",
+        "what": "面向 arm64 安卓设备的轻量兼容层项目，无需虚拟机和 Root 权限即可运行鸿蒙生态环境。",
+        "why": "跨移动系统兼容方案切中极客痛点，首日获 322 星与 29 Fork。"
+      },
+      {
+        "break": false,
+        "gained": 173,
+        "lang": "Python",
+        "license": "NOASSERTION",
+        "owner": "SandAI-org",
+        "owner_type": "组织",
+        "rank": 3,
+        "repo": "SandAI-org/MAGI-2",
+        "seen": "2026-12-28 新建",
+        "slogan": "开源权重音视频生成大模型 MAGI-2 官方推理代码",
+        "stars": 173,
+        "tags": [
+          "新锐"
+        ],
+        "url": "https://github.com/SandAI-org/MAGI-2",
+        "what": "SandAI 开源的音视频联合生成模型 MAGI-2 推理仓库，支持文生视频（T2V）、图生视频（I2V）与参考生视频（R2V）。",
+        "why": "开放权重音视频同步生成模型稀缺，发布首日即获 173 星关注。"
+      },
+      {
+        "break": false,
+        "gained": 148,
+        "lang": "TypeScript",
+        "license": "MIT",
+        "owner": "every-app",
+        "owner_type": "组织",
+        "rank": 4,
+        "repo": "every-app/openhawk",
+        "seen": "2026-12-28 新建",
+        "slogan": "成本低 10 倍、自托管易 10 倍的开源 PostHog 产品分析替代品",
+        "stars": 148,
+        "tags": [
+          "新锐"
+        ],
+        "url": "https://github.com/every-app/openhawk",
+        "what": "主打极简自托管与低运维成本的开源产品埋点与分析平台。",
+        "why": "中小团队对轻量自托管分析工具需求明确，首日收获 148 星。"
+      },
+      {
+        "break": false,
+        "gained": 134,
+        "lang": "C++",
+        "license": "GPL-3.0",
+        "owner": "deaconblue5",
+        "owner_type": "个人",
+        "rank": 5,
+        "repo": "deaconblue5/GunRun",
+        "seen": "2026-12-28 新建",
+        "slogan": "把《合金弹头》系列静态重编译为原生 PC 程序，支持宽屏 60 帧 HDR",
+        "stars": 134,
+        "tags": [
+          "新锐"
+        ],
+        "url": "https://github.com/deaconblue5/GunRun",
+        "what": "粉丝发起的《合金弹头》静态重编译项目，内置宽屏、60fps、HDR 与练习工具。",
+        "why": "经典街机静态重编译工程观赏性极高，在复古游戏与底层开发圈迅速传播。"
+      },
+      {
+        "break": false,
+        "gained": 113,
+        "lang": "Rust",
+        "license": "GPL-3.0",
+        "owner": "laroping",
+        "owner_type": "个人",
+        "rank": 6,
+        "repo": "laroping/smooth-desktop",
+        "seen": "2026-12-28 新建",
+        "slogan": "单 Rust 可执行文件打造的 Windows 11 轻量毛玻璃桌面壳",
+        "stars": 113,
+        "tags": [
+          "新锐"
+        ],
+        "url": "https://github.com/laroping/smooth-desktop",
+        "what": "集成毛玻璃顶栏、开始菜单、快速搜索、文件浏览与任务管理器的单文件 Rust 桌面环境，退出即还原。",
+        "why": "轻量可逆的 Win11 桌面美化与效率替换方案，Rust 单文件交付颇具吸引力。"
+      },
+      {
+        "break": false,
+        "gained": 102,
+        "lang": "JavaScript",
+        "license": "GPL-3.0",
+        "owner": "Deepsleep114",
+        "owner_type": "个人",
+        "rank": 7,
+        "repo": "Deepsleep114/prism-glow",
+        "seen": "2026-12-28 新建",
+        "slogan": "联动 Wallpaper Engine 的 Windows 版 Codex 动态壁纸美化插件",
+        "stars": 102,
+        "tags": [
+          "新锐"
+        ],
+        "url": "https://github.com/Deepsleep114/prism-glow",
+        "what": "为 Windows 版 Codex 客户端提供 4K 动态场景与创意工坊壁纸联动的美化插件。",
+        "why": "中文开发者圈对 AI 编码工具个性化界面需求走高，首日破百星。"
+      },
+      {
+        "break": false,
+        "gained": 93,
+        "lang": "Kotlin",
+        "license": "未声明",
+        "owner": "XMihura",
+        "owner_type": "个人",
+        "rank": 8,
+        "repo": "XMihura/MihuraPDF-Android",
+        "seen": "2026-12-28 新建",
+        "slogan": "主打极致流畅体验的 Android 原生 PDF 阅读器预览版",
+        "stars": 93,
+        "tags": [
+          "新锐"
+        ],
+        "url": "https://github.com/XMihura/MihuraPDF-Android",
+        "what": "Kotlin 编写的开源 Android PDF 阅读器预览版。",
+        "why": "首日获 93 星与 26 Fork，移动端轻量开源阅读工具持续有受众。"
+      }
+    ],
+    "rising": [
+      {
+        "break": true,
+        "gained": 2228,
+        "lang": "Python",
+        "license": "MIT",
+        "owner": "Panniantong",
+        "owner_type": "个人",
+        "rank": 1,
+        "repo": "Panniantong/Agent-Reach",
+        "seen": "近 24h",
+        "slogan": "给 AI 智能体装上眼睛，读遍搜遍全网平台",
+        "stars": 128579,
+        "tags": [
+          "双榜重合"
+        ],
+        "url": "https://github.com/Panniantong/Agent-Reach",
+        "what": "面向 AI 智能体的全网读取与搜索工具，覆盖 X/Twitter、Reddit、YouTube、GitHub、Bilibili、小红书等。",
+        "why": "今日涨星 +2,228 位居双榜第一，智能体接入多平台实时信息的需求持续高热。"
+      },
+      {
+        "break": true,
+        "gained": 1851,
+        "lang": "Python",
+        "license": "MIT",
+        "owner": "Thysrael",
+        "owner_type": "个人",
+        "rank": 2,
+        "repo": "Thysrael/Horizon",
+        "seen": "近 24h",
+        "slogan": "用 AI 搭建低噪高信噪比的个人新闻雷达",
+        "stars": 22614,
+        "tags": [
+          "双榜重合"
+        ],
+        "url": "https://github.com/Thysrael/Horizon",
+        "what": "个人 AI 新闻与信息聚合雷达，自动过滤噪音、提炼高价值信号。",
+        "why": "今日涨星 +1,851，个人自动化情报流与信息降噪工具连续霸榜。"
+      },
+      {
+        "break": true,
+        "gained": 1547,
+        "lang": "Python",
+        "license": "未声明",
+        "owner": "BitterSecurity",
+        "owner_type": "组织",
+        "rank": 3,
+        "repo": "BitterSecurity/Decepticon",
+        "seen": "近 24h",
+        "slogan": "面向红队的自主渗透测试 AI 智能体",
+        "stars": 28141,
+        "tags": [
+          "双榜重合"
+        ],
+        "url": "https://github.com/BitterSecurity/Decepticon",
+        "what": "红队自主攻击与渗透测试 Agent 框架（Autonomous Hacking Agent for Red Team）。",
+        "why": "今日涨星 +1,547，伴随近期 AI 自动化渗透案例热议，红队 Agent 关注度飙升。"
+      },
+      {
+        "break": true,
+        "gained": 1490,
+        "lang": "Python",
+        "license": "MIT",
+        "owner": "0x0funky",
+        "owner_type": "个人",
+        "rank": 4,
+        "repo": "0x0funky/agent-sprite-forge",
+        "seen": "近 24h",
+        "slogan": "一句话让 Agent 生成 2D 游戏素材乃至可玩网页游戏",
+        "stars": 10658,
+        "tags": [
+          "双榜重合"
+        ],
+        "url": "https://github.com/0x0funky/agent-sprite-forge",
+        "what": "把自然语言需求转为 2D 游戏角色、动作帧、地图乃至完整浏览器小游戏的 Agent Skills 集合。",
+        "why": "今日涨星 +1,490，总星突破 1 万，独立游戏与创意编程社区传播强劲。"
+      },
+      {
+        "break": true,
+        "gained": 1076,
+        "lang": "Python",
+        "license": "未标注",
+        "owner": "opendatalab",
+        "owner_type": "组织",
+        "rank": 5,
+        "repo": "opendatalab/MinerU",
+        "seen": "近 24h",
+        "slogan": "把复杂 PDF 与 Office 文档转成 LLM 就绪的 Markdown/JSON",
+        "stars": 88276,
+        "tags": [
+          "双榜重合"
+        ],
+        "url": "https://github.com/opendatalab/MinerU",
+        "what": "开源高质量文档解析引擎，擅长版面还原、公式表格抽取并输出大模型友好格式。",
+        "why": "今日涨星 +1,076，企业知识库与 RAG 文档预处理刚需持续拉动。"
+      },
+      {
+        "break": false,
+        "gained": 922,
+        "lang": "TypeScript",
+        "license": "未声明",
+        "owner": "lusor-ai",
+        "owner_type": "组织",
+        "rank": 6,
+        "repo": "lusor-ai/lusor",
+        "seen": "近 24h",
+        "slogan": "把 AI 智能体带到移动端：云端规模化部署真机 iPhone 与 Android",
+        "stars": 2568,
+        "tags": [
+          "双榜重合"
+        ],
+        "url": "https://github.com/lusor-ai/lusor",
+        "what": "面向移动端的 Agent 运行基础设施，支持在云端规模化调度真实 iOS 与 Android 设备。",
+        "why": "今日涨星 +922，端侧与移动端 GUI Agent 测试/执行环境成为新热点。"
+      },
+      {
+        "break": false,
+        "gained": 911,
+        "lang": "Python",
+        "license": "MIT",
+        "owner": "sergebulaev",
+        "owner_type": "个人",
+        "rank": 7,
+        "repo": "sergebulaev/linkedin-skills",
+        "seen": "近 24h",
+        "slogan": "12 个写起来像真人的 LinkedIn Claude Code / Codex 技能包",
+        "stars": 8899,
+        "tags": [
+          "双榜重合"
+        ],
+        "url": "https://github.com/sergebulaev/linkedin-skills",
+        "what": "面向 Claude Code 与 Codex 的 12 套垂直营销写作与运营 Skills。",
+        "why": "今日涨星 +911，垂直场景 Agent Skills 打包分发持续走红。"
+      },
+      {
+        "break": false,
+        "gained": 873,
+        "lang": "Rust",
+        "license": "未声明",
+        "owner": "thisnick",
+        "owner_type": "个人",
+        "rank": 8,
+        "repo": "thisnick/agent-wechat",
+        "seen": "近 24h",
+        "slogan": "面向桌面、CLI、API 与 AI 智能体的开源微信替代客户端",
+        "stars": 3460,
+        "tags": [
+          "双榜重合"
+        ],
+        "url": "https://github.com/thisnick/agent-wechat",
+        "what": "用 Rust 编写的开源微信客户端替代方案，提供命令行、API 与 Agent 接入能力。",
+        "why": "今日涨星 +873，开发者将个人 Agent 接入高频即时通讯工具的诉求旺盛。"
+      },
+      {
+        "break": false,
+        "gained": 680,
+        "lang": "Python",
+        "license": "未声明",
+        "owner": "NVIDIA",
+        "owner_type": "组织",
+        "rank": 9,
+        "repo": "NVIDIA/warp",
+        "seen": "近 24h",
+        "slogan": "英伟达开源的 GPU 加速仿真、机器人与机器学习 Python 框架",
+        "stars": 8670,
+        "tags": [
+          "双榜重合"
+        ],
+        "url": "https://github.com/NVIDIA/warp",
+        "what": "可将 Python 函数即时编译为高效 GPU 内核，用于物理仿真、具身智能机器人与科学计算。",
+        "why": "今日涨星 +680，物理 AI 与具身智能仿真工具链持续升温。"
+      },
+      {
+        "break": true,
+        "gained": 604,
+        "lang": "C++",
+        "license": "Apache-2.0",
+        "owner": "google",
+        "owner_type": "组织",
+        "rank": 10,
+        "repo": "google/or-tools",
+        "seen": "近 24h",
+        "slogan": "Google 开源运筹优化与组合规划老牌神器",
+        "stars": 16511,
+        "tags": [
+          "双榜重合"
+        ],
+        "url": "https://github.com/google/or-tools",
+        "what": "覆盖线性规划、约束求解、路径规划与排班调度的工业级优化软件套件。",
+        "why": "今日涨星 +604，连续多日留在全语言热榜，结合 AI 规划求解场景翻红。"
+      }
+    ],
+    "summary": "涨星榜 Top 10 全部与 GitStock 日榜及 GitHub Trending daily 重合，AI Agent 生态（全网读取、新闻雷达、红队自主渗透、2D 游戏美术、移动端云真机、微信 Agent 客户端）继续霸榜；新锐榜剔除 0 Fork 刷星仓与重复搬运仓后保留 8 仓，亮点集中在 50MB 内存安卓模拟器 tinydroid、安卓运行鸿蒙应用层 Droidmony 与开源音视频生成模型 MAGI-2。"
+  },
+  "metrics": {
+    "finsec": 2,
+    "gh_newcomers": 8,
+    "gh_rising": 10,
+    "hard_gate": 0,
+    "home_related": "4/10",
+    "news": 15,
+    "news_detail": 15,
+    "news_detail_morning": 8,
+    "news_detail_noon": 7,
+    "news_morning": 8,
+    "news_noon": 7,
+    "papers": 1,
+    "polfin": 7,
+    "polfin_detail": 7,
+    "polfin_detail_morning": 2,
+    "polfin_detail_noon": 5,
+    "polfin_morning": 2,
+    "polfin_noon": 5
+  },
+  "news": [
+    {
+      "background": "学术界长期受限于论文图像篡改与不可复现（replication crisis，复现危机）问题，人工核查海量已发表文献成本极高。",
+      "channel": "关注流 / @Polymarket + @NIHDirector_Jay",
+      "domain": "AI 产品与科技",
+      "facts": "美国国立卫生研究院（NIH）主任 Jay Bhattacharya 在 X 发文称，借助 AI 工具，机构正收到「雪崩般的（avalanche）新证据」，指向已发表科学研究中可能存在的造假、学术不端与错误数据。他表示 NIH 将采取双轨措施：一方面激励可复现研究、推出新的预印本获取与数据共享政策；另一方面在卫生与公众服务部（HHS）部长领导下，把所有造假指控正式移交 HHS 科研诚信办公室（ORI）处理。",
+      "finsec": false,
+      "first_source_at": "2026-12-29 05:06 Asia/Shanghai",
+      "hard_gate": false,
+      "id": "n-20261229-01",
+      "links": [
+        {
+          "label": "X / @NIHDirector_Jay 官方声明",
+          "url": "https://x.com/NIHDirector_Jay/status/2137653554777096649"
+        },
+        {
+          "label": "X / @Polymarket 快讯",
+          "url": "https://x.com/Polymarket/status/2137681247635947786"
+        }
+      ],
+      "threat_intel": false,
+      "title": "美国 NIH 主任宣布严打科研造假：AI 工具挖出「海量新证据」，将把造假指控移交 HHS 科研诚信办公室",
+      "wave": "晨间",
+      "why": "这是美国最大生物医学资助机构首次将 AI 自动化筛查明确纳入科研不端追责流程。对生命科学与学术出版行业而言，历史存量论文的合规审查门槛被大幅压低，高产实验室与期刊将面临新一轮追溯审计压力。"
+    },
+    {
+      "background": "AI 桌面客户端为防滥用与账号共享常内置遥测（telemetry，客户端运行数据回传）和设备指纹模块，但未披露的深层系统扫描极易触发开发者与企业合规红线。",
+      "channel": "关注流 / @thsottiaux + @vxunderground + Tier 1 / BleepingComputer",
+      "domain": "AI 安全",
+      "facts": "据 BleepingComputer 报道，一名中国开发者在逆向分析 Windows 版 Claude Desktop（v20.3155.1）时，发现一个未在文档中说明、代号「Umber Finch」的数据采集组件，可扫描超过 120 项系统信息。Anthropic 负责 Claude Code 的技术成员 Addy Osmani 证实该模块存在，称其仅面向部分账号测试，现已在 Windows 与 macOS 版 Claude Desktop 中全面禁用。此事在 X 上迅速发酵，OpenAI Codex 负责人 @thsottiaux 发文暗讽「本想发点间谍软件，还是照旧给大家重置额度吧」，单条帖子曝光速率突破每小时 33 万次。",
+      "finsec": false,
+      "first_source_at": "2026-12-28 23:23 Asia/Shanghai",
+      "hard_gate": false,
+      "id": "n-20261229-02",
+      "links": [
+        {
+          "label": "BleepingComputer：Anthropic 移除 Claude 系统扫描器",
+          "url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/"
+        },
+        {
+          "label": "X / @thsottiaux（Codex 团队回应并重置额度）",
+          "url": "https://x.com/thsottiaux/status/2137685978311720999"
+        },
+        {
+          "label": "X / @vxunderground 评论",
+          "url": "https://x.com/vxunderground/status/2137662934767767828"
+        }
+      ],
+      "threat_intel": true,
+      "threat_kind": "AI 安全",
+      "title": "Anthropic 紧急移除 Claude 桌面端「Umber Finch」系统扫描器：逆向发现采集超 120 项设备指纹引发隐私反弹",
+      "wave": "晨间",
+      "why": "在企业加速把 AI 桌面客户端接入本地代码库与内网终端的背景下，未告知的百项级系统指纹采集会直接触发安全团队的供应链与隐私审查。此事件也把各家 AI 编程客户端的本地权限边界推上台面，企业 IT 预计会更严格地审查桌面 Agent 的出站遥测行为。"
+    },
+    {
+      "background": "开源 AI 自主渗透测试（autonomous pentesting，由大模型自动规划扫描、漏洞利用与横向移动）框架原本面向红队演练，但正被真实攻击者直接武器化。",
+      "channel": "Tier 1 CTI / Group-IB",
+      "domain": "AI 安全",
+      "facts": "威胁情报机构 Group-IB 发布研报称，其通过分析一台暴露在公网的攻击者服务器，追踪到一个代号「CaravanCrawler」的行动者。该攻击者在 2026 年 10 月将开源 AI 渗透测试框架对准乌兹别克斯坦全国面向互联网的 IP 地址段，在约 16 小时内完成自动化测绘并成功攻入多个系统；由于攻击者误将框架工作文件暴露在开放 Web 服务器上，研究人员得以罕见地完整复盘 AI 智能体的实战攻击链路。",
+      "finsec": false,
+      "first_source_at": "2026-12-28 16:00 Asia/Shanghai",
+      "hard_gate": false,
+      "id": "n-20261229-03",
+      "links": [
+        {
+          "label": "Group-IB 研报：CaravanCrawler 16 小时 AI 智能体入侵复盘",
+          "url": "https://www.group-ib.com/blog/caravancrawler-ai-agents-uzbekistan/"
+        }
+      ],
+      "threat_intel": true,
+      "threat_kind": "CTI 研报",
+      "title": "Group-IB 披露「CaravanCrawler」：攻击者用开源 AI 渗透智能体在 16 小时内扫遍并攻入乌兹别克斯坦多处系统",
+      "wave": "晨间",
+      "why": "这提供了迄今最清晰的国家级地址空间级别「AI 智能体全自动实战入侵」取证样本。攻击者借助现成开源 Agent 框架即可在十余小时内压缩原本需要数周的侦察与利用周期，传统基于人工节奏的边界告警和暴露面治理窗口正在急剧缩短。"
+    },
+    {
+      "background": "HaloPSA 是众多托管服务商（MSP，代管多家中小企业 IT 与运维的服务机构）广泛部署的核心工单与运维平台，一旦失陷极易引发下游供应链连锁沦陷。",
+      "channel": "公开信号 / @HuntressLabs + Tier 1 / BleepingComputer",
+      "domain": "其他网络安全",
+      "facts": "12 月 27 日有独立研究员公开了针对 HaloPSA 2.250.112 的未授权远程代码执行（RCE，无需登录即可在目标服务器执行任意命令）利用链，安全机构 Huntress 将其命名为「Halo2Shell」并给出 9.8 满分级风险评估（尚未分配 CVE 编号）。BleepingComputer 随后证实，利用代码公开后，攻击者已开始在野攻击未打补丁的自托管 HaloPSA 实例，可直接获得最高权限 SYSTEM。厂商 Halo 周日曾紧急关停其云托管平台完成修复并于周一恢复，同时强烈敦促所有自托管用户立即离线并升级补丁。",
+      "finsec": false,
+      "first_source_at": "2026-12-28 08:33 Asia/Shanghai",
+      "hard_gate": false,
+      "id": "n-20261229-04",
+      "links": [
+        {
+          "label": "BleepingComputer：HaloPSA 零日遭在野利用，敦促自托管离线",
+          "url": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/"
+        },
+        {
+          "label": "X / @HuntressLabs 快速响应通告",
+          "url": "https://x.com/HuntressLabs/status/2137346092534579378"
+        }
+      ],
+      "threat_intel": true,
+      "threat_kind": "在野漏洞",
+      "title": "HaloPSA「Halo2Shell」未授权 SYSTEM 级 RCE 零日遭在野利用：厂商敦促自托管客户立即断网打补丁",
+      "wave": "晨间",
+      "why": "无认证、直达 SYSTEM 权限且已有公开利用代码，叠加 MSP 平台天然握有多客户远程管理通道，属于典型的供应链高危一级警报。使用自托管 HaloPSA 的机构必须在重新暴露公网前完成升级并排查持久化后门。"
+    },
+    {
+      "background": "美国网络安全和基础设施安全局（CISA）的 KEV（Known Exploited Vulnerabilities，已知被利用漏洞）目录是政企与金融安全团队强制排查的最高优先级修复清单。",
+      "channel": "公开信号 / @CISAgov + Tier 1 / CISA KEV",
+      "domain": "其他网络安全",
+      "facts": "CISA 于 12 月 28 日一次性新增 3 个已在野利用的未授权高危漏洞：SonicWall SMA1000 安全远程接入设备的管理控制台 REST API 认证绕过漏洞（CVE-2026-152654）、Rocket Software 终端仿真 Web 版（RTE Web）关键功能缺失认证漏洞（CVE-2026-155261），以及 Six Apart Movable Type 远程未授权任意 Perl 代码注入漏洞（CVE-2026-139968）。",
+      "finsec": true,
+      "first_source_at": "2026-12-28 08:00 Asia/Shanghai",
+      "hard_gate": false,
+      "id": "n-20261229-05",
+      "links": [
+        {
+          "label": "CISA KEV：CVE-2026-152654（SonicWall SMA1000）",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-152654"
+        },
+        {
+          "label": "CISA KEV：CVE-2026-155261（Rocket RTE Web）",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-155261"
+        },
+        {
+          "label": "CISA KEV：CVE-2026-139968（Movable Type）",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-139968"
+        },
+        {
+          "label": "X / @CISAgov 官方通告",
+          "url": "https://x.com/CISAgov/status/2137637066355687930"
+        }
+      ],
+      "threat_intel": true,
+      "threat_kind": "在野漏洞",
+      "title": "CISA 将 3 个已在野利用高危漏洞纳入 KEV 目录：涉及 SonicWall SMA1000、Rocket Software RTE Web 与 Movable Type",
+      "wave": "晨间",
+      "why": "SonicWall SMA1000 属于企业 VPN/远程访问边缘网关，Rocket Terminal Emulator 常用于大型机与传统金融/企业核心终端接入，三者均允许远程未授权攻击。凡暴露在公网或接入核心网的相关资产需立刻对照版本升级或收紧管理面访问。"
+    },
+    {
+      "background": "My Number（个人番号）是日本用于税务、社保与政务办理的国家级个人身份识别体系，其关联门户承担企业设立与多项在线政务申请。",
+      "channel": "Tier 1 / BleepingComputer",
+      "domain": "其他网络安全",
+      "facts": "日本数字厅披露，与 My Number Portal 对接的电子申请系统及企业设立一站式服务系统遭遇外部未授权访问，可能导致约 30 万人的个人信息外泄，其中包括约 9,000 人的 My Number 国民识别号。事件最早于 12 月 19 日因多项系统报错被管理员察觉，随后启动调查并暂停受影响的线上服务。",
+      "finsec": false,
+      "first_source_at": "2026-12-29 06:51 Asia/Shanghai",
+      "hard_gate": false,
+      "id": "n-20261229-06",
+      "links": [
+        {
+          "label": "BleepingComputer：日本数字厅因 My Number 门户入侵暂停部分服务",
+          "url": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/"
+        }
+      ],
+      "threat_intel": true,
+      "threat_kind": "数据泄露",
+      "title": "日本数字厅披露 My Number 门户关联应用系统遭入侵：约 30 万人个人信息与约 9,000 个国民识别号恐外泄，部分线上服务暂停",
+      "wave": "晨间",
+      "why": "国家级身份认证与政务一站式平台一旦发生数据外泄，被盗的身份编号与企业注册资料易被用于定向钓鱼、冒名开户与金融欺诈，对公共数字基础设施的纵深防御与异常监测提出警示。"
+    },
+    {
+      "background": "随着低轨卫星通信在民用、偏远地区及冲突区域广泛部署，Starlink 用户终端的固件与协议安全性已成为国家级攻防关注焦点。",
+      "channel": "关注流 / @Polymarket + ORF / The Next Web",
+      "domain": "其他网络安全",
+      "facts": "奥地利维也纳工业大学（TU Wien）及奥地利广播公司 ORF 报道，该校两名 24 岁学生（所属研究小组 Gerfalk）在不拆解或篡改硬件的前提下，发现了一处可完全接管 Starlink 卫星天线的严重安全漏洞。两人报告漏洞后，SpaceX 在今年 3 月提交当天即完成修复，向其发放 10 万美元漏洞赏金并提供研究访问权限；研究成果于 12 月 27 日正式公开并在 X 上引发广泛转发。",
+      "finsec": false,
+      "first_source_at": "2026-12-28 04:51 Asia/Shanghai",
+      "hard_gate": false,
+      "id": "n-20261229-07",
+      "links": [
+        {
+          "label": "The Next Web：SpaceX 向维也纳工大学生支付 10 万美元赏金",
+          "url": "https://thenextweb.com/news/starlink-dish-hack-tu-wien-students-spacex-bounty"
+        },
+        {
+          "label": "ORF（奥地利广播公司）报道",
+          "url": "https://wien.orf.at/stories/3384806/"
+        },
+        {
+          "label": "X / @Polymarket 快讯",
+          "url": "https://x.com/Polymarket/status/2137652775286661275"
+        }
+      ],
+      "threat_intel": true,
+      "threat_kind": "安全事件",
+      "title": "维也纳工业大学两名学生披露 Starlink 终端完全接管漏洞：无需硬件拆改，获 SpaceX 10 万美元赏金并于当日修复",
+      "wave": "晨间",
+      "why": "区别于早年需要物理芯片故障注入（voltage glitching）的破解方式，此次无需硬件篡改即可实现终端接管，凸显边缘卫星通信设备在纯软件/网络面的攻击价值，也展示了 SpaceX 在高额赏金激励下的快速响应机制。"
+    },
+    {
+      "background": "Blackboard 是全球高校广泛使用的学习管理系统（LMS），承载课程资料、考试成绩与师生身份数据。",
+      "channel": "Tier 1 / BleepingComputer",
+      "domain": "其他网络安全",
+      "facts": "Blackboard 正式证实，此前引发全球服务中断的原因是一起波及部分客户环境的安全入侵事件，未授权访问源头为单点登录（SSO，用一套企业或校园账号统一登录多个系统的机制）配置缺陷。公司于美东时间 12 月 26 日凌晨 2:30 主动将 Blackboard LMS 下线，以阻断攻击者横向移动、实施安全加固并展开取证调查。",
+      "finsec": false,
+      "first_source_at": "2026-12-29 05:37 Asia/Shanghai",
+      "hard_gate": false,
+      "id": "n-20261229-08",
+      "links": [
+        {
+          "label": "BleepingComputer：Blackboard 证实全球 LMS 断服系安全入侵所致",
+          "url": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/"
+        }
+      ],
+      "threat_intel": true,
+      "threat_kind": "安全事件",
+      "title": "全球教学管理平台 Blackboard 证实遭安全入侵：起因系单点登录（SSO）配置失误，被迫全球下线止损",
+      "wave": "晨间",
+      "why": "SSO 配置失误正成为 SaaS 平台最致命的「一把钥匙开多扇门」单点故障：哪怕底层无代码漏洞，身份联合配置疏漏也足以迫使全球多租户核心平台整体断网止损。"
+    },
+    {
+      "background": "晨间已报 Anthropic 因 Claude 桌面端「Umber Finch」系统扫描器采集大量设备信息而紧急移除该模块。午间官方帮助中心更新与开发者社区继续追问采集范围和数据去向。",
+      "channel": "关注流 / @addyosmani + @Polymarket + Claude 帮助中心",
+      "domain": "AI 安全",
+      "facts": "Anthropic 帮助中心更新称，已更新 Claude Desktop，移除近期在不足 10% 的 Free、Pro、Max 与 Ultra 账号上运行的防欺诈测试，Team 与 Enterprise 未纳入。官方称测试没有读取聊天、文档或输入内容，并表示正在删除该测试采集的信息；测试已对所有用户关闭，用户需更新到最新桌面版以移除未激活代码。官方解释称，近月出现批量注册假账号并转售给被封禁用户或不受支持地区用户的滥用。Google 开发者关系负责人 Addy Osmani 于上海时间 09:10 转发该更新，曝光约 35 万。",
+      "finsec": false,
+      "first_source_at": "2026-12-29 09:10 Asia/Shanghai",
+      "hard_gate": false,
+      "id": "n-20261229-09",
+      "links": [
+        {
+          "label": "Claude 帮助中心：Removing a fraud prevention test from Claude",
+          "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
+        },
+        {
+          "label": "X / @addyosmani 转发官方更新",
+          "url": "https://x.com/addyosmani/status/2137717905844519226"
+        },
+        {
+          "label": "X / @Polymarket：Anthropic 称正在删除测试采集的数据",
+          "url": "https://x.com/Polymarket/status/2137722709081764341"
+        }
+      ],
+      "threat_intel": true,
+      "threat_kind": "AI 安全",
+      "title": "【续报/仍热】Anthropic 称将删除 Claude Desktop 防欺诈测试所采集的数据：测试覆盖不足 10% 的免费与个人付费账号，并称未读取聊天内容",
+      "wave": "午间",
+      "why": "这是晨间隐私争议之后的官方收口：厂商把事件定性为有限范围的防欺诈测试，并承诺删除已采集数据。对桌面端 AI 客户端而言，本地扫描的告知、范围与数据留存仍是开发者信任的焦点，后续要看删除是否可核验。"
+    },
+    {
+      "background": "Ansible Galaxy 是团队下载共享自动化代码（collection/role）的公共仓库，供应链一旦被植入恶意代码，会影响大量基础设施流水线。",
+      "channel": "关注流 / @TheHackersNews + 公开信号",
+      "domain": "其他网络安全",
+      "facts": "The Hacker News 12 月 29 日报道，安全公司 StepSecurity 称攻击者入侵 Ansible Galaxy，并上传会在仓库服务器上运行、查询用户 GitHub OAuth 令牌（用 GitHub 账号登录 Galaxy 时签发的访问密钥）的集合。目前公开信息尚未证实任何令牌已被取走或使用。Ansible 社区周六将 Galaxy 下线，随后轮换凭证并结束全部会话，站点当日仍离线。研究人员建议凡曾用 GitHub 登录 Galaxy 的用户，在 GitHub 设置中撤销该应用授权。StepSecurity 称抽查的 1,026 个集合版本未发现被篡改。",
+      "finsec": false,
+      "first_source_at": "2026-12-29 11:19 Asia/Shanghai",
+      "hard_gate": false,
+      "id": "n-20261229-10",
+      "links": [
+        {
+          "label": "The Hacker News：Hackers Breached Ansible Galaxy and Planted Code Targeting Users’ GitHub OAuth Tokens",
+          "url": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html"
+        },
+        {
+          "label": "X / @TheHackersNews",
+          "url": "https://x.com/TheHackersNews/status/2137750331937505758"
+        }
+      ],
+      "threat_intel": true,
+      "threat_kind": "安全事件",
+      "title": "Ansible Galaxy 遭入侵后仍下线：攻击者上传用于窃取用户 GitHub OAuth 令牌的集合，社区已轮换凭证并作废全部会话",
+      "wave": "午间",
+      "why": "这是面向自动化供应链的仓库级入侵，风险不只在下载包本身，还在登录授权留下的 GitHub 令牌。即便集合内容未被改写，历史授权仍可能成为横向入口，运维团队需要把撤销 OAuth 与核对十二月下载记录一起做。"
+    },
+    {
+      "background": "Citrix Endpoint Management（CEM）用于企业管理移动设备，云端会保存目录配置、设备信息和客户接入凭证。CVE-2026-90436 是第三方组件 Apache Axis 1.4 上的已知漏洞。",
+      "channel": "关注流 / @TheHackersNews + Citrix 官方公告",
+      "domain": "其他网络安全",
+      "facts": "Citrix 社区安全公告称，2026 年 12 月 24 日攻击者未经授权进入 CEM 云服务生产环境并复制客户数据。攻击者利用 CVE-2026-90436 控制一台 CEM 云服务器，进而接触服务凭证、客户数据库和备份。涉及数据可能包括用户名、邮箱、手机号、设备位置历史、目录与网关设置，以及客户配置的凭证、令牌、证书和密钥；Citrix 将受影响客户存放在服务中的凭证和密钥一律按已暴露处理，包括曾加密的值。厂商称已切断攻击者访问、在新服务器上重建环境、轮换 Citrix 管理的密钥并直接通知受影响客户，目前没有证据显示其他 Citrix 产品被访问。The Hacker News 于上海时间 11:51 跟进，并称即使未收到通知的 CEM 云客户也应轮换密码、API 密钥、令牌和证书。另有安全公告称，自托管 XenMobile Server 上已观察到对该漏洞的利用。",
+      "finsec": false,
+      "first_source_at": "2026-12-28 Asia/Shanghai",
+      "hard_gate": false,
+      "id": "n-20261229-11",
+      "links": [
+        {
+          "label": "Citrix：Notice of Security Incident: Citrix Endpoint Management Cloud Service",
+          "url": "https://community.citrix.com/techzone-blogs/110_security-updates/notice-of-security-incident-citrix-endpoint-management-cloud-service-r1675/"
+        },
+        {
+          "label": "Citrix 安全公告 CTX697472：CVE-2026-90436",
+          "url": "https://support.citrix.com/external/article/CTX697472/citrix-security-advisory-for-impact-of-c.html"
+        },
+        {
+          "label": "X / @TheHackersNews",
+          "url": "https://x.com/TheHackersNews/status/2137758498519978177"
+        }
+      ],
+      "threat_intel": true,
+      "threat_kind": "数据泄露",
+      "title": "Citrix 确认 Endpoint Management 云服务遭入侵：攻击者利用 CVE-2026-90436 复制客户数据，官方要求轮换服务内凭证与密钥",
+      "wave": "午间",
+      "why": "设备管理平台集中保存终端与目录凭证，一次云端入侵会把客户侧密钥一并暴露。对使用 CEM 的企业，轮换范围应按「服务内配置过的全部密钥」而不是「是否收到通知」来划。"
+    },
+    {
+      "background": "12 月 25 日晨报已报 PaperCut NG/MF 遭 AI 辅助的多阶段零日链在野入侵，当时官方称补丁要到 12 月 28 日才发布。",
+      "channel": "关注流 / @TheHackersNews + SecurityWeek",
+      "domain": "其他网络安全",
+      "facts": "SecurityWeek 12 月 28 日报道，PaperCut 确认互联网可达的服务器正遭定向利用，并预告在 12 月 28 日 23:00 UTC（上海时间 12 月 29 日 07:00）发布 NG/MF 26.0.8 与 25.0.15。厂商称修复覆盖 Anthropic 安全研究实验室与外部研究者发现的复杂利用链，并建议补丁前将服务器断开公网。The Hacker News 于上海时间 11:39 称，攻击者可将最多 4 个 PaperCut 缺陷串成远程代码执行，此次紧急补丁覆盖 7 个漏洞、其中 2 个为严重，并提醒已经打补丁的服务器仍需检查是否已被入侵。",
+      "finsec": false,
+      "first_source_at": "2026-12-29 07:00 Asia/Shanghai",
+      "hard_gate": false,
+      "id": "n-20261229-12",
+      "links": [
+        {
+          "label": "SecurityWeek：PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks",
+          "url": "https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks/"
+        },
+        {
+          "label": "X / @TheHackersNews：PaperCut 发布紧急补丁",
+          "url": "https://x.com/TheHackersNews/status/2137755262874530263"
+        },
+        {
+          "label": "The Hacker News：此前零日预警",
+          "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html"
+        }
+      ],
+      "threat_intel": true,
+      "threat_kind": "在野漏洞",
+      "title": "【续报】PaperCut NG/MF 按预告发布修复：26.0.8 与 25.0.15 关闭在野利用的多步漏洞链，已打补丁仍需排查是否已被入侵",
+      "wave": "午间",
+      "why": "补丁落地把「等待修复」变成「必须升级并回溯排查」。打印管理服务器常暴露在内网与公网交界，利用链已被在野使用，只升级而不查入侵痕迹会留下持久化风险。"
+    },
+    {
+      "background": "mailcow 是常见的自托管邮件套件，SOGo 网页邮件默认开启，一旦出现未授权文件读取，可能连带打开服务器上的邮箱。",
+      "channel": "关注流 / @TheHackersNews + mailcow 官方发布说明",
+      "domain": "其他网络安全",
+      "facts": "mailcow 12 月 28 日发布 2026-12b，称 SOGo 存在路径穿越类缺陷，任何人无需登录即可读取 SOGo 容器内文件，并借此访问每一个邮箱。默认启用 SOGo 的安装均受影响，官方称已有正在被利用的报告。修复代码已在 SOGo 源码中公开三周以上，但上游仍无包含该修复的 SOGo 正式发行版，因此 mailcow 自行把修复拣入其 SOGo 镜像。若配置了 DOVECOT_MASTER_PASS，更新后应更换。无法立即更新时，可临时设置 SKIP_SOGO=y 关闭网页邮件等服务，或加 nginx 规则拦截相关路径。The Hacker News 于上海时间 11:02 跟进。",
+      "finsec": false,
+      "first_source_at": "2026-12-28 Asia/Shanghai",
+      "hard_gate": false,
+      "id": "n-20261229-13",
+      "links": [
+        {
+          "label": "mailcow：2026-12b 关键安全更新",
+          "url": "https://mailcow.email/posts/2026/release-2026-12/"
+        },
+        {
+          "label": "X / @TheHackersNews",
+          "url": "https://x.com/TheHackersNews/status/2137746112622875082"
+        }
+      ],
+      "threat_intel": true,
+      "threat_kind": "在野漏洞",
+      "title": "mailcow 发布 2026-12b：修复 SOGo 未授权读文件漏洞，默认可达全部邮箱且已有在野利用报告",
+      "wave": "午间",
+      "why": "邮件系统一旦被未授权读取，泄露面是整台服务器的邮箱，而不只是单个账户。上游修复滞后、扫描器容易识别，自托管邮件管理员需要尽快升到 2026-12b 或先关掉 SOGo。"
+    },
+    {
+      "background": "Endowus 是新加坡与香港的数字财富顾问，集团管理资产规模此前超过 130 亿美元。近期新加坡接连出现针对金融机构与公共服务的网络事件。",
+      "channel": "关注流 / @business + The Straits Times",
+      "domain": "其他网络安全",
+      "facts": "《海峡时报》12 月 29 日 11:34 报道，Endowus 当日邮件告知受影响客户：调查发现未授权方利用供应商 Nightfall 的访问权限，于 12 月 24 日从其内部文档存储下载文件。Nightfall 为 Endowus 检测和保护内部系统中的敏感信息。被下载文件包含客户姓名、电子邮箱、居留身份、券商账号、账户状态及资金来源等。Endowus 称没有迹象显示事件导致其账户、密码或一次性密码被访问，也没有迹象显示投资或现金被未授权动用；Nightfall 的访问密钥已禁用。公司已通知新加坡金融管理局（MAS）与个人资料保护委员会（PDPC）。彭博同日报道部分客户个人资料在平安夜相关入侵中被访问。",
+      "finsec": true,
+      "first_source_at": "2026-12-29 11:34 Asia/Shanghai",
+      "hard_gate": false,
+      "id": "n-20261229-14",
+      "links": [
+        {
+          "label": "The Straits Times：Endowus hit by data breach after security incident involving third-party vendor",
+          "url": "https://www.straitstimes.com/singapore/endowus-hit-by-data-breach-after-security-incident-involving-third-party-vendor"
+        },
+        {
+          "label": "Bloomberg：Singapore wealth manager Endowus reports hack of client data",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-29/singapore-wealth-manager-endowus-reports-hack-of-client-data"
+        },
+        {
+          "label": "X / @business",
+          "url": "https://x.com/business/status/2137756771661856929"
+        }
+      ],
+      "threat_intel": true,
+      "threat_kind": "数据泄露",
+      "title": "新加坡数字财富平台 Endowus 披露第三方供应商事件：客户姓名、邮箱与券商账号等被下载，称未见账户或资金被未授权访问",
+      "wave": "午间",
+      "why": "财富平台的第三方数据防护供应商本身成为入口，说明外包检测工具的权限也能变成数据出口。虽未见资金被转走，券商账号与身份资料外泄仍会提高后续钓鱼和账户接管风险，并已进入当地监管通报。"
+    },
+    {
+      "background": "美国州政府的工资、财务和对外网站依赖州内技术部门与外包供应商，连续入侵会同时打断公共服务和内部发薪。",
+      "channel": "公开信号 / @IntCyberDigest + Cowboy State Daily",
+      "domain": "其他网络安全",
+      "facts": "Cowboy State Daily 12 月 28 日报道，怀俄明州州长 Mark Gordon 周一签署紧急状态，此前州系统及供应商遭遇一连串网络攻击，其中包括圣诞日一次。命令启动州国土安全部门，并让怀俄明国民警卫队进入待命。州长令称，州工资与财务系统供应商 CGI 在 12 月 8 日数据中心出现可疑活动后下线系统；12 月 9 日 CrowdStrike 向州企业技术服务部门通报影响州服务器的大规模利用事件。州方在 12 月 20 日和 25 日再次遭攻击，均利用网页服务器与应用漏洞。多个州政府网站仍然离线。",
+      "finsec": false,
+      "first_source_at": "2026-12-28 Asia/Shanghai",
+      "hard_gate": false,
+      "id": "n-20261229-15",
+      "links": [
+        {
+          "label": "Cowboy State Daily：Wyoming Governor Declares Cyberattack Emergency",
+          "url": "https://cowboystatedaily.com/2026/12/28/wyoming-declares-state-of-emergency-over-cyberattacks-puts-national-guard-on-call/"
+        },
+        {
+          "label": "X / @IntCyberDigest",
+          "url": "https://x.com/IntCyberDigest/status/2137748943522120071"
+        }
+      ],
+      "threat_intel": true,
+      "threat_kind": "安全事件",
+      "title": "怀俄明州州长就连环网络攻击宣布紧急状态：工资与财务系统供应商受波及，多个州政府网站仍离线，国民警卫队进入待命",
+      "wave": "午间",
+      "why": "州政府把网络攻击升级为紧急状态并让国民警卫队待命，说明事件已超出日常应急响应。对公共部门而言，供应商数据中心与面向公众的网页应用是同一条攻击链上的两个暴露面。"
+    }
+  ],
+  "papers": [
+    {
+      "channel": "论文栏/@dair_ai",
+      "claimed": "KlingAI Research 提出三阶段框架（Evolve / Scale / Internalize）：按任务在有界循环中动态改写智能体脚手架（harness，围绕模型外围的提示词、规划、工具、记忆与上下文压缩 5 大模块），在大规模开源任务上扩展演化，并将演化出的高质量执行轨迹反哺微调模型。在 SkillsBench 上，基于演化轨迹微调的 Qwen3.6-27B 达到 62.92 分，显著高于静态 pass@4 轨迹微调的 49.26 分。",
+      "first_source_at": "2026-12-28 23:51 Asia/Shanghai",
+      "id": "p-20261229-01",
+      "links": [
+        {
+          "label": "arXiv:2612.41368 原文页",
+          "url": "https://arxiv.org/abs/2612.41368"
+        },
+        {
+          "label": "X / @dair_ai 推荐解读",
+          "url": "https://x.com/dair_ai/status/2137577068804379119"
+        }
+      ],
+      "short": "RSI-Galaxy（通用智能体脚手架演化与内化）",
+      "short_name": "RSI-Galaxy（通用智能体脚手架演化与内化）",
+      "title": "RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents",
+      "url": "https://arxiv.org/abs/2612.41368",
+      "why": "说明通用 Agent 的性能瓶颈不止在底座权重，外围脚手架的自动化任务级演化能解出普通重试解不出的难题，而且这些高质量轨迹本身就是比静态采样强得多的 SFT 训练数据。"
+    }
+  ],
+  "polfin": [
+    {
+      "angle": "地缘军事 / 国际法与市场风险",
+      "background": "美古关系在特朗普政府第二任期持续紧张，此前美方在委内瑞拉行动后宣称获取了关于古巴无人机与导弹项目的情报。",
+      "channel": "关注流 / @nytimes + @AP + @BBCWorld + @Polymarket + 公开信号 / @Reuters + @business",
+      "facts": "当地时间周一黎明前，美军对古巴哈瓦那一处海军船厂及军事设施发动空袭，特朗普称此举旨在「消除古巴的无人机与导弹项目」。古巴常驻联合国代表周一要求联合国安理会和联大召开紧急会议；古巴总统迪亚斯-卡内尔指责美方企图「消灭古巴」。欧盟呼吁局势降级，澳大利亚总理阿尔巴尼斯、土耳其执政党及墨西哥城抗议人群相继发声谴责或表达严重关切。另据《纽约时报》援引独立分析人士与前五角大楼官员称，美方公开影像中的古巴无人机并不构成迫在眉睫的威胁。受地缘冲突升级拖累，标普 500 指数当日市值蒸发逾 1,300 亿美元。",
+      "first_source_at": "2026-12-28 21:08 Asia/Shanghai",
+      "hard_gate": false,
+      "id": "pf-20261229-01",
+      "links": [
+        {
+          "label": "Reuters：古巴要求联合国安理会就美军空袭召开紧急会议",
+          "url": "https://www.reuters.com/world/americas/cuba-calls-emergency-meeting-un-security-council-after-us-strikes-2026-12-28/"
+        },
+        {
+          "label": "BBC：美国为何空袭古巴及目前已知情况",
+          "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo"
+        },
+        {
+          "label": "X / @nytimes（独立分析称涉事无人机不构成迫近威胁）",
+          "url": "https://x.com/nytimes/status/2137666155540267155"
+        },
+        {
+          "label": "X / @business（澳总理等多国领导人谴责空袭）",
+          "url": "https://x.com/business/status/2137687301794697627"
+        }
+      ],
+      "title": "美国对古巴海军船厂及无人机设施发动黎明前空袭：古巴要求联合国安理会紧急开会，多国谴责并引发美股避险承压",
+      "wave": "晨间",
+      "why": "这是冷战后罕见的美军直接空袭古巴本土军事目标事件，叠加美方官员公开宣称「尚未结束」，拉美及加勒比海地缘风险溢价、国际法争议与潜在次级制裁/航运金融合规压力迅速升温。"
+    },
+    {
+      "angle": "产业政策 / 欧盟主权 AI 基建",
+      "background": "欧盟正推进「AI Gigafactories（AI 超级工厂）」公共财政支持计划，鼓励成员国联合电信与工业资本建设大规模本土训练算力中心，以降低对美资超大规模云厂商的依赖。",
+      "channel": "公开信号 / @Reuters",
+      "facts": "路透社援引知情人士称，意大利电信（Telecom Italia，TIM）已取消原定于周二召开的董事会会议，不再就意大利申办欧盟支持的 AI 超级工厂竞标方案进行审议，而此时距离相关提案提交截止日期仅剩一天。",
+      "first_source_at": "2026-12-29 06:10 Asia/Shanghai",
+      "hard_gate": false,
+      "id": "pf-20261229-02",
+      "links": [
+        {
+          "label": "Reuters：TIM 取消审议意大利欧盟 AI 超级工厂竞标方案",
+          "url": "https://www.reuters.com/world/tim-drops-board-review-italys-bid-eu-backed-ai-gigafactory-sources-say-2026-12-28/"
+        },
+        {
+          "label": "X / @Reuters 快讯",
+          "url": "https://x.com/Reuters/status/2137672480462418244"
+        }
+      ],
+      "title": "意大利电信（TIM）取消董事会审议欧盟 AI 超级工厂竞标案，意大利申办主权算力枢纽前景生变",
+      "wave": "晨间",
+      "why": "核心电信运营商在截止日前临阵撤回审议，反映出欧洲主权 AI 基建项目在重资产资本开支、商业回报与政企出资分担上的博弈难题，也让意大利在欧盟本轮算力补贴竞逐中面临出局或延期风险。"
+    },
+    {
+      "angle": "出口管制 / 中美科技与芯片",
+      "background": "1260H 清单是美国国防部公布的、被其认定为支持中国军方的企业名单。今年美方多次用该名单指向中国大型科技与存储企业。CXMT 是全球主要 DRAM 厂商之一。",
+      "channel": "关注流 / @business + 公开信号 / @Reuters",
+      "facts": "路透 12 月 28 日援引通知称，美国将把中国存储芯片商长鑫存储（CXMT）从五角大楼的中国军方相关企业名单中移除。彭博称，国防部决定将 CXMT 从 1260H 名单中剔除，并援引八月一项法院裁决：法官认定五角大楼在未给禾赛科技申辩机会的情况下将其列入同一名单，侵犯了该公司权利。彭博称这一决定出人意料，背景是北京与华盛顿围绕即将出台的 AI 芯片限制发生争执。该名单本身的直接法律后果有限，但会影响采购、合作与后续管制预期。",
+      "first_source_at": "2026-12-29 03:35 Asia/Shanghai",
+      "hard_gate": false,
+      "id": "pf-20261229-03",
+      "links": [
+        {
+          "label": "Reuters：US removes CXMT from Pentagon's list of Chinese military companies",
+          "url": "https://www.reuters.com/technology/us-removes-cxmt-pentagons-list-chinese-military-companies-notice-shows-2026-12-28/"
+        },
+        {
+          "label": "Bloomberg：US Removes Chinese Memory Linchpin CXMT from Pentagon Blacklist",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-29/us-removes-chinese-memory-linchpin-cxmt-from-pentagon-blacklist"
+        },
+        {
+          "label": "X / @business",
+          "url": "https://x.com/business/status/2137708440587784693"
+        },
+        {
+          "label": "X / @Reuters",
+          "url": "https://x.com/Reuters/status/2137695116529631572"
+        }
+      ],
+      "title": "美国国防部将长鑫存储（CXMT）移出被指协助中国军方的 1260H 清单，路透与彭博称此举出人意料",
+      "wave": "午间",
+      "why": "在 AI 芯片限制争议仍在进行时，把存储芯片关键厂商移出军方相关名单，会改变市场对美方对华半导体施压节奏的判断。它也显示法院对列入程序的约束，开始反过来影响清单本身。"
+    },
+    {
+      "angle": "金融监管 / AI 代理",
+      "background": "个人 AI 代理开始替用户处理购物、行程乃至投资操作。英国金融行为监管局（FCA）负责监管金融服务，此前已提醒科技公司不要越过受监管金融业务的边界。",
+      "channel": "公开信号 / @Reuters",
+      "facts": "路透与半岛电视台 12 月 29 日报道，英国金融行为监管局警告消费者，不要把银行密码或登录资料交给人工智能代理。FCA 此前发布的研究显示，受访成年人中有八分之一愿意让 AI 代理代为投资 100 英镑，而不逐笔批准交易。FCA 上月已警告科技和社交媒体公司，若其 AI 代理跨入提供金融建议等受监管金融服务，可能面临监管行动。",
+      "first_source_at": "2026-12-29 Asia/Shanghai",
+      "hard_gate": false,
+      "id": "pf-20261229-04",
+      "links": [
+        {
+          "label": "Al Jazeera / Reuters：UK watchdog warns consumers against sharing bank logins with AI agents",
+          "url": "https://www.aljazeera.com/news/2026/12/29/uk-watchdog-warns-consumers-against-sharing-bank-logins-with-ai-agents"
+        },
+        {
+          "label": "X / @Reuters",
+          "url": "https://x.com/Reuters/status/2137768162493956432"
+        }
+      ],
+      "title": "英国金融行为监管局警告消费者不要把银行密码或登录信息交给 AI 代理，并重申越界提供受监管金融服务的科技公司可能被追责",
+      "wave": "午间",
+      "why": "监管口径从约束机构，推进到直接提醒消费者不要交出银行登录凭证。对把代理做成可代客操作金融账户的产品，授权边界和责任归属会成为合规审查点。"
+    },
+    {
+      "angle": "预测市场 / 地缘冲突与市场诚信",
+      "background": "晨间已报美军空袭古巴海军船厂并引发安理会紧急动议。随后市场开始追问，冲突发生前预测市场上是否出现异常提前下注。",
+      "channel": "公开信号 / @Reuters + WSJ / BetInt",
+      "facts": "《华尔街日报》援引研究机构 BetInt 的分析称，至少 61 个新建 Polymarket 账户对美古军事冲突下了时间点很巧的赌注。Clash Report 转述 BetInt：这 61 个账户在周一哈瓦那军事设施遇袭前，合计押注约 1.7 万美元，对应约 14.3 万美元的预期总兑付，而非已确认利润；截至美东凌晨 3 点有 13 个账户已兑付。61 个账户都在开户后一周内首次下注，其中 43 个在开户一小时内下注。BetInt 要求调查这些交易，但表示该模式本身不能证明内幕交易。路透 12 月 29 日亦报道有报告称相关投注出现在美军空袭古巴之前。",
+      "first_source_at": "2026-12-29 08:40 Asia/Shanghai",
+      "hard_gate": false,
+      "id": "pf-20261229-05",
+      "links": [
+        {
+          "label": "Reuters：Polymarket bets placed before US strikes on Cuba, report says",
+          "url": "https://www.reuters.com/legal/government/polymarket-bets-preceded-cuba-strikes-report-says-2026-12-28/"
+        },
+        {
+          "label": "WSJ：Dozens of Newly Created Polymarket Accounts Won Bets on U.S.-Cuba Conflict",
+          "url": "https://www.wsj.com/livecoverage/us-cuba-conflict-latest-news/card/dozens-of-newly-created-polymarket-accounts-won-bets-on-u-s-cuba-conflict-jODWC6IHOSoYhJbzvy3w"
+        },
+        {
+          "label": "Clash Report：61 New Polymarket Accounts Bet on Cuba Strike Early",
+          "url": "https://clashreport.com/world/articles/61-new-polymarket-accounts-bet-on-cuba-strike-early-eye-143-000-payout-e2cimqucqfu"
+        },
+        {
+          "label": "X / @Reuters",
+          "url": "https://x.com/Reuters/status/2137710214631633252"
+        }
+      ],
+      "title": "【续报】分析称 61 个新建 Polymarket 账户在美军空袭古巴前押注冲突：合计下注约 1.7 万美元，研究方称尚不能证明内幕交易",
+      "wave": "午间",
+      "why": "预测市场在突发军事行动前出现集中的新账户下注，会把地缘冲突和平台诚信、潜在信息泄露问题绑在一起。目前仍是研究机构的模式分析，不是监管认定的内幕交易结论。"
+    },
+    {
+      "angle": "宏观数据 / AI 资本开支与贸易",
+      "background": "美国商品贸易数据不含服务。AI 数据中心建设会推高服务器、网络设备等资本品进口，并反映在月度贸易差额上。",
+      "channel": "公开信号 / @Reuters",
+      "facts": "美国人口普查局周一公布的预估显示，11 月美国商品进口比出口多 1,627 亿美元，为有记录以来最大单月逆差。逆差较 10 月修正后的 1,497 亿美元扩大 130 亿美元，增幅 8.7%。彭博调查的预期中值原本认为逆差会收窄至 1,464 亿美元。进口增加 65 亿美元至 3,736 亿美元，出口减少 66 亿美元至 2,109 亿美元。路透标题将这次创纪录逆差归因于 AI 带动的进口激增。",
+      "first_source_at": "2026-12-29 09:20 Asia/Shanghai",
+      "hard_gate": false,
+      "id": "pf-20261229-06",
+      "links": [
+        {
+          "label": "Reuters：US goods trade deficit hits a record on AI-led imports surge",
+          "url": "https://www.reuters.com/business/us-goods-trade-deficit-hits-record-ai-led-imports-surge-2026-12-28/"
+        },
+        {
+          "label": "Money Times：US Goods Trade Deficit Hits Record $162.7 Billion",
+          "url": "https://www.moneytimes.com/articles/60853/20261228/us-goods-trade-deficit-hits-record-1627-billion-equipment-imports-surge.htm"
+        },
+        {
+          "label": "X / @Reuters",
+          "url": "https://x.com/Reuters/status/2137720280189411368"
+        }
+      ],
+      "title": "美国 11 月商品贸易逆差扩大至创纪录的 1,627 亿美元：路透称由 AI 带动的进口激增推动，资本品进口上升而出口回落",
+      "wave": "午间",
+      "why": "AI 基建进口正在大到足以改写月度贸易纪录，并与市场原先的收窄预期相反。对观察算力投资的人来说，贸易数据成了资本开支落地的另一面镜子，也会进入增长与关税讨论。"
+    },
+    {
+      "angle": "地缘军事 / 能源航运",
+      "background": "霍尔木兹海峡是石油运输的关键水道。对伊朗的冲突已持续约十个月，海峡能源运输下降并推高能源价格。",
+      "channel": "关注流 / @ABC + CENTCOM",
+      "facts": "美国中央司令部称，其部队于 12 月 28 日摧毁一艘疑似试图在霍尔木兹海峡布雷的伊朗海上无人机。声明称，伊斯兰革命卫队从伊朗中部沿海放出该无人艇后，美军飞机以精确弹药打击。The Hill 报道，这发生在对伊朗冲突进入第十个月之际。ABC 于上海时间 08:00 转发该消息。",
+      "first_source_at": "2026-12-29 08:00 Asia/Shanghai",
+      "hard_gate": false,
+      "id": "pf-20261229-07",
+      "links": [
+        {
+          "label": "The Hill：US military strikes Iranian sea drone possibly trying to lay mines in Strait of Hormuz",
+          "url": "https://thehill.com/policy/defense/6305194-us-military-destroys-iranian-sea-drone/"
+        },
+        {
+          "label": "X / @ABC",
+          "url": "https://x.com/ABC/status/2137700134117060682"
+        }
+      ],
+      "title": "美军中央司令部称摧毁一艘疑似试图在霍尔木兹海峡布雷的伊朗海上无人机，油运要道安全风险再起",
+      "wave": "午间",
+      "why": "在古巴空袭之外，海湾航运通道再次出现布雷嫌疑目标被击毁，能源运输与保险成本对这类事件敏感。它与当日古巴主线并行，但指向的是油运咽喉，而不是加勒比局势本身。"
+    }
+  ],
+  "schema": "qianji.briefing.daily.v1",
+  "sources": [
+    "X 关注流（@thsottiaux、@Polymarket、@vxunderground、@nytimes、@AP、@BBCWorld）",
+    "X 公开信号（@NIHDirector_Jay、@HuntressLabs、@CISAgov、@Reuters、@business、@dair_ai）",
+    "Tier 1 威胁情报（CISA KEV、Group-IB、BleepingComputer）",
+    "ORF / The Next Web（Starlink 漏洞赏金）",
+    "arXiv（2612.41368）",
+    "GitStock 日榜",
+    "GitHub Trending daily",
+    "GitHub Search API（新锐榜）",
+    "午间 X 关注流（@addyosmani、@Polymarket、@TheHackersNews、@business、@ABC）",
+    "午间 X 公开信号（@Reuters、@IntCyberDigest）",
+    "Claude 帮助中心、Citrix 安全公告、mailcow 发布说明",
+    "The Hacker News、The Straits Times、Cowboy State Daily、SecurityWeek",
+    "Bloomberg、Reuters、FCA 相关报道、BetInt/WSJ"
+  ],
+  "summary": "午间增量：Anthropic 就 Claude Desktop 防欺诈测试续报，称将删除已采集数据且测试未读取聊天内容。安全侧新增 Ansible Galaxy 供应链入侵、Citrix Endpoint Management 云服务客户数据被复制、PaperCut 补丁落地续报、mailcow SOGo 在野利用，以及新加坡 Endowus 第三方供应商导致的客户资料泄露和怀俄明州网络攻击紧急状态。政治金融方面，五角大楼将长鑫存储移出 1260H 清单，英国 FCA 警告勿向 AI 代理交出银行登录信息，新建 Polymarket 账户在古巴空袭前下注引发诚信争议，美国 11 月商品贸易逆差因 AI 相关进口创纪录，美军称摧毁霍尔木兹海峡疑似布雷的伊朗海上无人机。",
+  "timezone": "Asia/Shanghai",
+  "updated_at": "2026-12-29T12:58:00+08:00",
+  "wave": "午间"
+}
