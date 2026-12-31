@@ -2,7 +2,7 @@
 
 > 给人类与 Agent 共用的视觉、交互与信息架构约定。数值以 `src/css/site.css`、`src/css/fonts.css`、`src/_includes/*.njk` 为准。产品边界见 [PRODUCT.md](PRODUCT.md)。验收命令见 [`.claude/skills/verify/SKILL.md`](../.claude/skills/verify/SKILL.md)。公网壳层大改仍走既有 brief 与美学门禁；日常简报内容入库不默认做现网观感抽检。
 
-核对基线：`main` @ `899cfc9`（#40 日报详卡）。`scripts/check-public.mjs` 把下列 token、字体、版心、禁色写成构建失败条件。
+核对基线：`main` @ `f6fbcbb`（2026-12-30 inbox ack；外观契约含 #40 日报详卡与 #42 威胁情报筛选/徽章）。`scripts/check-public.mjs` 把下列 token、字体、版心、禁色写成构建失败条件。
 
 ## 1. 外观与设计系统
 
@@ -114,3 +114,44 @@ Wave 展示：未知汉字 wave 不得漏进 UI chrome，映射为 `Recorded wav
   - 不把 `Top` 改成 `TOP` 或中文「回顶」。
   - 不破坏既有 URL：`/briefings/`、`/briefings/daily/YYYY-MM-DD/`、`/briefings/weekly/YYYY-Www/`。
 - **本仓 `npm test` 不覆盖**：真实浏览器里的 Day/Night 截图、公网 200、Pages 部署本身。那些属于部署后抽检，失败时不要用本地 `public check ok` 代替。
+
+## 5. 长期设计原则（Durable Design Principles · /design-principles）
+
+已能静态检查的约束左移进代码与脚本，不在本节用散文重复数值。无法静态判定的取舍留给 Agent 按表执行；与 [PRODUCT.md](PRODUCT.md) 第 4 节冲突时停下请人拍板。
+
+### 可机械化约束（Mechanical Constraints / Shift Left）
+
+下列约束已由仓库代码、测试或检查脚本执行。改外观或公开产物时先跑对应入口，不要另写一套口头标准。
+
+| 约束 | 已左移到 |
+|---|---|
+| Flint 冷石灰 token、退役暖陶土/旧灰、禁止彩色 `--accent` / `backdrop-filter` / 渐变 / `68rem` / `#0b3d91` | `src/css/site.css`；`scripts/check-public.mjs`（`npm run build` 末尾） |
+| 间距 4/8 阶梯、唯一允许的 `rem` 为 `--measure: 40rem`、外壳 `--measure-index: 960px` | `src/css/site.css`；`scripts/check-public.mjs` |
+| 字体：`Cormorant Garamond`、`Plus Jakarta Sans`、CSS 中出现 `font-family: "Inter"`、产物含 `_site/fonts/inter-latin-wght-normal.woff2` | `src/css/fonts.css`、`src/css/site.css`；`scripts/check-public.mjs` |
+| 主题键必须是 `brf-theme`，禁止 `xgr-theme` / `ygh-theme` | `src/_includes/base.njk`；`scripts/check-public.mjs` |
+| 威胁情报语义色只用于 `.ti-badge` | `src/css/site.css`；`scripts/check-public.mjs` |
+| 归档折叠步长 `FOLD_STEP = 7` | `src/js/fold.js`；`scripts/check-public.mjs` |
+| 首页 Now 只选 Asia/Shanghai 当天日报；Weekly 文案 `Archived · Ended at 2026-W51` | `lib/stage.js` `selectStage`；`src/index.njk`；`scripts/check-public.mjs` |
+| 壳层英文、正文保持原文；按钮/表头/空态无汉字 | `lib/ui-labels.js`；`scripts/check-public.mjs` |
+| 日报详卡完整标题换行、无 Appendix、无页内 TOC | `src/_includes/macros.njk`；`src/css/site.css`；`scripts/check-public.mjs` |
+| 公开 HTML 与 `content/` 禁文扫描 | `lib/strip-public.js`；`lib/load-briefings.js`；`scripts/check-public.mjs` |
+| `pathPrefix` 为 `/briefings/`，产物写在 `_site/` 根 | `lib/site.js`；`eleventy.config.js` |
+| 威胁情报分类与主题计数 | `lib/threat-intel.js`；`test/publish/threat-intel.test.mjs`（`npm test`） |
+| 仓内回归闭环 | `npm test`；CI 见 `.github/workflows/ci.yml` |
+
+`scripts/check-public.mjs` 目前锁住威胁情报色 token 与 `.ti-badge` 用途，但没有把 `.topic-filters` 的 `All N` / `AI & Tech N` / `Threat Intel N` 文案写成构建失败条件。筛选行是否出现、计数是否与当波新闻一致，以 `src/_includes/macros.njk`、`src/js/news-filter.js` 与 `test/publish/threat-intel.test.mjs` 为准。
+
+### 判断原则（Tradeoff Rules）
+
+| 原则 | 取舍方向（优先 X 而非 Y） | 适用边界 / 例外 |
+|---|---|---|
+| 阅读权威 | 优先保持 Canvas 为阅读权威、Pages 为公开镜像，而非把本站做成主阅读面或改写正文 | 用户当次明确要求改定位时先改 PRODUCT 第 5 节 |
+| 壳层与正文 | 优先壳层英文、正文原文，而非整站中文化或机翻标题/摘要 | 简报字段里的汉字保留并加 `lang="zh-Hans"` |
+| Now 范围 | 优先 Now 只服务 Asia/Shanghai 当日日报，而非把「最新一篇」或当周周报塞回 Now | 缺当天稿时用空态 `No daily briefing for today yet.`，不回填昨日 |
+| 周报生命周期 | 优先把 W51 之后的周报当只读归档，而非恢复每周新周报或 Now 周报行 | 历史 URL `/briefings/weekly/YYYY-Www/` 保持可打开 |
+| 公开失败关闭 | 优先让 schema、禁文、坏链接在构建期失败，而非带病上公网后再手工撤页 | 新闻正文讨论 CVE / token / exploit 不是构建失败理由 |
+| 详卡可读 | 优先完整标题换行与行内全标签链接，而非单行省略或 12 字截断详卡链 | 周报 Other points 表仍可用既有截断规则 |
+| 视觉家族 | 优先维持 Flint 冷石灰与现有字号/版心，而非引入新 accent、渐变、TOC 或第二套主题键 | 公网壳层大改仍走既有 brief 与美学门禁；日常入库不默认做现网截图 |
+| 静态站能力 | 优先保持无登录静态镜像，而非为「完整产品」加搜索、评论、分析 SDK 或鉴权网关 | 用户当次明确要求且改 PRODUCT 非目标之后才可讨论 |
+| 验证分层 | 优先用 `npm test` / `check-public.mjs` 锁仓内契约，而非把本地通过说成 Pages 已部署或 e2e 清单已执行 | 部署后抽检失败时修部署或内容，不删检查断言放行 |
+| 文档与代码 | 优先以加载器、模板、检查脚本为外观与公开契约真源，而非让过期散文覆盖代码 | 发布/部署未验证窗口仍以 `docs/briefings-publish.md` 等契约文件为准 |
