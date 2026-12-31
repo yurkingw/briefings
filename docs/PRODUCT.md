@@ -2,7 +2,7 @@
 
 > 给人类与 Agent 共用的产品真源。只写决定取舍的事实。视觉见 [DESIGN.md](DESIGN.md)，安全边界见 [THREAT-MODEL.md](THREAT-MODEL.md)，仓内自检见 [`.claude/skills/verify/SKILL.md`](../.claude/skills/verify/SKILL.md)。既有发布与 Pages 契约仍以 [briefings-publish.md](briefings-publish.md)、[briefings-publish-e2e.md](briefings-publish-e2e.md)、[pages-deploy-contract.md](pages-deploy-contract.md) 为准；本文件不改那些契约。
 
-核对基线：`main` @ `899cfc9c829e54fc41ef4d5e03e245e8be4b4b1b`（2026-12-24 合入 #40）。2026-12-25 抓取公网站点 `https://yurkingw.github.io/briefings/` 时，Now 阶段为 `2026-12-24`（Asia/Shanghai 当日尚无新日报，符合选择器）。
+核对基线：`main` @ `f6fbcbbd9f1b197104d8775a2742d5294271cbc9`（2026-12-30 `inbox: ack 2026-12-30`）。仓内最新日报为 `content/daily/2026-12-30.json`。本次文档升级未抓公网站点；公网 200 仍以 README 列出的三条路径为部署后抽检，不属于本仓 `npm test`。
 
 ## 1. 一句话定位
 
@@ -21,7 +21,7 @@
 2. **收件箱发布（已在 `main` 上连续发生）**
    - 公开 envelope（`qianji.briefing.inbox.v0`）只允许落在 `_inbox/daily/YYYY-MM-DD.json` 或 `_inbox/weekly/YYYY-Www.json`。
    - `.github/workflows/pages.yml` 在同一次 run 里处理队列、快进提交 `content/`、构建、部署，再按已消费哈希做 CAS ack。
-   - `main` 上可见 `inbox: daily 2026-12-24` → `inbox: publish` → `inbox: ack 2026-12-24` 这一串提交。这证明 inbox 处理路径已经跑过；**不等于** [briefings-publish-e2e.md](briefings-publish-e2e.md) 的 1–8 步清单已经按该文件勾完。该清单仍写「未执行」，以该文件为准，不要把离线测试说成清单已完成。
+   - `main` 上可见连续的 `inbox: daily …` → `inbox: publish` → `inbox: ack …` 提交，最近一轮含 `2026-12-30`。这证明 inbox 处理路径已经跑过；**不等于** [briefings-publish-e2e.md](briefings-publish-e2e.md) 的 1–8 步清单已经按该文件勾完。该清单仍写「未执行」，以该文件为准，不要把离线测试说成清单已完成。
 3. **周报只读归档**
    - 现有文件：`content/weekly/2026-W45.json` … `2026-W51.json`（`schema`: `qianji.briefing.weekly.v1`）。
    - 首页 Weekly 区固定文案 `Archived · Ended at 2026-W51`。Now 阶段不再渲染当周周报。历史周报页仍可打开，例如 `/briefings/weekly/2026-W45/`。
@@ -47,7 +47,7 @@
 | `sources` | 数组 |
 | `polfin` | 可选；id 不得与 `news` 相撞。增量字段见 [briefings-export-polfin-delta-2026-11-06.md](briefings-export-polfin-delta-2026-11-06.md) |
 
-当前 `main` 上日报文件 46 份，日期从 `2026-11-05` 到 `2026-12-24`（中间有缺日，例如无 `2026-11-07`、`2026-11-08`、`2026-11-27`、`2026-11-28`）。最新一份 `content/daily/2026-12-24.json` 的 metrics 含扩展计数（如 `news_morning`、`polfin_noon`、`hard_gate`），这些扩展键可以保留。
+当前 `main` 上日报文件 52 份，日期从 `2026-11-05` 到 `2026-12-30`（中间有缺日：无 `2026-11-07`、`2026-11-08`、`2026-11-27`、`2026-11-28`）。最新一份 `content/daily/2026-12-30.json` 的 metrics 含扩展计数（如 `news_morning`、`polfin_noon`、`hard_gate`），这些扩展键可以保留。`scripts/check-public.mjs` 仍把 `content/daily/2026-12-24.json` 与 `_site/daily/2026-12-24/index.html` 当作固定抽样，不随最新日期自动改写。
 
 ### 周报历史形态（`qianji.briefing.weekly.v1`，已停更）
 
@@ -57,14 +57,33 @@
 
 发布侧 ready 旁车 schema 为 `qianji.briefing.export-ready.v1`；inbox envelope 为 `qianji.briefing.inbox.v0`；部署清单为 `qianji.briefing.deploy-manifest.v0`。细节见 [briefings-publish.md](briefings-publish.md)。
 
-## 3. 成功标准（可量化）
+## 3. 项目与子系统可量化目标（/project-goals）
+
+项目级可量化指标（仓内可重复测量；公网 200 与 Pages 部署本身不在此列）：
 
 - `npm test` 退出码 0：先 `npm run test:publish`（`node --test test/publish/*.test.mjs`），再 `npm run build`（`eleventy && node scripts/check-public.mjs`）。通过时 `check-public.mjs` 打印 `public check ok`。
-- GitHub Actions `CI`（`.github/workflows/ci.yml`）在 PR 与 `main` push 上执行 `npm ci` + `npm test`，Node 22。
+- GitHub Actions `CI`（`.github/workflows/ci.yml`）在 PR 与 `main` push 上执行 `npm ci` + `npm test`，Node 22。本地等价入口仍是 `npm test`。
 - 构建后 `_site/index.html`、抽样日报/周报 HTML、`content/**/*.{json,md}` 不含 `lib/strip-public.js` 的禁文。
 - 首页 Now 在有当天日报时给出该日整行链接；无当天日报时出现 `No daily briefing for today yet.`。Weekly 归档标题保持 `Archived · Ended at 2026-W51`。
-- 公网抽检（部署后，非本仓 `npm test` 范围）：`https://yurkingw.github.io/briefings/`、`/daily/2026-11-05/`、`/weekly/2026-W45/` 返回 200。README 列出这三条。
-- 完整命令与通过标准以 [`.claude/skills/verify/SKILL.md`](../.claude/skills/verify/SKILL.md) 为准。
+- 上传 CLI 在 ready 文件不存在时非 0 退出，不把失败说成已上传。无可用 `BRIEFINGS_PUBLISH_TOKEN` 时退出 50、`attempts` 0、`config_phase=pre_http`，不发 HTTP。
+- 工作区密钥形态扫描：不得出现 GitHub PAT 前缀形态，也不得出现把上传令牌变量写成赋值的语句。
+- 完整命令与通过标准以 [`.claude/skills/verify/SKILL.md`](../.claude/skills/verify/SKILL.md) 为准。仓内没有单独的 `npm run verify` 脚本。
+
+| 子系统 / 模块 | 可量化成功指标 | 自动验证 / Eval 入口 |
+|---|---|---|
+| 发布判定、CAS、规范化、ready | `node --test test/publish/*.test.mjs` 失败数为 0 | `npm run test:publish`（由 `npm test` 调用） |
+| 上传令牌门 | 无令牌或字符类不合格时退出 50、不发 HTTP；机器行不含令牌值 | `test/publish/token-gate.test.mjs`（`npm test`）；缺 ready 时 `node scripts/briefings-upload.mjs --ready /tmp/briefings-verify-missing-ready.json --receipt-dir /tmp/briefings-verify-receipts` |
+| inbox 路径与 envelope | 非白名单路径或非法 envelope 被拒绝 | `test/publish/inbox.test.mjs`（`npm test`） |
+| Pages 诊断脱敏 | `pages_deploy` 行不含 token、OIDC、请求/响应体 | `test/publish/pages-diagnostic.test.mjs`（`npm test`） |
+| 日报条目形状 | 日报 news 具备 background / facts / why 与 http(s) 链接 | `test/publish/daily-item-shape.test.mjs`（`npm test`） |
+| 威胁情报分类与筛选计数 | 显式字段优先、非法 kind 不误标、主题计数可复现 | `test/publish/threat-intel.test.mjs`（`npm test`） |
+| 静态构建与公开产物 | Eleventy 写出 `_site/`，末尾出现 `public check ok` | `npm run build`；单独复跑 `node scripts/check-public.mjs` |
+| 禁文与 schema 装载 | 坏 schema、文件名与日期不一致、禁文、`home_related` 非 `a/b` 时构建失败 | `lib/load-briefings.js` + `lib/strip-public.js`，由 `npm run build` / `npm test` 触发 |
+| Flint 壳层与英文 chrome | 冷石灰 token、退役色、960px 外壳、`brf-theme`、Now/归档文案被锁住 | `scripts/check-public.mjs`（`npm run build` 末尾） |
+| CI 回归 | PR 与 `main` push 上 `npm ci` + `npm test` 通过 | `.github/workflows/ci.yml`；本地入口 `npm test` |
+| 三件套与密钥卫生 | 三份文档存在且含 `/project-goals`、`/empirical-research`、`/design-principles`；引用的仓内路径存在；无 PAT 形态 | `.claude/skills/verify/SKILL.md` 中的只读 bash 块 |
+
+公网抽检（部署后，非本仓 `npm test` 范围）：`https://yurkingw.github.io/briefings/`、`/daily/2026-11-05/`、`/weekly/2026-W45/` 返回 200。README 列出这三条。不要把本地 `public check ok` 说成公网已更新。
 
 ## 4. 明确不做（Non-Goals / Anti-Goals）
 
@@ -90,7 +109,16 @@
 | 2026-12-07 前后 | 周报增加 Concepts 栏（#37）；W48 允许 0 条空态 | 用占位词填满 Concepts | `check-public.mjs` `assertConceptWeeks` |
 | 停更周报后 | 首页 Now 只保留当日日报；Weekly 标 `Ended at 2026-W51`（#39） | Now 同时展示当周周报 | `src/index.njk`、`lib/stage.js` `selectStage` 不再返回 weekly |
 | 2026-12-24 | 日报详卡对齐千机阁卡片：序号 kicker、完整标题换行、行内链接（#40） | 详卡继续用 `#id · domain · title` 与表格链 | `src/_includes/macros.njk` `dailyDetailCard`；`src/css/site.css` `.is-daily` |
-| 持续 | Pages 用 Actions 部署 `_site`，`pathPrefix` 为 `/briefings/`，产物不再套一层 `briefings/` | 从分支根目录部署 | README「GitHub Pages」；`eleventy.config.js` |
+| 2026-12-25 | 日报 News 增加主题筛选与威胁情报徽章（#42） | 把威胁情报只写在正文、不进筛选行 | `src/_includes/macros.njk` `topicFilters` / `tiBadge`；`lib/threat-intel.js`；`test/publish/threat-intel.test.mjs` |
+| 持续 | Pages 用 Actions 部署 `_site`，`pathPrefix` 为 `/briefings/`，产物不再套一层 `briefings/` | 从分支根目录部署 | README「GitHub Pages」；`eleventy.config.js`；`lib/site.js` |
 | 持续 | 上传令牌只存在于执行上传的进程环境 | 写入仓库或 Actions secret | `lib/publish/token.js`；`pages.yml` 注释写明 upload PAT 不是 Actions secret |
 
 既有文档若与本表冲突：页面与加载器以代码为准；发布/部署未验证项以 `docs/briefings-publish.md`、`docs/briefings-publish-e2e.md`、`docs/pages-deploy-contract.md` 的「未验证 / 未证」段落为准。
+
+## 6. 新需求实证调研门禁（/empirical-research）
+
+新需求、范围扩张或「感觉应该改」的提案，在改产品取舍或开实现 PR 之前按下列三步走。文档 PR 若只对齐已有代码事实，仍须先做第 1 步对照边界。
+
+1. **对照边界**：先核对 [DESIGN.md](DESIGN.md) 第 5 节长期设计原则，以及本文档第 3 节子系统目标与第 4 节「明确不做」。与 Flint 冷石灰、Canvas 权威、Now 只服务当日日报、禁文不上公网、令牌不进仓库等边界冲突时，停下请人拍板，不自行扩 scope。
+2. **实证检验**：用真实日志、现网或仓内数据、最小基准或一次性原型验证假设，不凭空猜测。仓内可复现入口优先用 `npm test`、`node scripts/check-public.mjs`、`content/` 现稿与 `git log` 上的 inbox 提交。公网 200、Pages 部署、e2e 清单 1–8 步须单独实测，不得用本地 `public check ok` 代替。
+3. **沉淀结论**：结论改变产品取舍时补录第 5 节。发现可复现缺陷模式时下沉为测试、lint 或 `scripts/check-public.mjs` 断言，不堆新散文。未验证窗口继续标「未验证」，不改写成已证明。
